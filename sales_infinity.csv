@@ -1,0 +1,1386 @@
+month,region,sales_rep,stage,deals_count,avg_deal_size,total_value,stage_prob,forecast_value
+2024-01,South England,Sarah Mitchell,Lead,1,5418.21,5418.21,0.08,433.46
+2024-01,South England,Sarah Mitchell,Qualified,2,8181.64,16363.28,0.25,4090.82
+2024-01,South England,Sarah Mitchell,Proposal,2,6501.57,13003.14,0.5,6501.57
+2024-01,South England,Sarah Mitchell,Negotiation,2,7924.36,15848.72,0.75,11886.54
+2024-01,South England,Sarah Mitchell,Closed Won,4,7455.11,29820.44,1.0,29820.44
+2024-01,London,Sarah Mitchell,Lead,6,7932.3,47593.8,0.08,3807.5
+2024-01,London,Sarah Mitchell,Qualified,8,6997.57,55980.56,0.25,13995.14
+2024-01,London,Sarah Mitchell,Proposal,3,6946.62,20839.86,0.5,10419.93
+2024-01,London,Sarah Mitchell,Negotiation,4,8375.88,33503.52,0.75,25127.64
+2024-01,London,Sarah Mitchell,Closed Won,2,4943.87,9887.74,1.0,9887.74
+2024-01,Midlands,Sarah Mitchell,Lead,6,8028.89,48173.34,0.08,3853.87
+2024-01,Midlands,Sarah Mitchell,Qualified,7,4617.52,32322.64,0.25,8080.66
+2024-01,Midlands,Sarah Mitchell,Proposal,2,5953.28,11906.56,0.5,5953.28
+2024-01,Midlands,Sarah Mitchell,Closed Won,1,7263.43,7263.43,1.0,7263.43
+2024-01,North England,Sarah Mitchell,Lead,5,8420.5,42102.5,0.08,3368.2
+2024-01,North England,Sarah Mitchell,Qualified,3,8180.39,24541.17,0.25,6135.29
+2024-01,North England,Sarah Mitchell,Proposal,4,4187.79,16751.16,0.5,8375.58
+2024-01,North England,Sarah Mitchell,Negotiation,2,8088.69,16177.38,0.75,12133.03
+2024-01,North England,Sarah Mitchell,Closed Won,4,7936.11,31744.44,1.0,31744.44
+2024-01,Scotland,Sarah Mitchell,Lead,5,7966.19,39830.95,0.08,3186.48
+2024-01,Scotland,Sarah Mitchell,Qualified,5,5983.86,29919.3,0.25,7479.82
+2024-01,Scotland,Sarah Mitchell,Proposal,2,7828.7,15657.4,0.5,7828.7
+2024-01,Scotland,Sarah Mitchell,Negotiation,3,3644.47,10933.41,0.75,8200.06
+2024-01,Scotland,Sarah Mitchell,Closed Won,1,7010.63,7010.63,1.0,7010.63
+2024-01,South England,James Okafor,Lead,2,5758.88,11517.76,0.08,921.42
+2024-01,South England,James Okafor,Qualified,4,3949.51,15798.04,0.25,3949.51
+2024-01,South England,James Okafor,Proposal,4,8697.43,34789.72,0.5,17394.86
+2024-01,South England,James Okafor,Negotiation,4,7924.75,31699.0,0.75,23774.25
+2024-01,South England,James Okafor,Closed Won,4,5251.0,21004.0,1.0,21004.0
+2024-01,London,James Okafor,Lead,6,5149.07,30894.42,0.08,2471.55
+2024-01,London,James Okafor,Qualified,3,7117.3,21351.9,0.25,5337.98
+2024-01,London,James Okafor,Proposal,5,4915.92,24579.6,0.5,12289.8
+2024-01,London,James Okafor,Negotiation,5,7521.13,37605.65,0.75,28204.24
+2024-01,London,James Okafor,Closed Won,3,8235.7,24707.1,1.0,24707.1
+2024-01,Midlands,James Okafor,Lead,2,8576.21,17152.42,0.08,1372.19
+2024-01,Midlands,James Okafor,Qualified,3,6653.44,19960.32,0.25,4990.08
+2024-01,Midlands,James Okafor,Negotiation,1,5885.47,5885.47,0.75,4414.1
+2024-01,Midlands,James Okafor,Closed Won,5,7031.77,35158.85,1.0,35158.85
+2024-01,North England,James Okafor,Lead,1,6050.58,6050.58,0.08,484.05
+2024-01,North England,James Okafor,Qualified,7,6731.72,47122.04,0.25,11780.51
+2024-01,North England,James Okafor,Proposal,2,7146.78,14293.56,0.5,7146.78
+2024-01,North England,James Okafor,Negotiation,3,4649.72,13949.16,0.75,10461.87
+2024-01,North England,James Okafor,Closed Won,3,8087.03,24261.09,1.0,24261.09
+2024-01,Scotland,James Okafor,Lead,1,5640.54,5640.54,0.08,451.24
+2024-01,Scotland,James Okafor,Qualified,5,4939.19,24695.95,0.25,6173.99
+2024-01,Scotland,James Okafor,Proposal,3,7807.39,23422.17,0.5,11711.08
+2024-01,Scotland,James Okafor,Negotiation,1,5444.71,5444.71,0.75,4083.53
+2024-01,Scotland,James Okafor,Closed Won,3,5450.21,16350.63,1.0,16350.63
+2024-01,South England,Priya Sharma,Lead,6,7317.53,43905.18,0.08,3512.41
+2024-01,South England,Priya Sharma,Proposal,5,5104.99,25524.95,0.5,12762.48
+2024-01,South England,Priya Sharma,Negotiation,5,8974.4,44872.0,0.75,33654.0
+2024-01,London,Priya Sharma,Lead,2,5061.91,10123.82,0.08,809.91
+2024-01,London,Priya Sharma,Qualified,8,5499.61,43996.88,0.25,10999.22
+2024-01,London,Priya Sharma,Proposal,1,6456.06,6456.06,0.5,3228.03
+2024-01,London,Priya Sharma,Negotiation,4,6538.42,26153.68,0.75,19615.26
+2024-01,London,Priya Sharma,Closed Won,3,4278.02,12834.06,1.0,12834.06
+2024-01,Midlands,Priya Sharma,Qualified,6,4649.17,27895.02,0.25,6973.76
+2024-01,Midlands,Priya Sharma,Proposal,1,7733.74,7733.74,0.5,3866.87
+2024-01,Midlands,Priya Sharma,Negotiation,4,7975.46,31901.84,0.75,23926.38
+2024-01,Midlands,Priya Sharma,Closed Won,4,4863.3,19453.2,1.0,19453.2
+2024-01,North England,Priya Sharma,Lead,6,5667.05,34002.3,0.08,2720.18
+2024-01,North England,Priya Sharma,Qualified,5,4749.77,23748.85,0.25,5937.21
+2024-01,North England,Priya Sharma,Proposal,1,6937.69,6937.69,0.5,3468.84
+2024-01,North England,Priya Sharma,Negotiation,1,4496.64,4496.64,0.75,3372.48
+2024-01,North England,Priya Sharma,Closed Won,5,6975.75,34878.75,1.0,34878.75
+2024-01,Scotland,Priya Sharma,Lead,3,7472.58,22417.74,0.08,1793.42
+2024-01,Scotland,Priya Sharma,Qualified,4,7044.81,28179.24,0.25,7044.81
+2024-01,Scotland,Priya Sharma,Proposal,1,8142.31,8142.31,0.5,4071.16
+2024-01,Scotland,Priya Sharma,Negotiation,1,4479.66,4479.66,0.75,3359.74
+2024-01,Scotland,Priya Sharma,Closed Won,1,4580.55,4580.55,1.0,4580.55
+2024-01,South England,Tom Hendricks,Lead,5,8006.39,40031.95,0.08,3202.56
+2024-01,South England,Tom Hendricks,Qualified,4,8303.91,33215.64,0.25,8303.91
+2024-01,South England,Tom Hendricks,Proposal,4,5328.55,21314.2,0.5,10657.1
+2024-01,South England,Tom Hendricks,Closed Won,2,7134.45,14268.9,1.0,14268.9
+2024-01,London,Tom Hendricks,Lead,7,6985.95,48901.65,0.08,3912.13
+2024-01,London,Tom Hendricks,Qualified,6,4205.24,25231.44,0.25,6307.86
+2024-01,London,Tom Hendricks,Proposal,5,6783.64,33918.2,0.5,16959.1
+2024-01,London,Tom Hendricks,Negotiation,5,6016.74,30083.7,0.75,22562.78
+2024-01,London,Tom Hendricks,Closed Won,2,7310.3,14620.6,1.0,14620.6
+2024-01,Midlands,Tom Hendricks,Lead,7,7433.74,52036.18,0.08,4162.89
+2024-01,Midlands,Tom Hendricks,Negotiation,2,4423.61,8847.22,0.75,6635.41
+2024-01,Midlands,Tom Hendricks,Closed Won,5,5344.46,26722.3,1.0,26722.3
+2024-01,North England,Tom Hendricks,Lead,7,7269.9,50889.3,0.08,4071.14
+2024-01,North England,Tom Hendricks,Qualified,2,4752.98,9505.96,0.25,2376.49
+2024-01,North England,Tom Hendricks,Proposal,1,7440.77,7440.77,0.5,3720.39
+2024-01,North England,Tom Hendricks,Negotiation,4,5992.33,23969.32,0.75,17976.99
+2024-01,North England,Tom Hendricks,Closed Won,1,5381.14,5381.14,1.0,5381.14
+2024-01,Scotland,Tom Hendricks,Lead,4,7225.93,28903.72,0.08,2312.3
+2024-01,Scotland,Tom Hendricks,Qualified,4,6425.49,25701.96,0.25,6425.49
+2024-01,Scotland,Tom Hendricks,Proposal,4,6311.41,25245.64,0.5,12622.82
+2024-01,Scotland,Tom Hendricks,Negotiation,2,7667.77,15335.54,0.75,11501.66
+2024-01,Scotland,Tom Hendricks,Closed Won,2,5336.17,10672.34,1.0,10672.34
+2024-01,South England,Chloe Barnes,Lead,5,5670.47,28352.35,0.08,2268.19
+2024-01,South England,Chloe Barnes,Qualified,5,4509.94,22549.7,0.25,5637.43
+2024-01,South England,Chloe Barnes,Proposal,2,6005.44,12010.88,0.5,6005.44
+2024-01,South England,Chloe Barnes,Negotiation,1,7944.59,7944.59,0.75,5958.44
+2024-01,South England,Chloe Barnes,Closed Won,4,4670.69,18682.76,1.0,18682.76
+2024-01,London,Chloe Barnes,Qualified,1,3849.84,3849.84,0.25,962.46
+2024-01,London,Chloe Barnes,Proposal,3,5381.23,16143.69,0.5,8071.85
+2024-01,London,Chloe Barnes,Negotiation,1,6161.87,6161.87,0.75,4621.4
+2024-01,London,Chloe Barnes,Closed Won,1,4178.44,4178.44,1.0,4178.44
+2024-01,Midlands,Chloe Barnes,Lead,1,6492.4,6492.4,0.08,519.39
+2024-01,Midlands,Chloe Barnes,Qualified,7,5233.73,36636.11,0.25,9159.03
+2024-01,Midlands,Chloe Barnes,Proposal,2,5241.31,10482.62,0.5,5241.31
+2024-01,Midlands,Chloe Barnes,Negotiation,1,7019.55,7019.55,0.75,5264.66
+2024-01,Midlands,Chloe Barnes,Closed Won,1,8736.9,8736.9,1.0,8736.9
+2024-01,North England,Chloe Barnes,Lead,5,4835.25,24176.25,0.08,1934.1
+2024-01,North England,Chloe Barnes,Qualified,4,7317.54,29270.16,0.25,7317.54
+2024-01,North England,Chloe Barnes,Proposal,1,3592.19,3592.19,0.5,1796.1
+2024-01,North England,Chloe Barnes,Negotiation,4,6178.72,24714.88,0.75,18536.16
+2024-01,North England,Chloe Barnes,Closed Won,2,8377.07,16754.14,1.0,16754.14
+2024-01,Scotland,Chloe Barnes,Lead,3,7148.98,21446.94,0.08,1715.76
+2024-01,Scotland,Chloe Barnes,Qualified,3,7109.56,21328.68,0.25,5332.17
+2024-01,Scotland,Chloe Barnes,Negotiation,5,3980.58,19902.9,0.75,14927.18
+2024-01,Scotland,Chloe Barnes,Closed Won,3,7390.83,22172.49,1.0,22172.49
+2024-02,South England,Sarah Mitchell,Lead,5,6719.06,33595.3,0.08,2687.62
+2024-02,South England,Sarah Mitchell,Qualified,2,7066.41,14132.82,0.25,3533.2
+2024-02,South England,Sarah Mitchell,Negotiation,4,4310.27,17241.08,0.75,12930.81
+2024-02,South England,Sarah Mitchell,Closed Won,5,8196.23,40981.15,1.0,40981.15
+2024-02,London,Sarah Mitchell,Lead,5,6181.81,30909.05,0.08,2472.72
+2024-02,London,Sarah Mitchell,Proposal,5,6928.32,34641.6,0.5,17320.8
+2024-02,London,Sarah Mitchell,Negotiation,3,7995.85,23987.55,0.75,17990.66
+2024-02,London,Sarah Mitchell,Closed Won,3,6137.23,18411.69,1.0,18411.69
+2024-02,Midlands,Sarah Mitchell,Lead,5,6123.99,30619.95,0.08,2449.6
+2024-02,Midlands,Sarah Mitchell,Qualified,4,7272.61,29090.44,0.25,7272.61
+2024-02,Midlands,Sarah Mitchell,Proposal,2,7117.83,14235.66,0.5,7117.83
+2024-02,Midlands,Sarah Mitchell,Negotiation,5,4886.06,24430.3,0.75,18322.72
+2024-02,Midlands,Sarah Mitchell,Closed Won,3,5694.44,17083.32,1.0,17083.32
+2024-02,North England,Sarah Mitchell,Lead,6,7920.17,47521.02,0.08,3801.68
+2024-02,North England,Sarah Mitchell,Qualified,2,3763.58,7527.16,0.25,1881.79
+2024-02,North England,Sarah Mitchell,Proposal,1,5151.02,5151.02,0.5,2575.51
+2024-02,North England,Sarah Mitchell,Negotiation,3,7776.31,23328.93,0.75,17496.7
+2024-02,North England,Sarah Mitchell,Closed Won,1,7868.1,7868.1,1.0,7868.1
+2024-02,Scotland,Sarah Mitchell,Lead,8,5323.78,42590.24,0.08,3407.22
+2024-02,Scotland,Sarah Mitchell,Qualified,6,7843.56,47061.36,0.25,11765.34
+2024-02,Scotland,Sarah Mitchell,Proposal,4,7819.33,31277.32,0.5,15638.66
+2024-02,Scotland,Sarah Mitchell,Negotiation,4,6428.64,25714.56,0.75,19285.92
+2024-02,Scotland,Sarah Mitchell,Closed Won,1,6460.85,6460.85,1.0,6460.85
+2024-02,South England,James Okafor,Lead,3,6165.87,18497.61,0.08,1479.81
+2024-02,South England,James Okafor,Qualified,2,8108.34,16216.68,0.25,4054.17
+2024-02,South England,James Okafor,Proposal,5,3706.76,18533.8,0.5,9266.9
+2024-02,South England,James Okafor,Negotiation,4,5145.12,20580.48,0.75,15435.36
+2024-02,London,James Okafor,Lead,1,5889.59,5889.59,0.08,471.17
+2024-02,London,James Okafor,Qualified,3,4643.65,13930.95,0.25,3482.74
+2024-02,London,James Okafor,Proposal,5,5039.96,25199.8,0.5,12599.9
+2024-02,London,James Okafor,Negotiation,4,4749.7,18998.8,0.75,14249.1
+2024-02,London,James Okafor,Closed Won,4,6338.12,25352.48,1.0,25352.48
+2024-02,Midlands,James Okafor,Lead,4,7982.3,31929.2,0.08,2554.34
+2024-02,Midlands,James Okafor,Qualified,1,7193.8,7193.8,0.25,1798.45
+2024-02,Midlands,James Okafor,Proposal,5,6906.98,34534.9,0.5,17267.45
+2024-02,Midlands,James Okafor,Negotiation,1,7032.48,7032.48,0.75,5274.36
+2024-02,Midlands,James Okafor,Closed Won,5,7095.09,35475.45,1.0,35475.45
+2024-02,North England,James Okafor,Lead,4,4371.93,17487.72,0.08,1399.02
+2024-02,North England,James Okafor,Qualified,1,6355.1,6355.1,0.25,1588.78
+2024-02,North England,James Okafor,Proposal,1,6597.3,6597.3,0.5,3298.65
+2024-02,North England,James Okafor,Negotiation,2,7628.48,15256.96,0.75,11442.72
+2024-02,North England,James Okafor,Closed Won,4,7038.55,28154.2,1.0,28154.2
+2024-02,Scotland,James Okafor,Lead,1,5374.39,5374.39,0.08,429.95
+2024-02,Scotland,James Okafor,Qualified,3,5738.01,17214.03,0.25,4303.51
+2024-02,Scotland,James Okafor,Proposal,4,6476.64,25906.56,0.5,12953.28
+2024-02,Scotland,James Okafor,Negotiation,4,5490.29,21961.16,0.75,16470.87
+2024-02,Scotland,James Okafor,Closed Won,2,5618.95,11237.9,1.0,11237.9
+2024-02,South England,Priya Sharma,Lead,3,8084.94,24254.82,0.08,1940.39
+2024-02,South England,Priya Sharma,Negotiation,1,5652.79,5652.79,0.75,4239.59
+2024-02,South England,Priya Sharma,Closed Won,3,4252.07,12756.21,1.0,12756.21
+2024-02,London,Priya Sharma,Qualified,5,6934.31,34671.55,0.25,8667.89
+2024-02,London,Priya Sharma,Proposal,2,5988.63,11977.26,0.5,5988.63
+2024-02,London,Priya Sharma,Negotiation,2,6991.47,13982.94,0.75,10487.2
+2024-02,Midlands,Priya Sharma,Lead,8,5109.61,40876.88,0.08,3270.15
+2024-02,Midlands,Priya Sharma,Qualified,2,6960.91,13921.82,0.25,3480.45
+2024-02,Midlands,Priya Sharma,Proposal,3,6595.21,19785.63,0.5,9892.82
+2024-02,Midlands,Priya Sharma,Negotiation,4,7443.08,29772.32,0.75,22329.24
+2024-02,Midlands,Priya Sharma,Closed Won,2,5386.56,10773.12,1.0,10773.12
+2024-02,North England,Priya Sharma,Lead,6,3864.93,23189.58,0.08,1855.17
+2024-02,North England,Priya Sharma,Qualified,8,6773.14,54185.12,0.25,13546.28
+2024-02,North England,Priya Sharma,Proposal,3,4773.41,14320.23,0.5,7160.11
+2024-02,North England,Priya Sharma,Negotiation,1,6453.06,6453.06,0.75,4839.8
+2024-02,North England,Priya Sharma,Closed Won,3,4114.72,12344.16,1.0,12344.16
+2024-02,Scotland,Priya Sharma,Lead,6,5125.55,30753.3,0.08,2460.26
+2024-02,Scotland,Priya Sharma,Proposal,2,5627.77,11255.54,0.5,5627.77
+2024-02,Scotland,Priya Sharma,Negotiation,1,4116.66,4116.66,0.75,3087.49
+2024-02,Scotland,Priya Sharma,Closed Won,2,5366.57,10733.14,1.0,10733.14
+2024-02,South England,Tom Hendricks,Lead,8,8728.18,69825.44,0.08,5586.04
+2024-02,South England,Tom Hendricks,Qualified,5,6805.66,34028.3,0.25,8507.08
+2024-02,South England,Tom Hendricks,Proposal,2,6348.72,12697.44,0.5,6348.72
+2024-02,South England,Tom Hendricks,Negotiation,4,5341.66,21366.64,0.75,16024.98
+2024-02,South England,Tom Hendricks,Closed Won,3,7129.61,21388.83,1.0,21388.83
+2024-02,London,Tom Hendricks,Lead,5,4803.07,24015.35,0.08,1921.23
+2024-02,London,Tom Hendricks,Qualified,1,7416.71,7416.71,0.25,1854.18
+2024-02,London,Tom Hendricks,Negotiation,3,4340.09,13020.27,0.75,9765.2
+2024-02,London,Tom Hendricks,Closed Won,3,5729.96,17189.88,1.0,17189.88
+2024-02,Midlands,Tom Hendricks,Lead,3,6525.62,19576.86,0.08,1566.15
+2024-02,Midlands,Tom Hendricks,Qualified,3,5012.05,15036.15,0.25,3759.04
+2024-02,Midlands,Tom Hendricks,Proposal,3,6226.05,18678.15,0.5,9339.08
+2024-02,Midlands,Tom Hendricks,Negotiation,1,8705.89,8705.89,0.75,6529.42
+2024-02,Midlands,Tom Hendricks,Closed Won,1,4532.91,4532.91,1.0,4532.91
+2024-02,North England,Tom Hendricks,Lead,1,7450.05,7450.05,0.08,596.0
+2024-02,North England,Tom Hendricks,Qualified,6,4757.79,28546.74,0.25,7136.69
+2024-02,North England,Tom Hendricks,Proposal,5,7972.48,39862.4,0.5,19931.2
+2024-02,North England,Tom Hendricks,Negotiation,1,6471.34,6471.34,0.75,4853.51
+2024-02,North England,Tom Hendricks,Closed Won,1,5957.15,5957.15,1.0,5957.15
+2024-02,Scotland,Tom Hendricks,Lead,3,5941.53,17824.59,0.08,1425.97
+2024-02,Scotland,Tom Hendricks,Qualified,1,6316.46,6316.46,0.25,1579.12
+2024-02,Scotland,Tom Hendricks,Proposal,5,6041.98,30209.9,0.5,15104.95
+2024-02,Scotland,Tom Hendricks,Negotiation,4,7530.63,30122.52,0.75,22591.89
+2024-02,Scotland,Tom Hendricks,Closed Won,2,5682.96,11365.92,1.0,11365.92
+2024-02,South England,Chloe Barnes,Lead,5,7701.04,38505.2,0.08,3080.42
+2024-02,South England,Chloe Barnes,Qualified,6,6812.57,40875.42,0.25,10218.85
+2024-02,South England,Chloe Barnes,Proposal,3,6196.79,18590.37,0.5,9295.18
+2024-02,South England,Chloe Barnes,Negotiation,2,7310.54,14621.08,0.75,10965.81
+2024-02,South England,Chloe Barnes,Closed Won,5,5821.85,29109.25,1.0,29109.25
+2024-02,London,Chloe Barnes,Lead,5,5550.04,27750.2,0.08,2220.02
+2024-02,London,Chloe Barnes,Qualified,3,5441.3,16323.9,0.25,4080.97
+2024-02,London,Chloe Barnes,Proposal,5,6749.48,33747.4,0.5,16873.7
+2024-02,London,Chloe Barnes,Negotiation,5,7352.95,36764.75,0.75,27573.56
+2024-02,London,Chloe Barnes,Closed Won,4,7134.41,28537.64,1.0,28537.64
+2024-02,Midlands,Chloe Barnes,Lead,1,7122.93,7122.93,0.08,569.83
+2024-02,Midlands,Chloe Barnes,Qualified,5,6059.4,30297.0,0.25,7574.25
+2024-02,Midlands,Chloe Barnes,Proposal,3,5991.85,17975.55,0.5,8987.77
+2024-02,Midlands,Chloe Barnes,Negotiation,5,4653.16,23265.8,0.75,17449.35
+2024-02,Midlands,Chloe Barnes,Closed Won,1,4657.12,4657.12,1.0,4657.12
+2024-02,North England,Chloe Barnes,Lead,2,4065.63,8131.26,0.08,650.5
+2024-02,North England,Chloe Barnes,Qualified,4,7482.86,29931.44,0.25,7482.86
+2024-02,North England,Chloe Barnes,Proposal,2,7640.26,15280.52,0.5,7640.26
+2024-02,North England,Chloe Barnes,Closed Won,5,5731.2,28656.0,1.0,28656.0
+2024-02,Scotland,Chloe Barnes,Lead,1,5055.6,5055.6,0.08,404.45
+2024-02,Scotland,Chloe Barnes,Qualified,1,4030.91,4030.91,0.25,1007.73
+2024-02,Scotland,Chloe Barnes,Proposal,2,4648.86,9297.72,0.5,4648.86
+2024-02,Scotland,Chloe Barnes,Negotiation,3,5373.18,16119.54,0.75,12089.66
+2024-03,South England,Sarah Mitchell,Lead,4,5432.66,21730.64,0.08,1738.45
+2024-03,South England,Sarah Mitchell,Qualified,7,5186.01,36302.07,0.25,9075.52
+2024-03,South England,Sarah Mitchell,Proposal,4,4149.12,16596.48,0.5,8298.24
+2024-03,South England,Sarah Mitchell,Negotiation,4,6488.44,25953.76,0.75,19465.32
+2024-03,London,Sarah Mitchell,Lead,4,5849.9,23399.6,0.08,1871.97
+2024-03,London,Sarah Mitchell,Qualified,8,5432.73,43461.84,0.25,10865.46
+2024-03,London,Sarah Mitchell,Proposal,4,5411.74,21646.96,0.5,10823.48
+2024-03,London,Sarah Mitchell,Negotiation,4,4976.23,19904.92,0.75,14928.69
+2024-03,Midlands,Sarah Mitchell,Lead,8,6405.61,51244.88,0.08,4099.59
+2024-03,Midlands,Sarah Mitchell,Qualified,7,5945.61,41619.27,0.25,10404.82
+2024-03,Midlands,Sarah Mitchell,Proposal,5,6196.14,30980.7,0.5,15490.35
+2024-03,Midlands,Sarah Mitchell,Negotiation,3,5408.71,16226.13,0.75,12169.6
+2024-03,Midlands,Sarah Mitchell,Closed Won,5,7358.33,36791.65,1.0,36791.65
+2024-03,North England,Sarah Mitchell,Lead,4,4066.24,16264.96,0.08,1301.2
+2024-03,North England,Sarah Mitchell,Qualified,3,6905.99,20717.97,0.25,5179.49
+2024-03,North England,Sarah Mitchell,Proposal,3,5531.1,16593.3,0.5,8296.65
+2024-03,North England,Sarah Mitchell,Negotiation,4,5700.45,22801.8,0.75,17101.35
+2024-03,North England,Sarah Mitchell,Closed Won,2,6186.34,12372.68,1.0,12372.68
+2024-03,Scotland,Sarah Mitchell,Lead,5,4113.99,20569.95,0.08,1645.6
+2024-03,Scotland,Sarah Mitchell,Qualified,5,5030.15,25150.75,0.25,6287.69
+2024-03,Scotland,Sarah Mitchell,Proposal,4,7965.61,31862.44,0.5,15931.22
+2024-03,Scotland,Sarah Mitchell,Negotiation,4,5170.85,20683.4,0.75,15512.55
+2024-03,Scotland,Sarah Mitchell,Closed Won,6,5643.37,33860.22,1.0,33860.22
+2024-03,South England,James Okafor,Lead,5,5336.95,26684.75,0.08,2134.78
+2024-03,South England,James Okafor,Qualified,6,3991.91,23951.46,0.25,5987.86
+2024-03,South England,James Okafor,Proposal,5,3795.11,18975.55,0.5,9487.77
+2024-03,South England,James Okafor,Negotiation,5,6798.66,33993.3,0.75,25494.98
+2024-03,South England,James Okafor,Closed Won,3,7330.62,21991.86,1.0,21991.86
+2024-03,London,James Okafor,Lead,1,7598.65,7598.65,0.08,607.89
+2024-03,London,James Okafor,Qualified,6,4151.83,24910.98,0.25,6227.74
+2024-03,London,James Okafor,Proposal,5,6730.22,33651.1,0.5,16825.55
+2024-03,London,James Okafor,Negotiation,1,7433.49,7433.49,0.75,5575.12
+2024-03,Midlands,James Okafor,Lead,4,6342.18,25368.72,0.08,2029.5
+2024-03,Midlands,James Okafor,Qualified,2,4448.73,8897.46,0.25,2224.36
+2024-03,Midlands,James Okafor,Proposal,1,7855.57,7855.57,0.5,3927.78
+2024-03,Midlands,James Okafor,Negotiation,4,6413.31,25653.24,0.75,19239.93
+2024-03,Midlands,James Okafor,Closed Won,2,4872.75,9745.5,1.0,9745.5
+2024-03,North England,James Okafor,Lead,6,5421.01,32526.06,0.08,2602.08
+2024-03,North England,James Okafor,Qualified,7,4530.25,31711.75,0.25,7927.94
+2024-03,North England,James Okafor,Proposal,3,5954.74,17864.22,0.5,8932.11
+2024-03,North England,James Okafor,Negotiation,4,6122.77,24491.08,0.75,18368.31
+2024-03,North England,James Okafor,Closed Won,3,6589.08,19767.24,1.0,19767.24
+2024-03,Scotland,James Okafor,Lead,1,3856.75,3856.75,0.08,308.54
+2024-03,Scotland,James Okafor,Qualified,2,5050.13,10100.26,0.25,2525.07
+2024-03,Scotland,James Okafor,Proposal,1,6486.44,6486.44,0.5,3243.22
+2024-03,Scotland,James Okafor,Negotiation,4,7463.29,29853.16,0.75,22389.87
+2024-03,Scotland,James Okafor,Closed Won,3,6004.39,18013.17,1.0,18013.17
+2024-03,South England,Priya Sharma,Lead,6,6300.59,37803.54,0.08,3024.28
+2024-03,South England,Priya Sharma,Qualified,8,7554.62,60436.96,0.25,15109.24
+2024-03,South England,Priya Sharma,Proposal,2,6248.37,12496.74,0.5,6248.37
+2024-03,South England,Priya Sharma,Negotiation,2,6891.76,13783.52,0.75,10337.64
+2024-03,South England,Priya Sharma,Closed Won,1,7739.26,7739.26,1.0,7739.26
+2024-03,London,Priya Sharma,Lead,4,5013.54,20054.16,0.08,1604.33
+2024-03,London,Priya Sharma,Qualified,1,3636.89,3636.89,0.25,909.22
+2024-03,London,Priya Sharma,Proposal,4,5942.04,23768.16,0.5,11884.08
+2024-03,London,Priya Sharma,Closed Won,2,4684.2,9368.4,1.0,9368.4
+2024-03,Midlands,Priya Sharma,Lead,4,6248.58,24994.32,0.08,1999.55
+2024-03,Midlands,Priya Sharma,Qualified,5,7628.36,38141.8,0.25,9535.45
+2024-03,Midlands,Priya Sharma,Proposal,1,5124.63,5124.63,0.5,2562.32
+2024-03,Midlands,Priya Sharma,Closed Won,5,5585.54,27927.7,1.0,27927.7
+2024-03,North England,Priya Sharma,Lead,7,7509.41,52565.87,0.08,4205.27
+2024-03,North England,Priya Sharma,Qualified,1,6760.93,6760.93,0.25,1690.23
+2024-03,North England,Priya Sharma,Proposal,2,3774.59,7549.18,0.5,3774.59
+2024-03,North England,Priya Sharma,Negotiation,1,7163.54,7163.54,0.75,5372.65
+2024-03,North England,Priya Sharma,Closed Won,2,7953.33,15906.66,1.0,15906.66
+2024-03,Scotland,Priya Sharma,Lead,6,6216.34,37298.04,0.08,2983.84
+2024-03,Scotland,Priya Sharma,Qualified,3,6163.48,18490.44,0.25,4622.61
+2024-03,Scotland,Priya Sharma,Proposal,1,4411.78,4411.78,0.5,2205.89
+2024-03,Scotland,Priya Sharma,Closed Won,5,5828.9,29144.5,1.0,29144.5
+2024-03,South England,Tom Hendricks,Lead,8,6477.85,51822.8,0.08,4145.82
+2024-03,South England,Tom Hendricks,Qualified,3,7347.09,22041.27,0.25,5510.32
+2024-03,South England,Tom Hendricks,Proposal,3,4387.56,13162.68,0.5,6581.34
+2024-03,South England,Tom Hendricks,Negotiation,1,4301.06,4301.06,0.75,3225.8
+2024-03,South England,Tom Hendricks,Closed Won,1,6578.24,6578.24,1.0,6578.24
+2024-03,London,Tom Hendricks,Lead,4,5942.8,23771.2,0.08,1901.7
+2024-03,London,Tom Hendricks,Qualified,1,5152.25,5152.25,0.25,1288.06
+2024-03,London,Tom Hendricks,Proposal,5,5179.95,25899.75,0.5,12949.88
+2024-03,London,Tom Hendricks,Negotiation,5,7050.49,35252.45,0.75,26439.34
+2024-03,London,Tom Hendricks,Closed Won,2,6951.66,13903.32,1.0,13903.32
+2024-03,Midlands,Tom Hendricks,Qualified,1,6682.99,6682.99,0.25,1670.75
+2024-03,Midlands,Tom Hendricks,Proposal,5,6461.58,32307.9,0.5,16153.95
+2024-03,Midlands,Tom Hendricks,Negotiation,1,5461.67,5461.67,0.75,4096.25
+2024-03,Midlands,Tom Hendricks,Closed Won,2,8343.28,16686.56,1.0,16686.56
+2024-03,North England,Tom Hendricks,Lead,9,7086.33,63776.97,0.08,5102.16
+2024-03,North England,Tom Hendricks,Qualified,5,6381.71,31908.55,0.25,7977.14
+2024-03,North England,Tom Hendricks,Proposal,2,8382.98,16765.96,0.5,8382.98
+2024-03,North England,Tom Hendricks,Negotiation,4,4513.25,18053.0,0.75,13539.75
+2024-03,Scotland,Tom Hendricks,Lead,5,4617.65,23088.25,0.08,1847.06
+2024-03,Scotland,Tom Hendricks,Qualified,8,5083.38,40667.04,0.25,10166.76
+2024-03,Scotland,Tom Hendricks,Proposal,1,5529.52,5529.52,0.5,2764.76
+2024-03,Scotland,Tom Hendricks,Negotiation,2,5011.8,10023.6,0.75,7517.7
+2024-03,Scotland,Tom Hendricks,Closed Won,1,3827.91,3827.91,1.0,3827.91
+2024-03,South England,Chloe Barnes,Lead,5,4885.49,24427.45,0.08,1954.2
+2024-03,South England,Chloe Barnes,Proposal,5,4464.43,22322.15,0.5,11161.08
+2024-03,South England,Chloe Barnes,Negotiation,3,6924.51,20773.53,0.75,15580.15
+2024-03,South England,Chloe Barnes,Closed Won,5,4267.48,21337.4,1.0,21337.4
+2024-03,London,Chloe Barnes,Lead,6,7376.7,44260.2,0.08,3540.82
+2024-03,London,Chloe Barnes,Qualified,1,5797.95,5797.95,0.25,1449.49
+2024-03,London,Chloe Barnes,Proposal,1,7853.31,7853.31,0.5,3926.66
+2024-03,London,Chloe Barnes,Negotiation,5,7717.34,38586.7,0.75,28940.02
+2024-03,London,Chloe Barnes,Closed Won,5,8955.18,44775.9,1.0,44775.9
+2024-03,Midlands,Chloe Barnes,Lead,1,7295.35,7295.35,0.08,583.63
+2024-03,Midlands,Chloe Barnes,Qualified,2,8431.0,16862.0,0.25,4215.5
+2024-03,Midlands,Chloe Barnes,Proposal,3,5428.25,16284.75,0.5,8142.38
+2024-03,Midlands,Chloe Barnes,Closed Won,3,6303.74,18911.22,1.0,18911.22
+2024-03,North England,Chloe Barnes,Qualified,7,7904.84,55333.88,0.25,13833.47
+2024-03,North England,Chloe Barnes,Proposal,1,8764.15,8764.15,0.5,4382.07
+2024-03,North England,Chloe Barnes,Negotiation,4,4154.88,16619.52,0.75,12464.64
+2024-03,North England,Chloe Barnes,Closed Won,4,4104.06,16416.24,1.0,16416.24
+2024-03,Scotland,Chloe Barnes,Lead,4,6777.25,27109.0,0.08,2168.72
+2024-03,Scotland,Chloe Barnes,Qualified,3,5766.41,17299.23,0.25,4324.81
+2024-03,Scotland,Chloe Barnes,Proposal,3,7236.09,21708.27,0.5,10854.14
+2024-03,Scotland,Chloe Barnes,Negotiation,5,4954.56,24772.8,0.75,18579.6
+2024-03,Scotland,Chloe Barnes,Closed Won,1,6005.4,6005.4,1.0,6005.4
+2024-04,South England,Sarah Mitchell,Lead,4,5008.87,20035.48,0.08,1602.84
+2024-04,South England,Sarah Mitchell,Qualified,5,5531.47,27657.35,0.25,6914.34
+2024-04,South England,Sarah Mitchell,Proposal,3,7940.07,23820.21,0.5,11910.1
+2024-04,South England,Sarah Mitchell,Negotiation,3,4123.88,12371.64,0.75,9278.73
+2024-04,South England,Sarah Mitchell,Closed Won,3,5490.02,16470.06,1.0,16470.06
+2024-04,London,Sarah Mitchell,Lead,4,6578.47,26313.88,0.08,2105.11
+2024-04,London,Sarah Mitchell,Qualified,3,5957.97,17873.91,0.25,4468.48
+2024-04,London,Sarah Mitchell,Proposal,1,5273.9,5273.9,0.5,2636.95
+2024-04,London,Sarah Mitchell,Closed Won,4,7691.68,30766.72,1.0,30766.72
+2024-04,Midlands,Sarah Mitchell,Lead,1,7921.14,7921.14,0.08,633.69
+2024-04,Midlands,Sarah Mitchell,Qualified,2,3823.23,7646.46,0.25,1911.62
+2024-04,Midlands,Sarah Mitchell,Proposal,2,4576.04,9152.08,0.5,4576.04
+2024-04,Midlands,Sarah Mitchell,Negotiation,2,7773.36,15546.72,0.75,11660.04
+2024-04,Midlands,Sarah Mitchell,Closed Won,6,7607.37,45644.22,1.0,45644.22
+2024-04,North England,Sarah Mitchell,Lead,8,7539.58,60316.64,0.08,4825.33
+2024-04,North England,Sarah Mitchell,Qualified,8,3716.08,29728.64,0.25,7432.16
+2024-04,North England,Sarah Mitchell,Proposal,2,7288.47,14576.94,0.5,7288.47
+2024-04,North England,Sarah Mitchell,Negotiation,3,6628.51,19885.53,0.75,14914.15
+2024-04,North England,Sarah Mitchell,Closed Won,1,6415.5,6415.5,1.0,6415.5
+2024-04,Scotland,Sarah Mitchell,Lead,7,5382.6,37678.2,0.08,3014.26
+2024-04,Scotland,Sarah Mitchell,Qualified,7,5997.56,41982.92,0.25,10495.73
+2024-04,Scotland,Sarah Mitchell,Proposal,3,7544.42,22633.26,0.5,11316.63
+2024-04,Scotland,Sarah Mitchell,Negotiation,1,7220.21,7220.21,0.75,5415.16
+2024-04,Scotland,Sarah Mitchell,Closed Won,1,7575.15,7575.15,1.0,7575.15
+2024-04,South England,James Okafor,Lead,3,5924.76,17774.28,0.08,1421.94
+2024-04,South England,James Okafor,Qualified,9,6072.6,54653.4,0.25,13663.35
+2024-04,South England,James Okafor,Proposal,5,4035.47,20177.35,0.5,10088.67
+2024-04,South England,James Okafor,Negotiation,4,5293.8,21175.2,0.75,15881.4
+2024-04,South England,James Okafor,Closed Won,3,5907.63,17722.89,1.0,17722.89
+2024-04,London,James Okafor,Lead,7,4895.68,34269.76,0.08,2741.58
+2024-04,London,James Okafor,Qualified,9,7596.27,68366.43,0.25,17091.61
+2024-04,London,James Okafor,Proposal,4,5429.65,21718.6,0.5,10859.3
+2024-04,London,James Okafor,Negotiation,6,6983.31,41899.86,0.75,31424.9
+2024-04,London,James Okafor,Closed Won,3,4656.41,13969.23,1.0,13969.23
+2024-04,Midlands,James Okafor,Lead,5,4374.16,21870.8,0.08,1749.66
+2024-04,Midlands,James Okafor,Qualified,1,6248.25,6248.25,0.25,1562.06
+2024-04,Midlands,James Okafor,Negotiation,1,6956.82,6956.82,0.75,5217.61
+2024-04,Midlands,James Okafor,Closed Won,2,4424.84,8849.68,1.0,8849.68
+2024-04,North England,James Okafor,Lead,1,4996.37,4996.37,0.08,399.71
+2024-04,North England,James Okafor,Qualified,2,4076.34,8152.68,0.25,2038.17
+2024-04,North England,James Okafor,Proposal,1,7644.06,7644.06,0.5,3822.03
+2024-04,North England,James Okafor,Negotiation,3,4334.56,13003.68,0.75,9752.76
+2024-04,North England,James Okafor,Closed Won,5,4416.04,22080.2,1.0,22080.2
+2024-04,Scotland,James Okafor,Lead,4,4190.59,16762.36,0.08,1340.99
+2024-04,Scotland,James Okafor,Qualified,6,7035.98,42215.88,0.25,10553.97
+2024-04,Scotland,James Okafor,Proposal,3,8233.78,24701.34,0.5,12350.67
+2024-04,Scotland,James Okafor,Closed Won,2,4145.48,8290.96,1.0,8290.96
+2024-04,South England,Priya Sharma,Lead,8,7545.89,60367.12,0.08,4829.37
+2024-04,South England,Priya Sharma,Qualified,5,7794.55,38972.75,0.25,9743.19
+2024-04,South England,Priya Sharma,Proposal,5,6947.5,34737.5,0.5,17368.75
+2024-04,South England,Priya Sharma,Negotiation,4,6088.08,24352.32,0.75,18264.24
+2024-04,South England,Priya Sharma,Closed Won,5,5261.73,26308.65,1.0,26308.65
+2024-04,London,Priya Sharma,Lead,8,4420.72,35365.76,0.08,2829.26
+2024-04,London,Priya Sharma,Qualified,8,7124.52,56996.16,0.25,14249.04
+2024-04,London,Priya Sharma,Proposal,2,4694.83,9389.66,0.5,4694.83
+2024-04,London,Priya Sharma,Negotiation,5,7810.72,39053.6,0.75,29290.2
+2024-04,London,Priya Sharma,Closed Won,2,5163.05,10326.1,1.0,10326.1
+2024-04,Midlands,Priya Sharma,Lead,7,8268.93,57882.51,0.08,4630.6
+2024-04,Midlands,Priya Sharma,Qualified,9,4794.37,43149.33,0.25,10787.33
+2024-04,Midlands,Priya Sharma,Negotiation,2,4466.73,8933.46,0.75,6700.09
+2024-04,Midlands,Priya Sharma,Closed Won,3,5641.93,16925.79,1.0,16925.79
+2024-04,North England,Priya Sharma,Lead,6,5521.29,33127.74,0.08,2650.22
+2024-04,North England,Priya Sharma,Qualified,7,7110.95,49776.65,0.25,12444.16
+2024-04,North England,Priya Sharma,Negotiation,2,4616.37,9232.74,0.75,6924.56
+2024-04,Scotland,Priya Sharma,Lead,9,6062.06,54558.54,0.08,4364.68
+2024-04,Scotland,Priya Sharma,Qualified,8,4673.07,37384.56,0.25,9346.14
+2024-04,Scotland,Priya Sharma,Proposal,1,4231.19,4231.19,0.5,2115.59
+2024-04,Scotland,Priya Sharma,Negotiation,2,5181.64,10363.28,0.75,7772.46
+2024-04,Scotland,Priya Sharma,Closed Won,4,4332.21,17328.84,1.0,17328.84
+2024-04,South England,Tom Hendricks,Lead,2,4403.77,8807.54,0.08,704.6
+2024-04,South England,Tom Hendricks,Qualified,2,4069.31,8138.62,0.25,2034.65
+2024-04,South England,Tom Hendricks,Proposal,5,7382.17,36910.85,0.5,18455.42
+2024-04,South England,Tom Hendricks,Negotiation,5,6982.33,34911.65,0.75,26183.74
+2024-04,London,Tom Hendricks,Lead,7,3988.02,27916.14,0.08,2233.29
+2024-04,London,Tom Hendricks,Qualified,2,7910.66,15821.32,0.25,3955.33
+2024-04,London,Tom Hendricks,Proposal,6,4167.49,25004.94,0.5,12502.47
+2024-04,London,Tom Hendricks,Negotiation,4,5087.18,20348.72,0.75,15261.54
+2024-04,London,Tom Hendricks,Closed Won,5,5109.1,25545.5,1.0,25545.5
+2024-04,Midlands,Tom Hendricks,Lead,2,7215.15,14430.3,0.08,1154.42
+2024-04,Midlands,Tom Hendricks,Qualified,3,5353.57,16060.71,0.25,4015.18
+2024-04,Midlands,Tom Hendricks,Proposal,1,6068.27,6068.27,0.5,3034.14
+2024-04,Midlands,Tom Hendricks,Negotiation,1,6733.69,6733.69,0.75,5050.27
+2024-04,Midlands,Tom Hendricks,Closed Won,1,4673.62,4673.62,1.0,4673.62
+2024-04,North England,Tom Hendricks,Lead,4,5483.73,21934.92,0.08,1754.79
+2024-04,North England,Tom Hendricks,Qualified,7,5499.97,38499.79,0.25,9624.95
+2024-04,North England,Tom Hendricks,Negotiation,4,4652.79,18611.16,0.75,13958.37
+2024-04,North England,Tom Hendricks,Closed Won,3,7792.06,23376.18,1.0,23376.18
+2024-04,Scotland,Tom Hendricks,Lead,2,8825.03,17650.06,0.08,1412.0
+2024-04,Scotland,Tom Hendricks,Qualified,9,8342.77,75084.93,0.25,18771.23
+2024-04,Scotland,Tom Hendricks,Proposal,6,7202.39,43214.34,0.5,21607.17
+2024-04,Scotland,Tom Hendricks,Negotiation,4,6803.25,27213.0,0.75,20409.75
+2024-04,Scotland,Tom Hendricks,Closed Won,5,7637.14,38185.7,1.0,38185.7
+2024-04,South England,Chloe Barnes,Lead,6,5859.03,35154.18,0.08,2812.33
+2024-04,South England,Chloe Barnes,Qualified,6,6369.0,38214.0,0.25,9553.5
+2024-04,South England,Chloe Barnes,Proposal,6,4937.3,29623.8,0.5,14811.9
+2024-04,South England,Chloe Barnes,Negotiation,5,4960.65,24803.25,0.75,18602.44
+2024-04,South England,Chloe Barnes,Closed Won,4,5419.44,21677.76,1.0,21677.76
+2024-04,London,Chloe Barnes,Lead,3,6182.62,18547.86,0.08,1483.83
+2024-04,London,Chloe Barnes,Qualified,2,4876.6,9753.2,0.25,2438.3
+2024-04,London,Chloe Barnes,Proposal,4,4243.62,16974.48,0.5,8487.24
+2024-04,London,Chloe Barnes,Negotiation,2,8463.06,16926.12,0.75,12694.59
+2024-04,London,Chloe Barnes,Closed Won,4,5196.09,20784.36,1.0,20784.36
+2024-04,Midlands,Chloe Barnes,Lead,6,6669.46,40016.76,0.08,3201.34
+2024-04,Midlands,Chloe Barnes,Qualified,8,4736.18,37889.44,0.25,9472.36
+2024-04,Midlands,Chloe Barnes,Proposal,3,5104.29,15312.87,0.5,7656.44
+2024-04,Midlands,Chloe Barnes,Negotiation,1,8180.94,8180.94,0.75,6135.7
+2024-04,Midlands,Chloe Barnes,Closed Won,4,7206.31,28825.24,1.0,28825.24
+2024-04,North England,Chloe Barnes,Lead,4,5396.31,21585.24,0.08,1726.82
+2024-04,North England,Chloe Barnes,Qualified,1,4054.32,4054.32,0.25,1013.58
+2024-04,North England,Chloe Barnes,Proposal,1,4786.07,4786.07,0.5,2393.03
+2024-04,North England,Chloe Barnes,Negotiation,3,4429.84,13289.52,0.75,9967.14
+2024-04,North England,Chloe Barnes,Closed Won,1,8150.33,8150.33,1.0,8150.33
+2024-04,Scotland,Chloe Barnes,Lead,3,4309.29,12927.87,0.08,1034.23
+2024-04,Scotland,Chloe Barnes,Qualified,2,6829.13,13658.26,0.25,3414.57
+2024-04,Scotland,Chloe Barnes,Proposal,3,4775.42,14326.26,0.5,7163.13
+2024-04,Scotland,Chloe Barnes,Negotiation,5,6478.34,32391.7,0.75,24293.78
+2024-04,Scotland,Chloe Barnes,Closed Won,2,4483.22,8966.44,1.0,8966.44
+2024-05,South England,Sarah Mitchell,Lead,5,4528.84,22644.2,0.08,1811.54
+2024-05,South England,Sarah Mitchell,Qualified,8,7479.76,59838.08,0.25,14959.52
+2024-05,South England,Sarah Mitchell,Proposal,2,6877.96,13755.92,0.5,6877.96
+2024-05,South England,Sarah Mitchell,Negotiation,6,8048.69,48292.14,0.75,36219.1
+2024-05,South England,Sarah Mitchell,Closed Won,4,6174.65,24698.6,1.0,24698.6
+2024-05,London,Sarah Mitchell,Lead,4,4954.56,19818.24,0.08,1585.46
+2024-05,London,Sarah Mitchell,Qualified,1,5619.41,5619.41,0.25,1404.85
+2024-05,London,Sarah Mitchell,Proposal,1,4406.84,4406.84,0.5,2203.42
+2024-05,London,Sarah Mitchell,Negotiation,3,4308.09,12924.27,0.75,9693.2
+2024-05,London,Sarah Mitchell,Closed Won,6,7126.83,42760.98,1.0,42760.98
+2024-05,Midlands,Sarah Mitchell,Lead,4,8736.97,34947.88,0.08,2795.83
+2024-05,Midlands,Sarah Mitchell,Qualified,6,6188.51,37131.06,0.25,9282.76
+2024-05,Midlands,Sarah Mitchell,Proposal,6,5261.28,31567.68,0.5,15783.84
+2024-05,Midlands,Sarah Mitchell,Negotiation,1,5628.67,5628.67,0.75,4221.5
+2024-05,Midlands,Sarah Mitchell,Closed Won,6,5579.58,33477.48,1.0,33477.48
+2024-05,North England,Sarah Mitchell,Lead,5,7133.28,35666.4,0.08,2853.31
+2024-05,North England,Sarah Mitchell,Qualified,6,7186.05,43116.3,0.25,10779.08
+2024-05,North England,Sarah Mitchell,Proposal,1,8365.97,8365.97,0.5,4182.98
+2024-05,North England,Sarah Mitchell,Negotiation,4,4157.07,16628.28,0.75,12471.21
+2024-05,North England,Sarah Mitchell,Closed Won,4,7129.93,28519.72,1.0,28519.72
+2024-05,Scotland,Sarah Mitchell,Lead,6,4966.48,29798.88,0.08,2383.91
+2024-05,Scotland,Sarah Mitchell,Qualified,9,5050.95,45458.55,0.25,11364.64
+2024-05,Scotland,Sarah Mitchell,Proposal,5,7072.44,35362.2,0.5,17681.1
+2024-05,Scotland,Sarah Mitchell,Negotiation,2,7215.41,14430.82,0.75,10823.11
+2024-05,Scotland,Sarah Mitchell,Closed Won,3,6913.14,20739.42,1.0,20739.42
+2024-05,South England,James Okafor,Lead,8,4611.03,36888.24,0.08,2951.06
+2024-05,South England,James Okafor,Qualified,9,4806.15,43255.35,0.25,10813.84
+2024-05,South England,James Okafor,Proposal,2,6700.97,13401.94,0.5,6700.97
+2024-05,South England,James Okafor,Negotiation,4,6036.28,24145.12,0.75,18108.84
+2024-05,South England,James Okafor,Closed Won,5,4300.52,21502.6,1.0,21502.6
+2024-05,London,James Okafor,Lead,7,5076.41,35534.87,0.08,2842.79
+2024-05,London,James Okafor,Qualified,3,7946.2,23838.6,0.25,5959.65
+2024-05,London,James Okafor,Negotiation,3,4250.72,12752.16,0.75,9564.12
+2024-05,London,James Okafor,Closed Won,1,7064.75,7064.75,1.0,7064.75
+2024-05,Midlands,James Okafor,Lead,2,5703.72,11407.44,0.08,912.6
+2024-05,Midlands,James Okafor,Qualified,4,4969.88,19879.52,0.25,4969.88
+2024-05,Midlands,James Okafor,Negotiation,2,4832.98,9665.96,0.75,7249.47
+2024-05,Midlands,James Okafor,Closed Won,4,7834.43,31337.72,1.0,31337.72
+2024-05,North England,James Okafor,Lead,2,7065.59,14131.18,0.08,1130.49
+2024-05,North England,James Okafor,Qualified,3,5047.66,15142.98,0.25,3785.74
+2024-05,North England,James Okafor,Proposal,3,5447.54,16342.62,0.5,8171.31
+2024-05,North England,James Okafor,Closed Won,4,6686.0,26744.0,1.0,26744.0
+2024-05,Scotland,James Okafor,Lead,5,7804.88,39024.4,0.08,3121.95
+2024-05,Scotland,James Okafor,Qualified,9,3896.57,35069.13,0.25,8767.28
+2024-05,Scotland,James Okafor,Proposal,3,7807.16,23421.48,0.5,11710.74
+2024-05,Scotland,James Okafor,Negotiation,2,5289.95,10579.9,0.75,7934.92
+2024-05,Scotland,James Okafor,Closed Won,5,8525.58,42627.9,1.0,42627.9
+2024-05,South England,Priya Sharma,Lead,4,8343.25,33373.0,0.08,2669.84
+2024-05,South England,Priya Sharma,Qualified,3,3969.71,11909.13,0.25,2977.28
+2024-05,South England,Priya Sharma,Proposal,4,4231.45,16925.8,0.5,8462.9
+2024-05,South England,Priya Sharma,Negotiation,1,7578.98,7578.98,0.75,5684.23
+2024-05,South England,Priya Sharma,Closed Won,2,6956.61,13913.22,1.0,13913.22
+2024-05,London,Priya Sharma,Lead,3,7370.31,22110.93,0.08,1768.87
+2024-05,London,Priya Sharma,Qualified,4,6813.32,27253.28,0.25,6813.32
+2024-05,London,Priya Sharma,Proposal,6,5415.76,32494.56,0.5,16247.28
+2024-05,London,Priya Sharma,Closed Won,5,5060.34,25301.7,1.0,25301.7
+2024-05,Midlands,Priya Sharma,Lead,6,5250.21,31501.26,0.08,2520.1
+2024-05,Midlands,Priya Sharma,Qualified,1,5742.38,5742.38,0.25,1435.6
+2024-05,Midlands,Priya Sharma,Proposal,6,6166.65,36999.9,0.5,18499.95
+2024-05,Midlands,Priya Sharma,Negotiation,5,8816.1,44080.5,0.75,33060.38
+2024-05,Midlands,Priya Sharma,Closed Won,1,6940.94,6940.94,1.0,6940.94
+2024-05,North England,Priya Sharma,Lead,5,4472.85,22364.25,0.08,1789.14
+2024-05,North England,Priya Sharma,Qualified,1,7747.03,7747.03,0.25,1936.76
+2024-05,North England,Priya Sharma,Proposal,4,7228.09,28912.36,0.5,14456.18
+2024-05,North England,Priya Sharma,Negotiation,1,6703.47,6703.47,0.75,5027.6
+2024-05,North England,Priya Sharma,Closed Won,4,5493.01,21972.04,1.0,21972.04
+2024-05,Scotland,Priya Sharma,Lead,7,4681.7,32771.9,0.08,2621.75
+2024-05,Scotland,Priya Sharma,Qualified,4,6385.84,25543.36,0.25,6385.84
+2024-05,Scotland,Priya Sharma,Proposal,6,6706.95,40241.7,0.5,20120.85
+2024-05,Scotland,Priya Sharma,Negotiation,1,8291.02,8291.02,0.75,6218.27
+2024-05,Scotland,Priya Sharma,Closed Won,5,4966.19,24830.95,1.0,24830.95
+2024-05,South England,Tom Hendricks,Lead,5,4111.79,20558.95,0.08,1644.72
+2024-05,South England,Tom Hendricks,Qualified,7,6669.23,46684.61,0.25,11671.15
+2024-05,South England,Tom Hendricks,Proposal,5,8350.54,41752.7,0.5,20876.35
+2024-05,South England,Tom Hendricks,Negotiation,2,6714.33,13428.66,0.75,10071.49
+2024-05,South England,Tom Hendricks,Closed Won,2,7368.34,14736.68,1.0,14736.68
+2024-05,London,Tom Hendricks,Lead,8,6820.56,54564.48,0.08,4365.16
+2024-05,London,Tom Hendricks,Qualified,1,7186.29,7186.29,0.25,1796.57
+2024-05,London,Tom Hendricks,Proposal,4,3927.01,15708.04,0.5,7854.02
+2024-05,London,Tom Hendricks,Negotiation,1,8428.63,8428.63,0.75,6321.47
+2024-05,London,Tom Hendricks,Closed Won,6,5802.05,34812.3,1.0,34812.3
+2024-05,Midlands,Tom Hendricks,Lead,1,5939.25,5939.25,0.08,475.14
+2024-05,Midlands,Tom Hendricks,Qualified,9,6611.66,59504.94,0.25,14876.24
+2024-05,Midlands,Tom Hendricks,Proposal,4,5156.54,20626.16,0.5,10313.08
+2024-05,Midlands,Tom Hendricks,Negotiation,4,7487.79,29951.16,0.75,22463.37
+2024-05,Midlands,Tom Hendricks,Closed Won,3,4741.09,14223.27,1.0,14223.27
+2024-05,North England,Tom Hendricks,Lead,9,5582.3,50240.7,0.08,4019.26
+2024-05,North England,Tom Hendricks,Qualified,4,7650.99,30603.96,0.25,7650.99
+2024-05,North England,Tom Hendricks,Proposal,4,6194.66,24778.64,0.5,12389.32
+2024-05,North England,Tom Hendricks,Negotiation,4,7729.05,30916.2,0.75,23187.15
+2024-05,North England,Tom Hendricks,Closed Won,1,5630.5,5630.5,1.0,5630.5
+2024-05,Scotland,Tom Hendricks,Lead,4,8662.59,34650.36,0.08,2772.03
+2024-05,Scotland,Tom Hendricks,Qualified,7,7605.9,53241.3,0.25,13310.33
+2024-05,Scotland,Tom Hendricks,Proposal,2,5958.79,11917.58,0.5,5958.79
+2024-05,Scotland,Tom Hendricks,Negotiation,4,7255.99,29023.96,0.75,21767.97
+2024-05,South England,Chloe Barnes,Lead,5,7381.38,36906.9,0.08,2952.55
+2024-05,South England,Chloe Barnes,Qualified,6,6036.51,36219.06,0.25,9054.76
+2024-05,South England,Chloe Barnes,Proposal,3,8308.42,24925.26,0.5,12462.63
+2024-05,South England,Chloe Barnes,Negotiation,6,5504.43,33026.58,0.75,24769.94
+2024-05,South England,Chloe Barnes,Closed Won,3,7158.5,21475.5,1.0,21475.5
+2024-05,London,Chloe Barnes,Lead,2,5262.29,10524.58,0.08,841.97
+2024-05,London,Chloe Barnes,Qualified,1,7607.23,7607.23,0.25,1901.81
+2024-05,London,Chloe Barnes,Proposal,5,7353.8,36769.0,0.5,18384.5
+2024-05,London,Chloe Barnes,Negotiation,3,7967.64,23902.92,0.75,17927.19
+2024-05,London,Chloe Barnes,Closed Won,4,4288.97,17155.88,1.0,17155.88
+2024-05,Midlands,Chloe Barnes,Lead,2,4846.94,9693.88,0.08,775.51
+2024-05,Midlands,Chloe Barnes,Proposal,4,7225.86,28903.44,0.5,14451.72
+2024-05,Midlands,Chloe Barnes,Negotiation,6,7876.4,47258.4,0.75,35443.8
+2024-05,Midlands,Chloe Barnes,Closed Won,6,6079.84,36479.04,1.0,36479.04
+2024-05,North England,Chloe Barnes,Lead,2,4563.63,9127.26,0.08,730.18
+2024-05,North England,Chloe Barnes,Qualified,6,4351.93,26111.58,0.25,6527.9
+2024-05,North England,Chloe Barnes,Proposal,4,7020.35,28081.4,0.5,14040.7
+2024-05,North England,Chloe Barnes,Negotiation,1,5236.48,5236.48,0.75,3927.36
+2024-05,North England,Chloe Barnes,Closed Won,6,6229.58,37377.48,1.0,37377.48
+2024-05,Scotland,Chloe Barnes,Lead,7,6667.21,46670.47,0.08,3733.64
+2024-05,Scotland,Chloe Barnes,Qualified,7,7647.67,53533.69,0.25,13383.42
+2024-05,Scotland,Chloe Barnes,Proposal,2,7965.59,15931.18,0.5,7965.59
+2024-05,Scotland,Chloe Barnes,Negotiation,1,6660.25,6660.25,0.75,4995.19
+2024-05,Scotland,Chloe Barnes,Closed Won,4,4172.92,16691.68,1.0,16691.68
+2024-06,South England,Sarah Mitchell,Lead,5,5675.89,28379.45,0.08,2270.36
+2024-06,South England,Sarah Mitchell,Qualified,7,6201.16,43408.12,0.25,10852.03
+2024-06,South England,Sarah Mitchell,Proposal,3,7073.65,21220.95,0.5,10610.48
+2024-06,South England,Sarah Mitchell,Negotiation,3,6693.33,20079.99,0.75,15059.99
+2024-06,South England,Sarah Mitchell,Closed Won,5,3960.09,19800.45,1.0,19800.45
+2024-06,London,Sarah Mitchell,Lead,8,7082.02,56656.16,0.08,4532.49
+2024-06,London,Sarah Mitchell,Qualified,5,3925.73,19628.65,0.25,4907.16
+2024-06,London,Sarah Mitchell,Proposal,3,7522.31,22566.93,0.5,11283.47
+2024-06,London,Sarah Mitchell,Negotiation,5,6711.67,33558.35,0.75,25168.76
+2024-06,London,Sarah Mitchell,Closed Won,6,4547.73,27286.38,1.0,27286.38
+2024-06,Midlands,Sarah Mitchell,Lead,6,7523.85,45143.1,0.08,3611.45
+2024-06,Midlands,Sarah Mitchell,Qualified,7,4668.23,32677.61,0.25,8169.4
+2024-06,Midlands,Sarah Mitchell,Proposal,1,4106.71,4106.71,0.5,2053.36
+2024-06,Midlands,Sarah Mitchell,Negotiation,5,4586.98,22934.9,0.75,17201.18
+2024-06,Midlands,Sarah Mitchell,Closed Won,3,4265.19,12795.57,1.0,12795.57
+2024-06,North England,Sarah Mitchell,Lead,4,5511.27,22045.08,0.08,1763.61
+2024-06,North England,Sarah Mitchell,Qualified,3,7496.32,22488.96,0.25,5622.24
+2024-06,North England,Sarah Mitchell,Proposal,5,8177.95,40889.75,0.5,20444.88
+2024-06,North England,Sarah Mitchell,Negotiation,3,6771.92,20315.76,0.75,15236.82
+2024-06,North England,Sarah Mitchell,Closed Won,6,7022.84,42137.04,1.0,42137.04
+2024-06,Scotland,Sarah Mitchell,Lead,2,5452.87,10905.74,0.08,872.46
+2024-06,Scotland,Sarah Mitchell,Qualified,2,4473.16,8946.32,0.25,2236.58
+2024-06,Scotland,Sarah Mitchell,Proposal,5,4515.64,22578.2,0.5,11289.1
+2024-06,Scotland,Sarah Mitchell,Negotiation,1,8338.23,8338.23,0.75,6253.67
+2024-06,Scotland,Sarah Mitchell,Closed Won,4,5127.64,20510.56,1.0,20510.56
+2024-06,South England,James Okafor,Lead,4,3979.66,15918.64,0.08,1273.49
+2024-06,South England,James Okafor,Qualified,1,7829.6,7829.6,0.25,1957.4
+2024-06,South England,James Okafor,Proposal,4,4909.87,19639.48,0.5,9819.74
+2024-06,South England,James Okafor,Negotiation,4,5834.68,23338.72,0.75,17504.04
+2024-06,South England,James Okafor,Closed Won,1,8642.48,8642.48,1.0,8642.48
+2024-06,London,James Okafor,Lead,8,5650.59,45204.72,0.08,3616.38
+2024-06,London,James Okafor,Qualified,1,6498.16,6498.16,0.25,1624.54
+2024-06,London,James Okafor,Negotiation,1,6132.04,6132.04,0.75,4599.03
+2024-06,Midlands,James Okafor,Lead,3,6596.78,19790.34,0.08,1583.23
+2024-06,Midlands,James Okafor,Qualified,2,5355.41,10710.82,0.25,2677.7
+2024-06,Midlands,James Okafor,Proposal,6,3769.79,22618.74,0.5,11309.37
+2024-06,Midlands,James Okafor,Negotiation,6,5191.48,31148.88,0.75,23361.66
+2024-06,Midlands,James Okafor,Closed Won,2,4776.72,9553.44,1.0,9553.44
+2024-06,North England,James Okafor,Lead,5,7565.59,37827.95,0.08,3026.24
+2024-06,North England,James Okafor,Qualified,5,7432.63,37163.15,0.25,9290.79
+2024-06,North England,James Okafor,Proposal,1,7012.77,7012.77,0.5,3506.39
+2024-06,North England,James Okafor,Negotiation,2,8009.87,16019.74,0.75,12014.81
+2024-06,North England,James Okafor,Closed Won,3,7749.85,23249.55,1.0,23249.55
+2024-06,Scotland,James Okafor,Lead,4,6900.82,27603.28,0.08,2208.26
+2024-06,Scotland,James Okafor,Qualified,5,4042.55,20212.75,0.25,5053.19
+2024-06,Scotland,James Okafor,Proposal,2,4245.33,8490.66,0.5,4245.33
+2024-06,Scotland,James Okafor,Negotiation,4,6669.06,26676.24,0.75,20007.18
+2024-06,Scotland,James Okafor,Closed Won,1,8557.69,8557.69,1.0,8557.69
+2024-06,South England,Priya Sharma,Lead,2,6818.4,13636.8,0.08,1090.94
+2024-06,South England,Priya Sharma,Qualified,5,8734.85,43674.25,0.25,10918.56
+2024-06,South England,Priya Sharma,Proposal,6,5010.2,30061.2,0.5,15030.6
+2024-06,South England,Priya Sharma,Negotiation,2,8249.02,16498.04,0.75,12373.53
+2024-06,South England,Priya Sharma,Closed Won,2,8301.03,16602.06,1.0,16602.06
+2024-06,London,Priya Sharma,Lead,1,4895.06,4895.06,0.08,391.6
+2024-06,London,Priya Sharma,Qualified,2,7667.27,15334.54,0.25,3833.64
+2024-06,London,Priya Sharma,Proposal,3,4222.37,12667.11,0.5,6333.56
+2024-06,London,Priya Sharma,Negotiation,6,6430.51,38583.06,0.75,28937.29
+2024-06,London,Priya Sharma,Closed Won,4,5758.31,23033.24,1.0,23033.24
+2024-06,Midlands,Priya Sharma,Lead,9,6020.84,54187.56,0.08,4335.0
+2024-06,Midlands,Priya Sharma,Qualified,4,8134.82,32539.28,0.25,8134.82
+2024-06,Midlands,Priya Sharma,Proposal,4,7071.11,28284.44,0.5,14142.22
+2024-06,Midlands,Priya Sharma,Negotiation,5,7314.8,36574.0,0.75,27430.5
+2024-06,Midlands,Priya Sharma,Closed Won,6,5111.7,30670.2,1.0,30670.2
+2024-06,North England,Priya Sharma,Lead,5,8049.19,40245.95,0.08,3219.68
+2024-06,North England,Priya Sharma,Qualified,9,6715.72,60441.48,0.25,15110.37
+2024-06,North England,Priya Sharma,Proposal,3,7324.62,21973.86,0.5,10986.93
+2024-06,North England,Priya Sharma,Negotiation,5,4506.61,22533.05,0.75,16899.79
+2024-06,North England,Priya Sharma,Closed Won,3,6609.13,19827.39,1.0,19827.39
+2024-06,Scotland,Priya Sharma,Lead,1,5431.44,5431.44,0.08,434.52
+2024-06,Scotland,Priya Sharma,Qualified,5,7684.12,38420.6,0.25,9605.15
+2024-06,Scotland,Priya Sharma,Proposal,2,6877.61,13755.22,0.5,6877.61
+2024-06,Scotland,Priya Sharma,Negotiation,4,4913.86,19655.44,0.75,14741.58
+2024-06,Scotland,Priya Sharma,Closed Won,2,6126.6,12253.2,1.0,12253.2
+2024-06,South England,Tom Hendricks,Lead,8,8277.43,66219.44,0.08,5297.56
+2024-06,South England,Tom Hendricks,Qualified,6,3939.55,23637.3,0.25,5909.32
+2024-06,South England,Tom Hendricks,Proposal,4,5906.48,23625.92,0.5,11812.96
+2024-06,South England,Tom Hendricks,Closed Won,2,7498.46,14996.92,1.0,14996.92
+2024-06,London,Tom Hendricks,Lead,1,4260.72,4260.72,0.08,340.86
+2024-06,London,Tom Hendricks,Qualified,1,5824.24,5824.24,0.25,1456.06
+2024-06,London,Tom Hendricks,Proposal,4,5709.18,22836.72,0.5,11418.36
+2024-06,London,Tom Hendricks,Negotiation,2,4759.0,9518.0,0.75,7138.5
+2024-06,London,Tom Hendricks,Closed Won,5,5476.94,27384.7,1.0,27384.7
+2024-06,Midlands,Tom Hendricks,Lead,8,4257.73,34061.84,0.08,2724.95
+2024-06,Midlands,Tom Hendricks,Qualified,4,4438.09,17752.36,0.25,4438.09
+2024-06,Midlands,Tom Hendricks,Proposal,1,5775.72,5775.72,0.5,2887.86
+2024-06,Midlands,Tom Hendricks,Negotiation,2,4328.34,8656.68,0.75,6492.51
+2024-06,Midlands,Tom Hendricks,Closed Won,1,7685.41,7685.41,1.0,7685.41
+2024-06,North England,Tom Hendricks,Lead,6,4699.74,28198.44,0.08,2255.88
+2024-06,North England,Tom Hendricks,Qualified,5,4959.27,24796.35,0.25,6199.09
+2024-06,North England,Tom Hendricks,Proposal,2,7735.64,15471.28,0.5,7735.64
+2024-06,North England,Tom Hendricks,Negotiation,3,7763.1,23289.3,0.75,17466.97
+2024-06,North England,Tom Hendricks,Closed Won,2,8490.16,16980.32,1.0,16980.32
+2024-06,Scotland,Tom Hendricks,Qualified,7,4515.49,31608.43,0.25,7902.11
+2024-06,Scotland,Tom Hendricks,Proposal,2,5027.37,10054.74,0.5,5027.37
+2024-06,Scotland,Tom Hendricks,Negotiation,3,8606.61,25819.83,0.75,19364.87
+2024-06,Scotland,Tom Hendricks,Closed Won,5,5119.99,25599.95,1.0,25599.95
+2024-06,South England,Chloe Barnes,Lead,5,4664.99,23324.95,0.08,1866.0
+2024-06,South England,Chloe Barnes,Qualified,8,5158.69,41269.52,0.25,10317.38
+2024-06,South England,Chloe Barnes,Proposal,5,8035.09,40175.45,0.5,20087.72
+2024-06,South England,Chloe Barnes,Negotiation,5,4868.38,24341.9,0.75,18256.43
+2024-06,South England,Chloe Barnes,Closed Won,1,7027.89,7027.89,1.0,7027.89
+2024-06,London,Chloe Barnes,Lead,6,8487.81,50926.86,0.08,4074.15
+2024-06,London,Chloe Barnes,Proposal,3,8929.51,26788.53,0.5,13394.26
+2024-06,London,Chloe Barnes,Closed Won,4,5497.86,21991.44,1.0,21991.44
+2024-06,Midlands,Chloe Barnes,Lead,4,4737.06,18948.24,0.08,1515.86
+2024-06,Midlands,Chloe Barnes,Qualified,3,6286.84,18860.52,0.25,4715.13
+2024-06,Midlands,Chloe Barnes,Proposal,2,4861.62,9723.24,0.5,4861.62
+2024-06,Midlands,Chloe Barnes,Closed Won,4,3702.31,14809.24,1.0,14809.24
+2024-06,North England,Chloe Barnes,Lead,8,4753.75,38030.0,0.08,3042.4
+2024-06,North England,Chloe Barnes,Qualified,9,4048.51,36436.59,0.25,9109.15
+2024-06,North England,Chloe Barnes,Proposal,1,5301.17,5301.17,0.5,2650.59
+2024-06,North England,Chloe Barnes,Negotiation,5,3894.84,19474.2,0.75,14605.65
+2024-06,North England,Chloe Barnes,Closed Won,2,5529.1,11058.2,1.0,11058.2
+2024-06,Scotland,Chloe Barnes,Lead,3,7416.61,22249.83,0.08,1779.99
+2024-06,Scotland,Chloe Barnes,Qualified,4,6476.07,25904.28,0.25,6476.07
+2024-06,Scotland,Chloe Barnes,Proposal,4,7415.14,29660.56,0.5,14830.28
+2024-06,Scotland,Chloe Barnes,Negotiation,5,4413.93,22069.65,0.75,16552.24
+2024-06,Scotland,Chloe Barnes,Closed Won,4,6472.73,25890.92,1.0,25890.92
+2024-07,South England,Sarah Mitchell,Lead,5,7509.25,37546.25,0.08,3003.7
+2024-07,South England,Sarah Mitchell,Qualified,9,5571.22,50140.98,0.25,12535.25
+2024-07,South England,Sarah Mitchell,Negotiation,1,4719.68,4719.68,0.75,3539.76
+2024-07,South England,Sarah Mitchell,Closed Won,5,8277.59,41387.95,1.0,41387.95
+2024-07,London,Sarah Mitchell,Lead,4,8809.11,35236.44,0.08,2818.92
+2024-07,London,Sarah Mitchell,Qualified,1,7566.4,7566.4,0.25,1891.6
+2024-07,London,Sarah Mitchell,Proposal,3,6122.69,18368.07,0.5,9184.03
+2024-07,London,Sarah Mitchell,Negotiation,4,3962.51,15850.04,0.75,11887.53
+2024-07,London,Sarah Mitchell,Closed Won,3,4073.59,12220.77,1.0,12220.77
+2024-07,Midlands,Sarah Mitchell,Lead,7,7685.34,53797.38,0.08,4303.79
+2024-07,Midlands,Sarah Mitchell,Qualified,8,5794.8,46358.4,0.25,11589.6
+2024-07,Midlands,Sarah Mitchell,Proposal,4,7826.54,31306.16,0.5,15653.08
+2024-07,Midlands,Sarah Mitchell,Negotiation,2,5815.94,11631.88,0.75,8723.91
+2024-07,Midlands,Sarah Mitchell,Closed Won,1,4793.66,4793.66,1.0,4793.66
+2024-07,North England,Sarah Mitchell,Lead,8,4953.06,39624.48,0.08,3169.96
+2024-07,North England,Sarah Mitchell,Qualified,6,7383.95,44303.7,0.25,11075.92
+2024-07,North England,Sarah Mitchell,Proposal,1,6019.84,6019.84,0.5,3009.92
+2024-07,North England,Sarah Mitchell,Negotiation,1,7116.86,7116.86,0.75,5337.64
+2024-07,Scotland,Sarah Mitchell,Lead,8,4756.5,38052.0,0.08,3044.16
+2024-07,Scotland,Sarah Mitchell,Qualified,6,5278.54,31671.24,0.25,7917.81
+2024-07,Scotland,Sarah Mitchell,Proposal,3,5201.34,15604.02,0.5,7802.01
+2024-07,Scotland,Sarah Mitchell,Negotiation,4,3713.54,14854.16,0.75,11140.62
+2024-07,Scotland,Sarah Mitchell,Closed Won,4,5131.3,20525.2,1.0,20525.2
+2024-07,South England,James Okafor,Lead,4,6551.47,26205.88,0.08,2096.47
+2024-07,South England,James Okafor,Qualified,1,6427.27,6427.27,0.25,1606.82
+2024-07,South England,James Okafor,Proposal,1,7944.72,7944.72,0.5,3972.36
+2024-07,South England,James Okafor,Negotiation,6,7813.85,46883.1,0.75,35162.32
+2024-07,South England,James Okafor,Closed Won,5,6752.43,33762.15,1.0,33762.15
+2024-07,London,James Okafor,Lead,7,6925.0,48475.0,0.08,3878.0
+2024-07,London,James Okafor,Qualified,8,5693.88,45551.04,0.25,11387.76
+2024-07,London,James Okafor,Proposal,5,6772.49,33862.45,0.5,16931.22
+2024-07,London,James Okafor,Negotiation,3,4636.82,13910.46,0.75,10432.84
+2024-07,London,James Okafor,Closed Won,1,7819.68,7819.68,1.0,7819.68
+2024-07,Midlands,James Okafor,Lead,3,5042.1,15126.3,0.08,1210.1
+2024-07,Midlands,James Okafor,Qualified,2,7433.15,14866.3,0.25,3716.57
+2024-07,Midlands,James Okafor,Proposal,1,4920.78,4920.78,0.5,2460.39
+2024-07,Midlands,James Okafor,Negotiation,4,6278.76,25115.04,0.75,18836.28
+2024-07,Midlands,James Okafor,Closed Won,1,3686.65,3686.65,1.0,3686.65
+2024-07,North England,James Okafor,Lead,1,5710.15,5710.15,0.08,456.81
+2024-07,North England,James Okafor,Qualified,8,3963.03,31704.24,0.25,7926.06
+2024-07,North England,James Okafor,Proposal,3,7735.2,23205.6,0.5,11602.8
+2024-07,North England,James Okafor,Negotiation,4,7495.12,29980.48,0.75,22485.36
+2024-07,North England,James Okafor,Closed Won,5,5113.52,25567.6,1.0,25567.6
+2024-07,Scotland,James Okafor,Qualified,1,4613.09,4613.09,0.25,1153.27
+2024-07,Scotland,James Okafor,Proposal,6,6165.53,36993.18,0.5,18496.59
+2024-07,Scotland,James Okafor,Negotiation,4,7688.24,30752.96,0.75,23064.72
+2024-07,Scotland,James Okafor,Closed Won,1,5534.39,5534.39,1.0,5534.39
+2024-07,South England,Priya Sharma,Lead,4,6070.39,24281.56,0.08,1942.52
+2024-07,South England,Priya Sharma,Qualified,1,4427.97,4427.97,0.25,1106.99
+2024-07,South England,Priya Sharma,Proposal,4,4181.69,16726.76,0.5,8363.38
+2024-07,South England,Priya Sharma,Negotiation,1,4593.13,4593.13,0.75,3444.85
+2024-07,South England,Priya Sharma,Closed Won,5,5174.54,25872.7,1.0,25872.7
+2024-07,London,Priya Sharma,Qualified,6,5439.57,32637.42,0.25,8159.35
+2024-07,London,Priya Sharma,Proposal,2,5132.5,10265.0,0.5,5132.5
+2024-07,London,Priya Sharma,Negotiation,1,8273.75,8273.75,0.75,6205.31
+2024-07,London,Priya Sharma,Closed Won,1,4294.28,4294.28,1.0,4294.28
+2024-07,Midlands,Priya Sharma,Lead,6,8009.76,48058.56,0.08,3844.68
+2024-07,Midlands,Priya Sharma,Qualified,8,4638.67,37109.36,0.25,9277.34
+2024-07,Midlands,Priya Sharma,Proposal,1,8052.12,8052.12,0.5,4026.06
+2024-07,Midlands,Priya Sharma,Negotiation,4,6339.67,25358.68,0.75,19019.01
+2024-07,Midlands,Priya Sharma,Closed Won,2,4611.21,9222.42,1.0,9222.42
+2024-07,North England,Priya Sharma,Lead,1,7377.38,7377.38,0.08,590.19
+2024-07,North England,Priya Sharma,Qualified,8,8222.07,65776.56,0.25,16444.14
+2024-07,North England,Priya Sharma,Negotiation,1,4074.04,4074.04,0.75,3055.53
+2024-07,North England,Priya Sharma,Closed Won,2,6620.88,13241.76,1.0,13241.76
+2024-07,Scotland,Priya Sharma,Lead,4,7443.39,29773.56,0.08,2381.88
+2024-07,Scotland,Priya Sharma,Qualified,9,4160.83,37447.47,0.25,9361.87
+2024-07,Scotland,Priya Sharma,Proposal,6,4748.04,28488.24,0.5,14244.12
+2024-07,Scotland,Priya Sharma,Negotiation,2,4551.31,9102.62,0.75,6826.97
+2024-07,Scotland,Priya Sharma,Closed Won,2,5927.56,11855.12,1.0,11855.12
+2024-07,South England,Tom Hendricks,Lead,7,7251.59,50761.13,0.08,4060.89
+2024-07,South England,Tom Hendricks,Qualified,4,6531.4,26125.6,0.25,6531.4
+2024-07,South England,Tom Hendricks,Proposal,3,6119.56,18358.68,0.5,9179.34
+2024-07,South England,Tom Hendricks,Negotiation,3,7438.56,22315.68,0.75,16736.76
+2024-07,South England,Tom Hendricks,Closed Won,4,5812.0,23248.0,1.0,23248.0
+2024-07,London,Tom Hendricks,Lead,2,7477.44,14954.88,0.08,1196.39
+2024-07,London,Tom Hendricks,Proposal,5,6834.82,34174.1,0.5,17087.05
+2024-07,London,Tom Hendricks,Negotiation,5,3975.85,19879.25,0.75,14909.44
+2024-07,London,Tom Hendricks,Closed Won,2,8184.62,16369.24,1.0,16369.24
+2024-07,Midlands,Tom Hendricks,Lead,9,4715.34,42438.06,0.08,3395.04
+2024-07,Midlands,Tom Hendricks,Qualified,7,7670.0,53690.0,0.25,13422.5
+2024-07,Midlands,Tom Hendricks,Proposal,6,3821.87,22931.22,0.5,11465.61
+2024-07,Midlands,Tom Hendricks,Closed Won,4,8069.46,32277.84,1.0,32277.84
+2024-07,North England,Tom Hendricks,Lead,8,6381.58,51052.64,0.08,4084.21
+2024-07,North England,Tom Hendricks,Qualified,3,7217.55,21652.65,0.25,5413.16
+2024-07,North England,Tom Hendricks,Proposal,3,3881.64,11644.92,0.5,5822.46
+2024-07,North England,Tom Hendricks,Negotiation,1,7120.32,7120.32,0.75,5340.24
+2024-07,North England,Tom Hendricks,Closed Won,4,7506.99,30027.96,1.0,30027.96
+2024-07,Scotland,Tom Hendricks,Lead,3,5104.44,15313.32,0.08,1225.07
+2024-07,Scotland,Tom Hendricks,Qualified,3,7625.42,22876.26,0.25,5719.06
+2024-07,Scotland,Tom Hendricks,Closed Won,5,7849.96,39249.8,1.0,39249.8
+2024-07,South England,Chloe Barnes,Lead,8,6683.86,53470.88,0.08,4277.67
+2024-07,South England,Chloe Barnes,Qualified,4,6313.23,25252.92,0.25,6313.23
+2024-07,South England,Chloe Barnes,Proposal,3,4863.54,14590.62,0.5,7295.31
+2024-07,South England,Chloe Barnes,Negotiation,1,7800.73,7800.73,0.75,5850.55
+2024-07,South England,Chloe Barnes,Closed Won,1,6348.63,6348.63,1.0,6348.63
+2024-07,London,Chloe Barnes,Lead,8,7300.19,58401.52,0.08,4672.12
+2024-07,London,Chloe Barnes,Qualified,3,7518.01,22554.03,0.25,5638.51
+2024-07,London,Chloe Barnes,Proposal,1,7106.27,7106.27,0.5,3553.14
+2024-07,London,Chloe Barnes,Negotiation,1,7671.23,7671.23,0.75,5753.42
+2024-07,London,Chloe Barnes,Closed Won,4,4008.27,16033.08,1.0,16033.08
+2024-07,Midlands,Chloe Barnes,Lead,3,7113.38,21340.14,0.08,1707.21
+2024-07,Midlands,Chloe Barnes,Qualified,5,5853.67,29268.35,0.25,7317.09
+2024-07,Midlands,Chloe Barnes,Proposal,3,7057.66,21172.98,0.5,10586.49
+2024-07,Midlands,Chloe Barnes,Negotiation,2,6232.55,12465.1,0.75,9348.83
+2024-07,Midlands,Chloe Barnes,Closed Won,3,8378.62,25135.86,1.0,25135.86
+2024-07,North England,Chloe Barnes,Lead,3,6894.58,20683.74,0.08,1654.7
+2024-07,North England,Chloe Barnes,Qualified,3,7499.97,22499.91,0.25,5624.98
+2024-07,North England,Chloe Barnes,Proposal,1,5015.94,5015.94,0.5,2507.97
+2024-07,North England,Chloe Barnes,Negotiation,6,7520.58,45123.48,0.75,33842.61
+2024-07,North England,Chloe Barnes,Closed Won,2,6579.21,13158.42,1.0,13158.42
+2024-07,Scotland,Chloe Barnes,Lead,7,6750.35,47252.45,0.08,3780.2
+2024-07,Scotland,Chloe Barnes,Qualified,3,4553.5,13660.5,0.25,3415.12
+2024-07,Scotland,Chloe Barnes,Proposal,2,6863.2,13726.4,0.5,6863.2
+2024-07,Scotland,Chloe Barnes,Negotiation,5,4470.53,22352.65,0.75,16764.49
+2024-07,Scotland,Chloe Barnes,Closed Won,5,4376.96,21884.8,1.0,21884.8
+2024-08,South England,Sarah Mitchell,Lead,7,7699.81,53898.67,0.08,4311.89
+2024-08,South England,Sarah Mitchell,Qualified,4,4877.68,19510.72,0.25,4877.68
+2024-08,South England,Sarah Mitchell,Proposal,5,7325.36,36626.8,0.5,18313.4
+2024-08,South England,Sarah Mitchell,Negotiation,2,5615.71,11231.42,0.75,8423.57
+2024-08,South England,Sarah Mitchell,Closed Won,2,5768.27,11536.54,1.0,11536.54
+2024-08,London,Sarah Mitchell,Lead,3,8243.56,24730.68,0.08,1978.45
+2024-08,London,Sarah Mitchell,Qualified,1,4844.66,4844.66,0.25,1211.16
+2024-08,London,Sarah Mitchell,Proposal,3,4593.08,13779.24,0.5,6889.62
+2024-08,London,Sarah Mitchell,Negotiation,5,7072.79,35363.95,0.75,26522.96
+2024-08,London,Sarah Mitchell,Closed Won,4,6790.79,27163.16,1.0,27163.16
+2024-08,Midlands,Sarah Mitchell,Lead,3,3928.15,11784.45,0.08,942.76
+2024-08,Midlands,Sarah Mitchell,Qualified,2,7658.11,15316.22,0.25,3829.05
+2024-08,Midlands,Sarah Mitchell,Proposal,1,5111.72,5111.72,0.5,2555.86
+2024-08,Midlands,Sarah Mitchell,Negotiation,3,7066.23,21198.69,0.75,15899.02
+2024-08,Midlands,Sarah Mitchell,Closed Won,4,5277.7,21110.8,1.0,21110.8
+2024-08,North England,Sarah Mitchell,Lead,5,4178.56,20892.8,0.08,1671.42
+2024-08,North England,Sarah Mitchell,Qualified,3,4210.86,12632.58,0.25,3158.14
+2024-08,North England,Sarah Mitchell,Proposal,1,8258.94,8258.94,0.5,4129.47
+2024-08,North England,Sarah Mitchell,Negotiation,5,5789.7,28948.5,0.75,21711.38
+2024-08,North England,Sarah Mitchell,Closed Won,3,5679.83,17039.49,1.0,17039.49
+2024-08,Scotland,Sarah Mitchell,Lead,6,5309.98,31859.88,0.08,2548.79
+2024-08,Scotland,Sarah Mitchell,Qualified,6,6808.01,40848.06,0.25,10212.01
+2024-08,Scotland,Sarah Mitchell,Negotiation,1,7465.36,7465.36,0.75,5599.02
+2024-08,Scotland,Sarah Mitchell,Closed Won,2,5251.57,10503.14,1.0,10503.14
+2024-08,South England,James Okafor,Lead,4,5541.03,22164.12,0.08,1773.13
+2024-08,South England,James Okafor,Qualified,4,7187.91,28751.64,0.25,7187.91
+2024-08,South England,James Okafor,Proposal,5,4350.35,21751.75,0.5,10875.88
+2024-08,South England,James Okafor,Negotiation,1,8388.64,8388.64,0.75,6291.48
+2024-08,South England,James Okafor,Closed Won,5,5156.82,25784.1,1.0,25784.1
+2024-08,London,James Okafor,Lead,4,6232.35,24929.4,0.08,1994.35
+2024-08,London,James Okafor,Qualified,1,4705.2,4705.2,0.25,1176.3
+2024-08,London,James Okafor,Proposal,2,6095.6,12191.2,0.5,6095.6
+2024-08,London,James Okafor,Negotiation,2,4007.87,8015.74,0.75,6011.81
+2024-08,London,James Okafor,Closed Won,2,7928.04,15856.08,1.0,15856.08
+2024-08,Midlands,James Okafor,Lead,7,5551.19,38858.33,0.08,3108.67
+2024-08,Midlands,James Okafor,Qualified,2,8422.62,16845.24,0.25,4211.31
+2024-08,Midlands,James Okafor,Negotiation,4,5480.58,21922.32,0.75,16441.74
+2024-08,Midlands,James Okafor,Closed Won,4,7838.88,31355.52,1.0,31355.52
+2024-08,North England,James Okafor,Lead,1,5257.55,5257.55,0.08,420.6
+2024-08,North England,James Okafor,Qualified,6,7746.66,46479.96,0.25,11619.99
+2024-08,North England,James Okafor,Proposal,2,4446.96,8893.92,0.5,4446.96
+2024-08,North England,James Okafor,Negotiation,1,6168.19,6168.19,0.75,4626.14
+2024-08,North England,James Okafor,Closed Won,4,6841.92,27367.68,1.0,27367.68
+2024-08,Scotland,James Okafor,Lead,7,5151.71,36061.97,0.08,2884.96
+2024-08,Scotland,James Okafor,Qualified,6,6104.55,36627.3,0.25,9156.83
+2024-08,Scotland,James Okafor,Proposal,5,6448.8,32244.0,0.5,16122.0
+2024-08,Scotland,James Okafor,Negotiation,4,8434.72,33738.88,0.75,25304.16
+2024-08,Scotland,James Okafor,Closed Won,3,4962.06,14886.18,1.0,14886.18
+2024-08,South England,Priya Sharma,Lead,1,4739.48,4739.48,0.08,379.16
+2024-08,South England,Priya Sharma,Qualified,4,8138.14,32552.56,0.25,8138.14
+2024-08,South England,Priya Sharma,Proposal,5,3786.72,18933.6,0.5,9466.8
+2024-08,South England,Priya Sharma,Negotiation,5,4342.8,21714.0,0.75,16285.5
+2024-08,South England,Priya Sharma,Closed Won,5,4056.99,20284.95,1.0,20284.95
+2024-08,London,Priya Sharma,Lead,1,5775.08,5775.08,0.08,462.01
+2024-08,London,Priya Sharma,Qualified,8,5402.18,43217.44,0.25,10804.36
+2024-08,London,Priya Sharma,Negotiation,5,6959.46,34797.3,0.75,26097.98
+2024-08,London,Priya Sharma,Closed Won,4,6469.09,25876.36,1.0,25876.36
+2024-08,Midlands,Priya Sharma,Lead,4,6737.22,26948.88,0.08,2155.91
+2024-08,Midlands,Priya Sharma,Qualified,4,5457.0,21828.0,0.25,5457.0
+2024-08,Midlands,Priya Sharma,Proposal,1,6866.6,6866.6,0.5,3433.3
+2024-08,Midlands,Priya Sharma,Negotiation,3,5472.25,16416.75,0.75,12312.56
+2024-08,Midlands,Priya Sharma,Closed Won,5,6177.39,30886.95,1.0,30886.95
+2024-08,North England,Priya Sharma,Lead,2,6897.65,13795.3,0.08,1103.62
+2024-08,North England,Priya Sharma,Qualified,7,7106.33,49744.31,0.25,12436.08
+2024-08,North England,Priya Sharma,Proposal,1,8788.81,8788.81,0.5,4394.4
+2024-08,North England,Priya Sharma,Negotiation,2,6914.55,13829.1,0.75,10371.83
+2024-08,North England,Priya Sharma,Closed Won,5,6328.48,31642.4,1.0,31642.4
+2024-08,Scotland,Priya Sharma,Lead,5,4220.54,21102.7,0.08,1688.22
+2024-08,Scotland,Priya Sharma,Qualified,4,3817.34,15269.36,0.25,3817.34
+2024-08,Scotland,Priya Sharma,Proposal,2,4790.22,9580.44,0.5,4790.22
+2024-08,Scotland,Priya Sharma,Negotiation,1,4676.7,4676.7,0.75,3507.52
+2024-08,Scotland,Priya Sharma,Closed Won,2,8797.62,17595.24,1.0,17595.24
+2024-08,South England,Tom Hendricks,Lead,6,7820.94,46925.64,0.08,3754.05
+2024-08,South England,Tom Hendricks,Qualified,2,3758.07,7516.14,0.25,1879.04
+2024-08,South England,Tom Hendricks,Proposal,1,5414.62,5414.62,0.5,2707.31
+2024-08,South England,Tom Hendricks,Negotiation,2,8018.61,16037.22,0.75,12027.91
+2024-08,South England,Tom Hendricks,Closed Won,2,5225.61,10451.22,1.0,10451.22
+2024-08,London,Tom Hendricks,Lead,3,3656.73,10970.19,0.08,877.62
+2024-08,London,Tom Hendricks,Qualified,5,7943.8,39719.0,0.25,9929.75
+2024-08,London,Tom Hendricks,Proposal,5,5733.82,28669.1,0.5,14334.55
+2024-08,London,Tom Hendricks,Negotiation,1,5284.58,5284.58,0.75,3963.43
+2024-08,London,Tom Hendricks,Closed Won,4,7119.99,28479.96,1.0,28479.96
+2024-08,Midlands,Tom Hendricks,Lead,5,6074.64,30373.2,0.08,2429.86
+2024-08,Midlands,Tom Hendricks,Qualified,8,7862.75,62902.0,0.25,15725.5
+2024-08,Midlands,Tom Hendricks,Proposal,1,6117.58,6117.58,0.5,3058.79
+2024-08,Midlands,Tom Hendricks,Negotiation,3,7490.49,22471.47,0.75,16853.6
+2024-08,Midlands,Tom Hendricks,Closed Won,3,7814.26,23442.78,1.0,23442.78
+2024-08,North England,Tom Hendricks,Lead,8,5039.36,40314.88,0.08,3225.19
+2024-08,North England,Tom Hendricks,Qualified,4,4429.02,17716.08,0.25,4429.02
+2024-08,North England,Tom Hendricks,Closed Won,1,5774.61,5774.61,1.0,5774.61
+2024-08,Scotland,Tom Hendricks,Lead,3,6010.91,18032.73,0.08,1442.62
+2024-08,Scotland,Tom Hendricks,Qualified,3,5214.85,15644.55,0.25,3911.14
+2024-08,Scotland,Tom Hendricks,Proposal,4,6007.65,24030.6,0.5,12015.3
+2024-08,Scotland,Tom Hendricks,Negotiation,4,7736.65,30946.6,0.75,23209.95
+2024-08,Scotland,Tom Hendricks,Closed Won,3,5417.33,16251.99,1.0,16251.99
+2024-08,South England,Chloe Barnes,Lead,1,6822.11,6822.11,0.08,545.77
+2024-08,South England,Chloe Barnes,Qualified,1,6002.7,6002.7,0.25,1500.67
+2024-08,South England,Chloe Barnes,Proposal,1,5421.29,5421.29,0.5,2710.64
+2024-08,South England,Chloe Barnes,Negotiation,5,5938.84,29694.2,0.75,22270.65
+2024-08,London,Chloe Barnes,Lead,1,4442.52,4442.52,0.08,355.4
+2024-08,London,Chloe Barnes,Qualified,3,6822.8,20468.4,0.25,5117.1
+2024-08,London,Chloe Barnes,Proposal,1,8372.06,8372.06,0.5,4186.03
+2024-08,London,Chloe Barnes,Negotiation,3,3648.88,10946.64,0.75,8209.98
+2024-08,London,Chloe Barnes,Closed Won,5,6096.53,30482.65,1.0,30482.65
+2024-08,Midlands,Chloe Barnes,Lead,5,8349.65,41748.25,0.08,3339.86
+2024-08,Midlands,Chloe Barnes,Qualified,6,5968.72,35812.32,0.25,8953.08
+2024-08,Midlands,Chloe Barnes,Negotiation,1,3913.32,3913.32,0.75,2934.99
+2024-08,Midlands,Chloe Barnes,Closed Won,1,7307.64,7307.64,1.0,7307.64
+2024-08,North England,Chloe Barnes,Lead,6,5068.74,30412.44,0.08,2433.0
+2024-08,North England,Chloe Barnes,Qualified,4,7821.23,31284.92,0.25,7821.23
+2024-08,North England,Chloe Barnes,Proposal,3,7986.52,23959.56,0.5,11979.78
+2024-08,North England,Chloe Barnes,Negotiation,3,5356.07,16068.21,0.75,12051.16
+2024-08,North England,Chloe Barnes,Closed Won,1,6059.63,6059.63,1.0,6059.63
+2024-08,Scotland,Chloe Barnes,Lead,8,4733.16,37865.28,0.08,3029.22
+2024-08,Scotland,Chloe Barnes,Qualified,5,5005.65,25028.25,0.25,6257.06
+2024-08,Scotland,Chloe Barnes,Proposal,4,7104.82,28419.28,0.5,14209.64
+2024-08,Scotland,Chloe Barnes,Negotiation,5,8171.37,40856.85,0.75,30642.64
+2024-08,Scotland,Chloe Barnes,Closed Won,4,5976.47,23905.88,1.0,23905.88
+2024-09,South England,Sarah Mitchell,Lead,3,6779.82,20339.46,0.08,1627.16
+2024-09,South England,Sarah Mitchell,Qualified,5,6279.61,31398.05,0.25,7849.51
+2024-09,South England,Sarah Mitchell,Negotiation,2,6237.75,12475.5,0.75,9356.62
+2024-09,South England,Sarah Mitchell,Closed Won,5,7779.26,38896.3,1.0,38896.3
+2024-09,London,Sarah Mitchell,Lead,1,5012.7,5012.7,0.08,401.02
+2024-09,London,Sarah Mitchell,Qualified,3,5530.28,16590.84,0.25,4147.71
+2024-09,London,Sarah Mitchell,Proposal,2,4237.97,8475.94,0.5,4237.97
+2024-09,London,Sarah Mitchell,Negotiation,2,6939.43,13878.86,0.75,10409.15
+2024-09,London,Sarah Mitchell,Closed Won,2,3744.72,7489.44,1.0,7489.44
+2024-09,Midlands,Sarah Mitchell,Lead,5,7933.92,39669.6,0.08,3173.57
+2024-09,Midlands,Sarah Mitchell,Qualified,4,5664.5,22658.0,0.25,5664.5
+2024-09,Midlands,Sarah Mitchell,Proposal,3,4121.67,12365.01,0.5,6182.51
+2024-09,Midlands,Sarah Mitchell,Closed Won,4,7807.27,31229.08,1.0,31229.08
+2024-09,North England,Sarah Mitchell,Lead,2,5110.37,10220.74,0.08,817.66
+2024-09,North England,Sarah Mitchell,Qualified,8,7490.92,59927.36,0.25,14981.84
+2024-09,North England,Sarah Mitchell,Proposal,1,5392.6,5392.6,0.5,2696.3
+2024-09,North England,Sarah Mitchell,Negotiation,3,5204.22,15612.66,0.75,11709.49
+2024-09,North England,Sarah Mitchell,Closed Won,4,5228.66,20914.64,1.0,20914.64
+2024-09,Scotland,Sarah Mitchell,Lead,2,8894.19,17788.38,0.08,1423.07
+2024-09,Scotland,Sarah Mitchell,Qualified,7,7552.26,52865.82,0.25,13216.45
+2024-09,Scotland,Sarah Mitchell,Proposal,3,7431.34,22294.02,0.5,11147.01
+2024-09,Scotland,Sarah Mitchell,Negotiation,4,3852.63,15410.52,0.75,11557.89
+2024-09,Scotland,Sarah Mitchell,Closed Won,4,6870.02,27480.08,1.0,27480.08
+2024-09,South England,James Okafor,Lead,3,5692.54,17077.62,0.08,1366.21
+2024-09,South England,James Okafor,Qualified,6,6503.74,39022.44,0.25,9755.61
+2024-09,South England,James Okafor,Proposal,5,6219.72,31098.6,0.5,15549.3
+2024-09,South England,James Okafor,Negotiation,3,4270.57,12811.71,0.75,9608.78
+2024-09,London,James Okafor,Lead,6,4162.22,24973.32,0.08,1997.87
+2024-09,London,James Okafor,Qualified,2,5497.86,10995.72,0.25,2748.93
+2024-09,London,James Okafor,Proposal,5,7783.68,38918.4,0.5,19459.2
+2024-09,London,James Okafor,Negotiation,4,8932.11,35728.44,0.75,26796.33
+2024-09,London,James Okafor,Closed Won,1,5222.27,5222.27,1.0,5222.27
+2024-09,Midlands,James Okafor,Lead,3,7602.25,22806.75,0.08,1824.54
+2024-09,Midlands,James Okafor,Qualified,2,6949.57,13899.14,0.25,3474.78
+2024-09,Midlands,James Okafor,Proposal,2,4317.9,8635.8,0.5,4317.9
+2024-09,Midlands,James Okafor,Negotiation,4,4634.6,18538.4,0.75,13903.8
+2024-09,Midlands,James Okafor,Closed Won,2,8471.49,16942.98,1.0,16942.98
+2024-09,North England,James Okafor,Lead,4,5501.41,22005.64,0.08,1760.45
+2024-09,North England,James Okafor,Qualified,8,6624.91,52999.28,0.25,13249.82
+2024-09,North England,James Okafor,Proposal,1,5475.86,5475.86,0.5,2737.93
+2024-09,North England,James Okafor,Closed Won,3,6749.15,20247.45,1.0,20247.45
+2024-09,Scotland,James Okafor,Lead,1,6844.26,6844.26,0.08,547.54
+2024-09,Scotland,James Okafor,Proposal,1,5038.55,5038.55,0.5,2519.28
+2024-09,Scotland,James Okafor,Negotiation,3,4081.31,12243.93,0.75,9182.95
+2024-09,Scotland,James Okafor,Closed Won,4,6584.31,26337.24,1.0,26337.24
+2024-09,South England,Priya Sharma,Lead,1,5195.89,5195.89,0.08,415.67
+2024-09,South England,Priya Sharma,Qualified,2,6526.31,13052.62,0.25,3263.16
+2024-09,South England,Priya Sharma,Proposal,4,5888.75,23555.0,0.5,11777.5
+2024-09,South England,Priya Sharma,Negotiation,1,6438.01,6438.01,0.75,4828.51
+2024-09,South England,Priya Sharma,Closed Won,2,4805.22,9610.44,1.0,9610.44
+2024-09,London,Priya Sharma,Lead,1,7986.44,7986.44,0.08,638.92
+2024-09,London,Priya Sharma,Qualified,2,8137.49,16274.98,0.25,4068.74
+2024-09,London,Priya Sharma,Negotiation,1,6792.81,6792.81,0.75,5094.61
+2024-09,London,Priya Sharma,Closed Won,2,7527.22,15054.44,1.0,15054.44
+2024-09,Midlands,Priya Sharma,Lead,4,4494.43,17977.72,0.08,1438.22
+2024-09,Midlands,Priya Sharma,Qualified,1,3897.36,3897.36,0.25,974.34
+2024-09,Midlands,Priya Sharma,Proposal,2,7035.47,14070.94,0.5,7035.47
+2024-09,Midlands,Priya Sharma,Negotiation,3,5072.21,15216.63,0.75,11412.47
+2024-09,Midlands,Priya Sharma,Closed Won,2,6229.62,12459.24,1.0,12459.24
+2024-09,North England,Priya Sharma,Lead,8,7095.68,56765.44,0.08,4541.24
+2024-09,North England,Priya Sharma,Proposal,1,4675.4,4675.4,0.5,2337.7
+2024-09,North England,Priya Sharma,Negotiation,4,4934.87,19739.48,0.75,14804.61
+2024-09,North England,Priya Sharma,Closed Won,4,5245.37,20981.48,1.0,20981.48
+2024-09,Scotland,Priya Sharma,Lead,2,7554.93,15109.86,0.08,1208.79
+2024-09,Scotland,Priya Sharma,Qualified,2,7233.6,14467.2,0.25,3616.8
+2024-09,Scotland,Priya Sharma,Negotiation,2,6311.04,12622.08,0.75,9466.56
+2024-09,Scotland,Priya Sharma,Closed Won,1,5543.13,5543.13,1.0,5543.13
+2024-09,South England,Tom Hendricks,Lead,2,4887.89,9775.78,0.08,782.06
+2024-09,South England,Tom Hendricks,Proposal,1,5824.3,5824.3,0.5,2912.15
+2024-09,South England,Tom Hendricks,Negotiation,4,4674.29,18697.16,0.75,14022.87
+2024-09,South England,Tom Hendricks,Closed Won,5,7840.39,39201.95,1.0,39201.95
+2024-09,London,Tom Hendricks,Lead,2,6470.4,12940.8,0.08,1035.26
+2024-09,London,Tom Hendricks,Qualified,5,4522.76,22613.8,0.25,5653.45
+2024-09,London,Tom Hendricks,Proposal,3,8804.26,26412.78,0.5,13206.39
+2024-09,London,Tom Hendricks,Closed Won,2,5397.72,10795.44,1.0,10795.44
+2024-09,Midlands,Tom Hendricks,Lead,2,7742.84,15485.68,0.08,1238.85
+2024-09,Midlands,Tom Hendricks,Proposal,5,5604.4,28022.0,0.5,14011.0
+2024-09,Midlands,Tom Hendricks,Negotiation,5,7783.33,38916.65,0.75,29187.49
+2024-09,Midlands,Tom Hendricks,Closed Won,4,6135.19,24540.76,1.0,24540.76
+2024-09,North England,Tom Hendricks,Lead,8,6601.52,52812.16,0.08,4224.97
+2024-09,North England,Tom Hendricks,Qualified,1,7936.15,7936.15,0.25,1984.04
+2024-09,North England,Tom Hendricks,Proposal,4,5840.94,23363.76,0.5,11681.88
+2024-09,North England,Tom Hendricks,Negotiation,4,8090.96,32363.84,0.75,24272.88
+2024-09,North England,Tom Hendricks,Closed Won,3,5033.09,15099.27,1.0,15099.27
+2024-09,Scotland,Tom Hendricks,Lead,5,8738.38,43691.9,0.08,3495.35
+2024-09,Scotland,Tom Hendricks,Qualified,8,7872.0,62976.0,0.25,15744.0
+2024-09,Scotland,Tom Hendricks,Proposal,4,5990.07,23960.28,0.5,11980.14
+2024-09,Scotland,Tom Hendricks,Negotiation,2,7747.3,15494.6,0.75,11620.95
+2024-09,South England,Chloe Barnes,Lead,5,6037.08,30185.4,0.08,2414.83
+2024-09,South England,Chloe Barnes,Qualified,8,5752.22,46017.76,0.25,11504.44
+2024-09,South England,Chloe Barnes,Proposal,5,7192.73,35963.65,0.5,17981.83
+2024-09,South England,Chloe Barnes,Negotiation,2,6275.99,12551.98,0.75,9413.99
+2024-09,South England,Chloe Barnes,Closed Won,3,4826.38,14479.14,1.0,14479.14
+2024-09,London,Chloe Barnes,Lead,2,6640.48,13280.96,0.08,1062.48
+2024-09,London,Chloe Barnes,Negotiation,3,5148.73,15446.19,0.75,11584.64
+2024-09,London,Chloe Barnes,Closed Won,2,3651.71,7303.42,1.0,7303.42
+2024-09,Midlands,Chloe Barnes,Lead,5,5396.15,26980.75,0.08,2158.46
+2024-09,Midlands,Chloe Barnes,Qualified,1,6931.92,6931.92,0.25,1732.98
+2024-09,Midlands,Chloe Barnes,Proposal,1,5445.39,5445.39,0.5,2722.7
+2024-09,Midlands,Chloe Barnes,Negotiation,1,6056.52,6056.52,0.75,4542.39
+2024-09,Midlands,Chloe Barnes,Closed Won,4,5837.61,23350.44,1.0,23350.44
+2024-09,North England,Chloe Barnes,Lead,8,6647.02,53176.16,0.08,4254.09
+2024-09,North England,Chloe Barnes,Qualified,2,4089.04,8178.08,0.25,2044.52
+2024-09,North England,Chloe Barnes,Proposal,4,5282.86,21131.44,0.5,10565.72
+2024-09,North England,Chloe Barnes,Negotiation,4,5349.49,21397.96,0.75,16048.47
+2024-09,North England,Chloe Barnes,Closed Won,3,4442.74,13328.22,1.0,13328.22
+2024-09,Scotland,Chloe Barnes,Lead,5,4841.11,24205.55,0.08,1936.44
+2024-09,Scotland,Chloe Barnes,Qualified,3,6739.33,20217.99,0.25,5054.5
+2024-09,Scotland,Chloe Barnes,Proposal,1,7750.19,7750.19,0.5,3875.09
+2024-09,Scotland,Chloe Barnes,Negotiation,5,5658.47,28292.35,0.75,21219.26
+2024-09,Scotland,Chloe Barnes,Closed Won,2,7042.14,14084.28,1.0,14084.28
+2024-10,South England,Sarah Mitchell,Qualified,3,6837.33,20511.99,0.25,5128.0
+2024-10,South England,Sarah Mitchell,Proposal,1,7411.08,7411.08,0.5,3705.54
+2024-10,South England,Sarah Mitchell,Negotiation,1,4925.77,4925.77,0.75,3694.33
+2024-10,South England,Sarah Mitchell,Closed Won,1,6365.13,6365.13,1.0,6365.13
+2024-10,London,Sarah Mitchell,Lead,3,7149.61,21448.83,0.08,1715.91
+2024-10,London,Sarah Mitchell,Qualified,7,4015.68,28109.76,0.25,7027.44
+2024-10,London,Sarah Mitchell,Negotiation,2,7800.19,15600.38,0.75,11700.28
+2024-10,London,Sarah Mitchell,Closed Won,2,4105.69,8211.38,1.0,8211.38
+2024-10,Midlands,Sarah Mitchell,Lead,6,4949.94,29699.64,0.08,2375.97
+2024-10,Midlands,Sarah Mitchell,Proposal,4,4473.23,17892.92,0.5,8946.46
+2024-10,Midlands,Sarah Mitchell,Negotiation,3,5809.54,17428.62,0.75,13071.47
+2024-10,Midlands,Sarah Mitchell,Closed Won,2,7474.43,14948.86,1.0,14948.86
+2024-10,North England,Sarah Mitchell,Lead,4,7690.74,30762.96,0.08,2461.04
+2024-10,North England,Sarah Mitchell,Negotiation,4,4719.84,18879.36,0.75,14159.52
+2024-10,North England,Sarah Mitchell,Closed Won,1,5426.24,5426.24,1.0,5426.24
+2024-10,Scotland,Sarah Mitchell,Lead,6,6098.17,36589.02,0.08,2927.12
+2024-10,Scotland,Sarah Mitchell,Qualified,6,7729.26,46375.56,0.25,11593.89
+2024-10,Scotland,Sarah Mitchell,Proposal,3,7332.72,21998.16,0.5,10999.08
+2024-10,Scotland,Sarah Mitchell,Negotiation,1,5914.97,5914.97,0.75,4436.23
+2024-10,Scotland,Sarah Mitchell,Closed Won,1,7755.93,7755.93,1.0,7755.93
+2024-10,South England,James Okafor,Lead,4,7265.52,29062.08,0.08,2324.97
+2024-10,South England,James Okafor,Qualified,7,5271.79,36902.53,0.25,9225.63
+2024-10,South England,James Okafor,Proposal,2,6230.44,12460.88,0.5,6230.44
+2024-10,South England,James Okafor,Negotiation,2,6568.84,13137.68,0.75,9853.26
+2024-10,South England,James Okafor,Closed Won,2,5319.65,10639.3,1.0,10639.3
+2024-10,London,James Okafor,Lead,2,5895.01,11790.02,0.08,943.2
+2024-10,London,James Okafor,Qualified,5,7193.28,35966.4,0.25,8991.6
+2024-10,London,James Okafor,Proposal,5,4256.37,21281.85,0.5,10640.92
+2024-10,London,James Okafor,Negotiation,1,6164.82,6164.82,0.75,4623.61
+2024-10,London,James Okafor,Closed Won,4,8126.79,32507.16,1.0,32507.16
+2024-10,Midlands,James Okafor,Lead,5,5966.85,29834.25,0.08,2386.74
+2024-10,Midlands,James Okafor,Qualified,5,5205.33,26026.65,0.25,6506.66
+2024-10,Midlands,James Okafor,Proposal,2,5608.64,11217.28,0.5,5608.64
+2024-10,Midlands,James Okafor,Negotiation,1,7415.06,7415.06,0.75,5561.3
+2024-10,Midlands,James Okafor,Closed Won,2,7077.56,14155.12,1.0,14155.12
+2024-10,North England,James Okafor,Lead,3,8200.44,24601.32,0.08,1968.11
+2024-10,North England,James Okafor,Qualified,4,6121.91,24487.64,0.25,6121.91
+2024-10,North England,James Okafor,Proposal,3,8421.52,25264.56,0.5,12632.28
+2024-10,North England,James Okafor,Negotiation,5,4271.62,21358.1,0.75,16018.57
+2024-10,North England,James Okafor,Closed Won,2,5502.76,11005.52,1.0,11005.52
+2024-10,Scotland,James Okafor,Lead,1,4232.35,4232.35,0.08,338.59
+2024-10,Scotland,James Okafor,Qualified,7,3976.69,27836.83,0.25,6959.21
+2024-10,Scotland,James Okafor,Proposal,5,6240.66,31203.3,0.5,15601.65
+2024-10,Scotland,James Okafor,Negotiation,1,7799.25,7799.25,0.75,5849.44
+2024-10,Scotland,James Okafor,Closed Won,4,7524.95,30099.8,1.0,30099.8
+2024-10,South England,Priya Sharma,Qualified,6,6206.73,37240.38,0.25,9310.09
+2024-10,South England,Priya Sharma,Proposal,3,4309.5,12928.5,0.5,6464.25
+2024-10,South England,Priya Sharma,Negotiation,2,8186.71,16373.42,0.75,12280.07
+2024-10,South England,Priya Sharma,Closed Won,5,6876.81,34384.05,1.0,34384.05
+2024-10,London,Priya Sharma,Lead,2,6130.02,12260.04,0.08,980.8
+2024-10,London,Priya Sharma,Qualified,2,5613.63,11227.26,0.25,2806.82
+2024-10,London,Priya Sharma,Proposal,4,4773.87,19095.48,0.5,9547.74
+2024-10,London,Priya Sharma,Negotiation,3,4746.1,14238.3,0.75,10678.72
+2024-10,London,Priya Sharma,Closed Won,4,6549.68,26198.72,1.0,26198.72
+2024-10,Midlands,Priya Sharma,Lead,3,7731.42,23194.26,0.08,1855.54
+2024-10,Midlands,Priya Sharma,Qualified,1,5881.84,5881.84,0.25,1470.46
+2024-10,Midlands,Priya Sharma,Proposal,3,7628.58,22885.74,0.5,11442.87
+2024-10,Midlands,Priya Sharma,Negotiation,3,6405.9,19217.7,0.75,14413.28
+2024-10,Midlands,Priya Sharma,Closed Won,3,5837.69,17513.07,1.0,17513.07
+2024-10,North England,Priya Sharma,Lead,1,6000.93,6000.93,0.08,480.07
+2024-10,North England,Priya Sharma,Qualified,1,5652.25,5652.25,0.25,1413.06
+2024-10,North England,Priya Sharma,Proposal,1,4347.39,4347.39,0.5,2173.7
+2024-10,North England,Priya Sharma,Negotiation,3,4155.27,12465.81,0.75,9349.36
+2024-10,North England,Priya Sharma,Closed Won,5,5087.22,25436.1,1.0,25436.1
+2024-10,Scotland,Priya Sharma,Lead,5,7722.54,38612.7,0.08,3089.02
+2024-10,Scotland,Priya Sharma,Qualified,7,4357.02,30499.14,0.25,7624.78
+2024-10,Scotland,Priya Sharma,Proposal,4,4193.94,16775.76,0.5,8387.88
+2024-10,Scotland,Priya Sharma,Negotiation,2,8086.38,16172.76,0.75,12129.57
+2024-10,Scotland,Priya Sharma,Closed Won,1,4188.91,4188.91,1.0,4188.91
+2024-10,South England,Tom Hendricks,Lead,2,6364.96,12729.92,0.08,1018.39
+2024-10,South England,Tom Hendricks,Qualified,2,3835.86,7671.72,0.25,1917.93
+2024-10,South England,Tom Hendricks,Proposal,1,5565.03,5565.03,0.5,2782.51
+2024-10,South England,Tom Hendricks,Negotiation,5,6552.97,32764.85,0.75,24573.64
+2024-10,South England,Tom Hendricks,Closed Won,1,7266.01,7266.01,1.0,7266.01
+2024-10,London,Tom Hendricks,Lead,7,4431.82,31022.74,0.08,2481.82
+2024-10,London,Tom Hendricks,Proposal,3,8911.26,26733.78,0.5,13366.89
+2024-10,London,Tom Hendricks,Negotiation,3,6173.14,18519.42,0.75,13889.56
+2024-10,Midlands,Tom Hendricks,Lead,5,3968.58,19842.9,0.08,1587.43
+2024-10,Midlands,Tom Hendricks,Qualified,6,5603.02,33618.12,0.25,8404.53
+2024-10,Midlands,Tom Hendricks,Negotiation,3,7725.21,23175.63,0.75,17381.72
+2024-10,Midlands,Tom Hendricks,Closed Won,4,7983.18,31932.72,1.0,31932.72
+2024-10,North England,Tom Hendricks,Lead,6,5887.07,35322.42,0.08,2825.79
+2024-10,North England,Tom Hendricks,Qualified,3,6920.32,20760.96,0.25,5190.24
+2024-10,North England,Tom Hendricks,Proposal,4,4389.73,17558.92,0.5,8779.46
+2024-10,North England,Tom Hendricks,Negotiation,1,8143.56,8143.56,0.75,6107.67
+2024-10,North England,Tom Hendricks,Closed Won,1,5397.2,5397.2,1.0,5397.2
+2024-10,Scotland,Tom Hendricks,Lead,6,6223.52,37341.12,0.08,2987.29
+2024-10,Scotland,Tom Hendricks,Qualified,4,8256.28,33025.12,0.25,8256.28
+2024-10,Scotland,Tom Hendricks,Proposal,4,7709.58,30838.32,0.5,15419.16
+2024-10,Scotland,Tom Hendricks,Negotiation,1,7027.42,7027.42,0.75,5270.57
+2024-10,Scotland,Tom Hendricks,Closed Won,2,4292.66,8585.32,1.0,8585.32
+2024-10,South England,Chloe Barnes,Lead,2,6535.13,13070.26,0.08,1045.62
+2024-10,South England,Chloe Barnes,Qualified,1,6565.72,6565.72,0.25,1641.43
+2024-10,South England,Chloe Barnes,Proposal,3,3987.3,11961.9,0.5,5980.95
+2024-10,South England,Chloe Barnes,Negotiation,2,6305.37,12610.74,0.75,9458.06
+2024-10,South England,Chloe Barnes,Closed Won,3,7651.01,22953.03,1.0,22953.03
+2024-10,London,Chloe Barnes,Lead,2,8495.08,16990.16,0.08,1359.21
+2024-10,London,Chloe Barnes,Qualified,2,6836.0,13672.0,0.25,3418.0
+2024-10,London,Chloe Barnes,Negotiation,3,8203.09,24609.27,0.75,18456.95
+2024-10,London,Chloe Barnes,Closed Won,1,4845.72,4845.72,1.0,4845.72
+2024-10,Midlands,Chloe Barnes,Lead,6,7931.93,47591.58,0.08,3807.33
+2024-10,Midlands,Chloe Barnes,Qualified,6,4672.16,28032.96,0.25,7008.24
+2024-10,Midlands,Chloe Barnes,Proposal,3,4793.52,14380.56,0.5,7190.28
+2024-10,Midlands,Chloe Barnes,Negotiation,1,6739.35,6739.35,0.75,5054.51
+2024-10,Midlands,Chloe Barnes,Closed Won,1,5640.3,5640.3,1.0,5640.3
+2024-10,North England,Chloe Barnes,Lead,1,5858.65,5858.65,0.08,468.69
+2024-10,North England,Chloe Barnes,Qualified,4,5173.1,20692.4,0.25,5173.1
+2024-10,North England,Chloe Barnes,Negotiation,2,4506.71,9013.42,0.75,6760.07
+2024-10,North England,Chloe Barnes,Closed Won,3,3914.43,11743.29,1.0,11743.29
+2024-10,Scotland,Chloe Barnes,Lead,5,4990.37,24951.85,0.08,1996.15
+2024-10,Scotland,Chloe Barnes,Qualified,7,8443.45,59104.15,0.25,14776.04
+2024-10,Scotland,Chloe Barnes,Proposal,4,7636.67,30546.68,0.5,15273.34
+2024-10,Scotland,Chloe Barnes,Negotiation,2,5651.14,11302.28,0.75,8476.71
+2024-10,Scotland,Chloe Barnes,Closed Won,4,5978.23,23912.92,1.0,23912.92
+2024-11,South England,Sarah Mitchell,Lead,3,3808.72,11426.16,0.08,914.09
+2024-11,South England,Sarah Mitchell,Qualified,6,7320.65,43923.9,0.25,10980.98
+2024-11,South England,Sarah Mitchell,Proposal,3,8067.3,24201.9,0.5,12100.95
+2024-11,South England,Sarah Mitchell,Negotiation,1,6433.6,6433.6,0.75,4825.2
+2024-11,South England,Sarah Mitchell,Closed Won,4,5772.22,23088.88,1.0,23088.88
+2024-11,London,Sarah Mitchell,Lead,6,4064.79,24388.74,0.08,1951.1
+2024-11,London,Sarah Mitchell,Qualified,2,7632.37,15264.74,0.25,3816.18
+2024-11,London,Sarah Mitchell,Proposal,2,6133.21,12266.42,0.5,6133.21
+2024-11,London,Sarah Mitchell,Negotiation,3,6484.77,19454.31,0.75,14590.73
+2024-11,London,Sarah Mitchell,Closed Won,3,7766.47,23299.41,1.0,23299.41
+2024-11,Midlands,Sarah Mitchell,Lead,2,4419.68,8839.36,0.08,707.15
+2024-11,Midlands,Sarah Mitchell,Qualified,3,4758.95,14276.85,0.25,3569.21
+2024-11,Midlands,Sarah Mitchell,Proposal,5,5792.31,28961.55,0.5,14480.77
+2024-11,Midlands,Sarah Mitchell,Negotiation,1,6340.0,6340.0,0.75,4755.0
+2024-11,Midlands,Sarah Mitchell,Closed Won,1,4355.22,4355.22,1.0,4355.22
+2024-11,North England,Sarah Mitchell,Qualified,2,4824.01,9648.02,0.25,2412.01
+2024-11,North England,Sarah Mitchell,Proposal,3,7332.57,21997.71,0.5,10998.85
+2024-11,North England,Sarah Mitchell,Closed Won,3,4006.99,12020.97,1.0,12020.97
+2024-11,Scotland,Sarah Mitchell,Qualified,5,6600.94,33004.7,0.25,8251.17
+2024-11,Scotland,Sarah Mitchell,Proposal,3,4797.93,14393.79,0.5,7196.9
+2024-11,Scotland,Sarah Mitchell,Negotiation,3,7562.72,22688.16,0.75,17016.12
+2024-11,South England,James Okafor,Lead,2,5851.85,11703.7,0.08,936.3
+2024-11,South England,James Okafor,Qualified,6,5189.57,31137.42,0.25,7784.35
+2024-11,South England,James Okafor,Proposal,4,5843.17,23372.68,0.5,11686.34
+2024-11,South England,James Okafor,Negotiation,4,4334.44,17337.76,0.75,13003.32
+2024-11,South England,James Okafor,Closed Won,3,5262.43,15787.29,1.0,15787.29
+2024-11,London,James Okafor,Lead,5,6417.07,32085.35,0.08,2566.83
+2024-11,London,James Okafor,Qualified,7,4206.83,29447.81,0.25,7361.95
+2024-11,London,James Okafor,Proposal,3,7387.71,22163.13,0.5,11081.57
+2024-11,London,James Okafor,Negotiation,4,7529.94,30119.76,0.75,22589.82
+2024-11,London,James Okafor,Closed Won,2,6217.66,12435.32,1.0,12435.32
+2024-11,Midlands,James Okafor,Qualified,7,7004.94,49034.58,0.25,12258.65
+2024-11,Midlands,James Okafor,Proposal,4,3879.45,15517.8,0.5,7758.9
+2024-11,Midlands,James Okafor,Negotiation,3,4835.78,14507.34,0.75,10880.51
+2024-11,Midlands,James Okafor,Closed Won,3,6239.01,18717.03,1.0,18717.03
+2024-11,North England,James Okafor,Qualified,3,5996.08,17988.24,0.25,4497.06
+2024-11,North England,James Okafor,Proposal,1,5309.1,5309.1,0.5,2654.55
+2024-11,North England,James Okafor,Negotiation,4,4720.18,18880.72,0.75,14160.54
+2024-11,North England,James Okafor,Closed Won,4,5426.41,21705.64,1.0,21705.64
+2024-11,Scotland,James Okafor,Lead,5,4151.48,20757.4,0.08,1660.59
+2024-11,Scotland,James Okafor,Qualified,3,7675.59,23026.77,0.25,5756.69
+2024-11,Scotland,James Okafor,Proposal,3,6532.37,19597.11,0.5,9798.56
+2024-11,Scotland,James Okafor,Negotiation,2,6530.25,13060.5,0.75,9795.38
+2024-11,Scotland,James Okafor,Closed Won,1,6754.59,6754.59,1.0,6754.59
+2024-11,South England,Priya Sharma,Lead,3,6550.5,19651.5,0.08,1572.12
+2024-11,South England,Priya Sharma,Qualified,2,6114.13,12228.26,0.25,3057.07
+2024-11,South England,Priya Sharma,Negotiation,3,6180.26,18540.78,0.75,13905.58
+2024-11,South England,Priya Sharma,Closed Won,4,7002.81,28011.24,1.0,28011.24
+2024-11,London,Priya Sharma,Lead,1,7224.39,7224.39,0.08,577.95
+2024-11,London,Priya Sharma,Qualified,7,5055.29,35387.03,0.25,8846.76
+2024-11,London,Priya Sharma,Negotiation,5,5960.42,29802.1,0.75,22351.57
+2024-11,London,Priya Sharma,Closed Won,4,4667.75,18671.0,1.0,18671.0
+2024-11,Midlands,Priya Sharma,Lead,3,7774.13,23322.39,0.08,1865.79
+2024-11,Midlands,Priya Sharma,Qualified,1,6577.71,6577.71,0.25,1644.43
+2024-11,Midlands,Priya Sharma,Proposal,3,8433.48,25300.44,0.5,12650.22
+2024-11,Midlands,Priya Sharma,Closed Won,2,7031.19,14062.38,1.0,14062.38
+2024-11,North England,Priya Sharma,Lead,6,5635.15,33810.9,0.08,2704.87
+2024-11,North England,Priya Sharma,Qualified,1,5111.95,5111.95,0.25,1277.99
+2024-11,North England,Priya Sharma,Proposal,4,4841.48,19365.92,0.5,9682.96
+2024-11,North England,Priya Sharma,Negotiation,4,7568.49,30273.96,0.75,22705.47
+2024-11,North England,Priya Sharma,Closed Won,3,6394.38,19183.14,1.0,19183.14
+2024-11,Scotland,Priya Sharma,Lead,4,5490.64,21962.56,0.08,1757.0
+2024-11,Scotland,Priya Sharma,Qualified,1,6968.1,6968.1,0.25,1742.03
+2024-11,Scotland,Priya Sharma,Proposal,3,5036.43,15109.29,0.5,7554.65
+2024-11,Scotland,Priya Sharma,Negotiation,4,8028.84,32115.36,0.75,24086.52
+2024-11,Scotland,Priya Sharma,Closed Won,2,5599.39,11198.78,1.0,11198.78
+2024-11,South England,Tom Hendricks,Lead,6,4356.92,26141.52,0.08,2091.32
+2024-11,South England,Tom Hendricks,Qualified,2,7741.22,15482.44,0.25,3870.61
+2024-11,South England,Tom Hendricks,Proposal,3,6262.41,18787.23,0.5,9393.61
+2024-11,South England,Tom Hendricks,Negotiation,1,4110.94,4110.94,0.75,3083.2
+2024-11,South England,Tom Hendricks,Closed Won,4,5010.25,20041.0,1.0,20041.0
+2024-11,London,Tom Hendricks,Lead,7,5469.64,38287.48,0.08,3063.0
+2024-11,London,Tom Hendricks,Qualified,5,7759.48,38797.4,0.25,9699.35
+2024-11,London,Tom Hendricks,Proposal,4,4239.95,16959.8,0.5,8479.9
+2024-11,London,Tom Hendricks,Negotiation,4,6722.41,26889.64,0.75,20167.23
+2024-11,London,Tom Hendricks,Closed Won,4,8267.7,33070.8,1.0,33070.8
+2024-11,Midlands,Tom Hendricks,Qualified,4,5069.12,20276.48,0.25,5069.12
+2024-11,Midlands,Tom Hendricks,Proposal,4,7191.57,28766.28,0.5,14383.14
+2024-11,Midlands,Tom Hendricks,Negotiation,3,4834.63,14503.89,0.75,10877.92
+2024-11,Midlands,Tom Hendricks,Closed Won,2,7617.46,15234.92,1.0,15234.92
+2024-11,North England,Tom Hendricks,Lead,7,5302.25,37115.75,0.08,2969.26
+2024-11,North England,Tom Hendricks,Qualified,3,6725.8,20177.4,0.25,5044.35
+2024-11,North England,Tom Hendricks,Proposal,3,4359.12,13077.36,0.5,6538.68
+2024-11,North England,Tom Hendricks,Negotiation,1,5310.72,5310.72,0.75,3983.04
+2024-11,North England,Tom Hendricks,Closed Won,4,6714.64,26858.56,1.0,26858.56
+2024-11,Scotland,Tom Hendricks,Lead,7,6842.39,47896.73,0.08,3831.74
+2024-11,Scotland,Tom Hendricks,Qualified,6,6194.33,37165.98,0.25,9291.5
+2024-11,Scotland,Tom Hendricks,Proposal,3,5548.01,16644.03,0.5,8322.01
+2024-11,Scotland,Tom Hendricks,Negotiation,3,7254.58,21763.74,0.75,16322.81
+2024-11,Scotland,Tom Hendricks,Closed Won,2,3613.75,7227.5,1.0,7227.5
+2024-11,South England,Chloe Barnes,Lead,2,8364.27,16728.54,0.08,1338.28
+2024-11,South England,Chloe Barnes,Qualified,5,4722.41,23612.05,0.25,5903.01
+2024-11,South England,Chloe Barnes,Proposal,4,4854.0,19416.0,0.5,9708.0
+2024-11,South England,Chloe Barnes,Negotiation,4,8640.92,34563.68,0.75,25922.76
+2024-11,South England,Chloe Barnes,Closed Won,3,3550.59,10651.77,1.0,10651.77
+2024-11,London,Chloe Barnes,Lead,3,4514.2,13542.6,0.08,1083.41
+2024-11,London,Chloe Barnes,Qualified,4,4914.18,19656.72,0.25,4914.18
+2024-11,London,Chloe Barnes,Proposal,3,6716.5,20149.5,0.5,10074.75
+2024-11,London,Chloe Barnes,Negotiation,1,4480.26,4480.26,0.75,3360.2
+2024-11,London,Chloe Barnes,Closed Won,4,5131.44,20525.76,1.0,20525.76
+2024-11,Midlands,Chloe Barnes,Lead,4,5476.06,21904.24,0.08,1752.34
+2024-11,Midlands,Chloe Barnes,Qualified,7,3980.83,27865.81,0.25,6966.45
+2024-11,Midlands,Chloe Barnes,Proposal,5,7025.28,35126.4,0.5,17563.2
+2024-11,Midlands,Chloe Barnes,Negotiation,1,5434.47,5434.47,0.75,4075.85
+2024-11,Midlands,Chloe Barnes,Closed Won,1,5765.74,5765.74,1.0,5765.74
+2024-11,North England,Chloe Barnes,Lead,6,7235.65,43413.9,0.08,3473.11
+2024-11,North England,Chloe Barnes,Qualified,4,6318.96,25275.84,0.25,6318.96
+2024-11,North England,Chloe Barnes,Proposal,1,5453.61,5453.61,0.5,2726.8
+2024-11,North England,Chloe Barnes,Negotiation,4,6517.05,26068.2,0.75,19551.15
+2024-11,North England,Chloe Barnes,Closed Won,1,4257.11,4257.11,1.0,4257.11
+2024-11,Scotland,Chloe Barnes,Lead,3,5169.61,15508.83,0.08,1240.71
+2024-11,Scotland,Chloe Barnes,Qualified,2,6005.65,12011.3,0.25,3002.82
+2024-11,Scotland,Chloe Barnes,Proposal,4,6966.45,27865.8,0.5,13932.9
+2024-11,Scotland,Chloe Barnes,Negotiation,3,5143.84,15431.52,0.75,11573.64
+2024-11,Scotland,Chloe Barnes,Closed Won,3,4351.42,13054.26,1.0,13054.26
+2024-12,South England,Sarah Mitchell,Lead,2,8308.17,16616.34,0.08,1329.31
+2024-12,South England,Sarah Mitchell,Qualified,5,6077.18,30385.9,0.25,7596.48
+2024-12,South England,Sarah Mitchell,Proposal,3,6999.99,20999.97,0.5,10499.99
+2024-12,South England,Sarah Mitchell,Negotiation,3,8337.65,25012.95,0.75,18759.71
+2024-12,South England,Sarah Mitchell,Closed Won,2,6833.01,13666.02,1.0,13666.02
+2024-12,London,Sarah Mitchell,Lead,4,4454.18,17816.72,0.08,1425.34
+2024-12,London,Sarah Mitchell,Qualified,6,7418.9,44513.4,0.25,11128.35
+2024-12,London,Sarah Mitchell,Proposal,1,7773.63,7773.63,0.5,3886.82
+2024-12,Midlands,Sarah Mitchell,Lead,1,5616.91,5616.91,0.08,449.35
+2024-12,Midlands,Sarah Mitchell,Qualified,6,4962.68,29776.08,0.25,7444.02
+2024-12,Midlands,Sarah Mitchell,Proposal,1,4757.86,4757.86,0.5,2378.93
+2024-12,Midlands,Sarah Mitchell,Negotiation,1,7590.66,7590.66,0.75,5692.99
+2024-12,North England,Sarah Mitchell,Lead,6,4287.02,25722.12,0.08,2057.77
+2024-12,North England,Sarah Mitchell,Qualified,6,5267.36,31604.16,0.25,7901.04
+2024-12,North England,Sarah Mitchell,Proposal,4,6215.74,24862.96,0.5,12431.48
+2024-12,North England,Sarah Mitchell,Negotiation,3,7081.83,21245.49,0.75,15934.12
+2024-12,North England,Sarah Mitchell,Closed Won,2,5088.4,10176.8,1.0,10176.8
+2024-12,Scotland,Sarah Mitchell,Lead,2,3766.51,7533.02,0.08,602.64
+2024-12,Scotland,Sarah Mitchell,Qualified,4,5140.87,20563.48,0.25,5140.87
+2024-12,Scotland,Sarah Mitchell,Proposal,5,4805.05,24025.25,0.5,12012.62
+2024-12,Scotland,Sarah Mitchell,Negotiation,4,6363.58,25454.32,0.75,19090.74
+2024-12,South England,James Okafor,Lead,3,5982.79,17948.37,0.08,1435.87
+2024-12,South England,James Okafor,Qualified,2,5918.55,11837.1,0.25,2959.28
+2024-12,South England,James Okafor,Proposal,1,8149.79,8149.79,0.5,4074.89
+2024-12,South England,James Okafor,Negotiation,3,5556.77,16670.31,0.75,12502.73
+2024-12,South England,James Okafor,Closed Won,5,5593.26,27966.3,1.0,27966.3
+2024-12,London,James Okafor,Lead,6,4014.48,24086.88,0.08,1926.95
+2024-12,London,James Okafor,Qualified,1,5810.98,5810.98,0.25,1452.74
+2024-12,London,James Okafor,Proposal,3,6607.73,19823.19,0.5,9911.59
+2024-12,London,James Okafor,Negotiation,4,6132.27,24529.08,0.75,18396.81
+2024-12,London,James Okafor,Closed Won,2,4809.7,9619.4,1.0,9619.4
+2024-12,Midlands,James Okafor,Lead,4,4364.46,17457.84,0.08,1396.63
+2024-12,Midlands,James Okafor,Qualified,5,5221.51,26107.55,0.25,6526.89
+2024-12,Midlands,James Okafor,Proposal,3,7616.11,22848.33,0.5,11424.17
+2024-12,Midlands,James Okafor,Negotiation,2,5367.32,10734.64,0.75,8050.98
+2024-12,Midlands,James Okafor,Closed Won,4,7077.1,28308.4,1.0,28308.4
+2024-12,North England,James Okafor,Lead,1,7806.35,7806.35,0.08,624.51
+2024-12,North England,James Okafor,Qualified,6,6877.01,41262.06,0.25,10315.51
+2024-12,North England,James Okafor,Proposal,1,4726.11,4726.11,0.5,2363.05
+2024-12,North England,James Okafor,Closed Won,4,5448.24,21792.96,1.0,21792.96
+2024-12,Scotland,James Okafor,Lead,4,6281.76,25127.04,0.08,2010.16
+2024-12,Scotland,James Okafor,Qualified,3,5453.94,16361.82,0.25,4090.45
+2024-12,Scotland,James Okafor,Proposal,3,5501.36,16504.08,0.5,8252.04
+2024-12,Scotland,James Okafor,Negotiation,2,6317.65,12635.3,0.75,9476.47
+2024-12,Scotland,James Okafor,Closed Won,3,6401.5,19204.5,1.0,19204.5
+2024-12,South England,Priya Sharma,Lead,5,4826.99,24134.95,0.08,1930.8
+2024-12,South England,Priya Sharma,Qualified,3,5942.81,17828.43,0.25,4457.11
+2024-12,South England,Priya Sharma,Proposal,3,8660.47,25981.41,0.5,12990.7
+2024-12,South England,Priya Sharma,Negotiation,3,7270.53,21811.59,0.75,16358.69
+2024-12,South England,Priya Sharma,Closed Won,2,7018.02,14036.04,1.0,14036.04
+2024-12,London,Priya Sharma,Lead,7,4180.46,29263.22,0.08,2341.06
+2024-12,London,Priya Sharma,Qualified,5,4972.89,24864.45,0.25,6216.11
+2024-12,London,Priya Sharma,Negotiation,2,5628.61,11257.22,0.75,8442.91
+2024-12,London,Priya Sharma,Closed Won,3,6092.79,18278.37,1.0,18278.37
+2024-12,Midlands,Priya Sharma,Lead,6,7777.25,46663.5,0.08,3733.08
+2024-12,Midlands,Priya Sharma,Qualified,2,7898.55,15797.1,0.25,3949.28
+2024-12,Midlands,Priya Sharma,Proposal,1,6569.43,6569.43,0.5,3284.72
+2024-12,Midlands,Priya Sharma,Closed Won,1,4667.26,4667.26,1.0,4667.26
+2024-12,North England,Priya Sharma,Lead,6,4690.77,28144.62,0.08,2251.57
+2024-12,North England,Priya Sharma,Qualified,2,6778.43,13556.86,0.25,3389.22
+2024-12,North England,Priya Sharma,Proposal,1,7459.51,7459.51,0.5,3729.76
+2024-12,North England,Priya Sharma,Negotiation,3,7959.99,23879.97,0.75,17909.98
+2024-12,North England,Priya Sharma,Closed Won,4,5660.23,22640.92,1.0,22640.92
+2024-12,Scotland,Priya Sharma,Lead,6,7803.84,46823.04,0.08,3745.84
+2024-12,Scotland,Priya Sharma,Qualified,7,4233.93,29637.51,0.25,7409.38
+2024-12,Scotland,Priya Sharma,Negotiation,3,6094.46,18283.38,0.75,13712.53
+2024-12,Scotland,Priya Sharma,Closed Won,1,5304.93,5304.93,1.0,5304.93
+2024-12,South England,Tom Hendricks,Lead,3,6251.49,18754.47,0.08,1500.36
+2024-12,South England,Tom Hendricks,Qualified,4,5802.41,23209.64,0.25,5802.41
+2024-12,South England,Tom Hendricks,Proposal,4,6623.9,26495.6,0.5,13247.8
+2024-12,South England,Tom Hendricks,Negotiation,4,8778.76,35115.04,0.75,26336.28
+2024-12,South England,Tom Hendricks,Closed Won,3,7456.79,22370.37,1.0,22370.37
+2024-12,London,Tom Hendricks,Lead,5,6334.35,31671.75,0.08,2533.74
+2024-12,London,Tom Hendricks,Qualified,3,6300.57,18901.71,0.25,4725.43
+2024-12,London,Tom Hendricks,Proposal,2,3832.2,7664.4,0.5,3832.2
+2024-12,London,Tom Hendricks,Negotiation,1,7133.78,7133.78,0.75,5350.34
+2024-12,London,Tom Hendricks,Closed Won,5,6882.91,34414.55,1.0,34414.55
+2024-12,Midlands,Tom Hendricks,Lead,6,5273.78,31642.68,0.08,2531.41
+2024-12,Midlands,Tom Hendricks,Qualified,4,3813.42,15253.68,0.25,3813.42
+2024-12,Midlands,Tom Hendricks,Negotiation,4,5280.23,21120.92,0.75,15840.69
+2024-12,Midlands,Tom Hendricks,Closed Won,1,6099.23,6099.23,1.0,6099.23
+2024-12,North England,Tom Hendricks,Lead,5,5564.18,27820.9,0.08,2225.67
+2024-12,North England,Tom Hendricks,Qualified,7,5063.47,35444.29,0.25,8861.07
+2024-12,North England,Tom Hendricks,Proposal,4,8028.19,32112.76,0.5,16056.38
+2024-12,North England,Tom Hendricks,Negotiation,2,8564.73,17129.46,0.75,12847.09
+2024-12,North England,Tom Hendricks,Closed Won,4,6336.47,25345.88,1.0,25345.88
+2024-12,Scotland,Tom Hendricks,Qualified,5,7474.5,37372.5,0.25,9343.12
+2024-12,Scotland,Tom Hendricks,Proposal,2,7346.13,14692.26,0.5,7346.13
+2024-12,Scotland,Tom Hendricks,Negotiation,3,7144.41,21433.23,0.75,16074.92
+2024-12,Scotland,Tom Hendricks,Closed Won,3,3823.5,11470.5,1.0,11470.5
+2024-12,South England,Chloe Barnes,Lead,5,7916.37,39581.85,0.08,3166.55
+2024-12,South England,Chloe Barnes,Qualified,6,4085.9,24515.4,0.25,6128.85
+2024-12,South England,Chloe Barnes,Proposal,4,5431.82,21727.28,0.5,10863.64
+2024-12,South England,Chloe Barnes,Negotiation,2,6961.54,13923.08,0.75,10442.31
+2024-12,South England,Chloe Barnes,Closed Won,4,8000.61,32002.44,1.0,32002.44
+2024-12,London,Chloe Barnes,Lead,6,6401.43,38408.58,0.08,3072.69
+2024-12,London,Chloe Barnes,Qualified,1,6330.74,6330.74,0.25,1582.68
+2024-12,London,Chloe Barnes,Proposal,1,5629.9,5629.9,0.5,2814.95
+2024-12,London,Chloe Barnes,Negotiation,4,5804.64,23218.56,0.75,17413.92
+2024-12,London,Chloe Barnes,Closed Won,1,7045.77,7045.77,1.0,7045.77
+2024-12,Midlands,Chloe Barnes,Lead,4,5275.83,21103.32,0.08,1688.27
+2024-12,Midlands,Chloe Barnes,Qualified,3,7077.11,21231.33,0.25,5307.83
+2024-12,Midlands,Chloe Barnes,Proposal,3,4050.83,12152.49,0.5,6076.24
+2024-12,Midlands,Chloe Barnes,Negotiation,5,4721.9,23609.5,0.75,17707.12
+2024-12,Midlands,Chloe Barnes,Closed Won,1,7665.41,7665.41,1.0,7665.41
+2024-12,North England,Chloe Barnes,Lead,5,5152.83,25764.15,0.08,2061.13
+2024-12,North England,Chloe Barnes,Qualified,5,5201.3,26006.5,0.25,6501.62
+2024-12,North England,Chloe Barnes,Proposal,4,7554.02,30216.08,0.5,15108.04
+2024-12,North England,Chloe Barnes,Negotiation,3,4095.37,12286.11,0.75,9214.58
+2024-12,North England,Chloe Barnes,Closed Won,2,4353.09,8706.18,1.0,8706.18
+2024-12,Scotland,Chloe Barnes,Lead,7,4598.02,32186.14,0.08,2574.89
+2024-12,Scotland,Chloe Barnes,Qualified,5,4463.3,22316.5,0.25,5579.12
+2024-12,Scotland,Chloe Barnes,Proposal,3,5008.79,15026.37,0.5,7513.19
+2024-12,Scotland,Chloe Barnes,Negotiation,2,5527.4,11054.8,0.75,8291.1

@@ -1,0 +1,901 @@
+month,region,product,channel,units_2025,aov_2025,revenue_2025,units_2024,aov_2024,revenue_2024
+2024-01,South England,Grains & Pulses,Direct,37,148.41,5491.17,35,139.51,4882.85
+2024-01,South England,Grains & Pulses,Online,22,164.26,3613.72,20,154.4,3088.0
+2024-01,South England,Grains & Pulses,Trade Show,10,151.94,1519.4,9,147.38,1326.42
+2024-01,South England,Oils & Vinegars,Direct,65,70.65,4592.25,59,67.12,3960.08
+2024-01,South England,Oils & Vinegars,Online,33,90.98,3002.34,30,85.52,2565.6
+2024-01,South England,Oils & Vinegars,Trade Show,10,128.8,1288.0,9,119.78,1078.02
+2024-01,South England,Nuts & Seeds,Direct,68,74.31,5053.08,62,70.59,4376.58
+2024-01,South England,Nuts & Seeds,Online,34,96.58,3283.72,33,90.79,2996.07
+2024-01,South England,Nuts & Seeds,Trade Show,7,183.29,1283.03,6,175.96,1055.76
+2024-01,South England,Dried Fruit,Direct,40,104.11,4164.4,37,98.9,3659.3
+2024-01,South England,Dried Fruit,Online,39,69.23,2699.97,36,66.46,2392.56
+2024-01,South England,Dried Fruit,Trade Show,16,69.33,1109.28,15,65.86,987.9
+2024-01,South England,Herbs & Spices,Direct,28,130.1,3642.8,25,122.29,3057.25
+2024-01,South England,Herbs & Spices,Online,14,175.11,2451.54,13,169.86,2208.18
+2024-01,South England,Herbs & Spices,Trade Show,10,100.5,1005.0,10,98.49,984.9
+2024-01,London,Grains & Pulses,Direct,27,173.89,4695.03,26,165.2,4295.2
+2024-01,London,Grains & Pulses,Online,37,84.77,3136.49,36,83.92,3021.12
+2024-01,London,Grains & Pulses,Trade Show,13,100.14,1301.82,12,96.13,1153.56
+2024-01,London,Oils & Vinegars,Direct,44,90.45,3979.8,40,88.64,3545.6
+2024-01,London,Oils & Vinegars,Online,34,76.59,2604.06,32,74.29,2377.28
+2024-01,London,Oils & Vinegars,Trade Show,7,146.73,1027.11,6,145.26,871.56
+2024-01,London,Nuts & Seeds,Direct,29,148.03,4292.87,27,140.63,3797.01
+2024-01,London,Nuts & Seeds,Online,17,168.51,2864.67,16,160.08,2561.28
+2024-01,London,Nuts & Seeds,Trade Show,9,135.57,1220.13,8,131.5,1052.0
+2024-01,London,Dried Fruit,Direct,24,150.92,3622.08,22,149.41,3287.02
+2024-01,London,Dried Fruit,Online,21,111.39,2339.19,20,109.16,2183.2
+2024-01,London,Dried Fruit,Trade Show,7,133.36,933.52,7,126.69,886.83
+2024-01,London,Herbs & Spices,Direct,24,130.16,3123.84,23,122.35,2814.05
+2024-01,London,Herbs & Spices,Online,15,140.4,2106.0,13,136.19,1770.47
+2024-01,London,Herbs & Spices,Trade Show,5,186.88,934.4,5,177.54,887.7
+2024-01,Midlands,Grains & Pulses,Direct,22,179.27,3943.94,20,166.72,3334.4
+2024-01,Midlands,Grains & Pulses,Online,21,125.09,2626.89,20,120.09,2401.8
+2024-01,Midlands,Grains & Pulses,Trade Show,9,115.3,1037.7,8,112.99,903.92
+2024-01,Midlands,Oils & Vinegars,Direct,27,121.26,3274.02,24,112.77,2706.48
+2024-01,Midlands,Oils & Vinegars,Online,18,119.44,2149.92,17,112.27,1908.59
+2024-01,Midlands,Oils & Vinegars,Trade Show,11,77.63,853.93,10,74.52,745.2
+2024-01,Midlands,Nuts & Seeds,Direct,30,121.05,3631.5,28,116.21,3253.88
+2024-01,Midlands,Nuts & Seeds,Online,24,98.8,2371.2,21,96.82,2033.22
+2024-01,Midlands,Nuts & Seeds,Trade Show,6,169.4,1016.4,5,164.32,821.6
+2024-01,Midlands,Dried Fruit,Direct,17,177.4,3015.8,15,166.76,2501.4
+2024-01,Midlands,Dried Fruit,Online,14,138.06,1932.84,13,129.78,1687.14
+2024-01,Midlands,Dried Fruit,Trade Show,9,86.12,775.08,8,82.68,661.44
+2024-01,Midlands,Herbs & Spices,Direct,20,132.54,2650.8,18,128.56,2314.08
+2024-01,Midlands,Herbs & Spices,Online,12,143.43,1721.16,11,139.13,1530.43
+2024-01,Midlands,Herbs & Spices,Trade Show,11,66.36,729.96,10,65.03,650.3
+2024-01,North England,Grains & Pulses,Direct,35,101.58,3555.3,34,96.5,3281.0
+2024-01,North England,Grains & Pulses,Online,18,129.03,2322.54,17,125.16,2127.72
+2024-01,North England,Grains & Pulses,Trade Show,7,131.75,922.25,7,129.12,903.84
+2024-01,North England,Oils & Vinegars,Direct,18,166.1,2989.8,17,157.79,2682.43
+2024-01,North England,Oils & Vinegars,Online,28,69.24,1938.72,25,65.09,1627.25
+2024-01,North England,Oils & Vinegars,Trade Show,9,86.48,778.32,8,83.02,664.16
+2024-01,North England,Nuts & Seeds,Direct,42,77.86,3270.12,39,73.19,2854.41
+2024-01,North England,Nuts & Seeds,Online,14,149.86,2098.04,13,148.36,1928.68
+2024-01,North England,Nuts & Seeds,Trade Show,7,116.95,818.65,6,111.1,666.6
+2024-01,North England,Dried Fruit,Direct,40,67.43,2697.2,36,62.71,2257.56
+2024-01,North England,Dried Fruit,Online,10,171.3,1713.0,9,164.45,1480.05
+2024-01,North England,Dried Fruit,Trade Show,5,144.74,723.7,5,141.85,709.25
+2024-01,North England,Herbs & Spices,Direct,35,68.11,2383.85,32,66.75,2136.0
+2024-01,North England,Herbs & Spices,Online,16,96.24,1539.84,15,90.47,1357.05
+2024-01,North England,Herbs & Spices,Trade Show,4,158.22,632.88,4,151.89,607.56
+2024-01,Scotland,Grains & Pulses,Direct,25,78.56,1964.0,23,76.99,1770.77
+2024-01,Scotland,Grains & Pulses,Online,8,154.21,1233.68,7,149.58,1047.06
+2024-01,Scotland,Grains & Pulses,Trade Show,3,174.98,524.94,3,171.48,514.44
+2024-01,Scotland,Oils & Vinegars,Direct,16,104.53,1672.48,15,100.35,1505.25
+2024-01,Scotland,Oils & Vinegars,Online,7,161.27,1128.89,7,159.66,1117.62
+2024-01,Scotland,Oils & Vinegars,Trade Show,5,94.54,472.7,5,91.7,458.5
+2024-01,Scotland,Nuts & Seeds,Direct,12,151.8,1821.6,11,142.69,1569.59
+2024-01,Scotland,Nuts & Seeds,Online,14,84.34,1180.76,13,78.44,1019.72
+2024-01,Scotland,Nuts & Seeds,Trade Show,5,97.02,485.1,5,92.17,460.85
+2024-01,Scotland,Dried Fruit,Direct,16,94.86,1517.76,15,92.96,1394.4
+2024-01,Scotland,Dried Fruit,Online,7,138.48,969.36,7,137.1,959.7
+2024-01,Scotland,Dried Fruit,Trade Show,2,185.35,370.7,2,181.64,363.28
+2024-01,Scotland,Herbs & Spices,Direct,8,163.47,1307.76,8,158.57,1268.56
+2024-01,Scotland,Herbs & Spices,Online,5,158.95,794.75,5,152.59,762.95
+2024-01,Scotland,Herbs & Spices,Trade Show,4,94.07,376.28,4,90.31,361.24
+2024-02,South England,Grains & Pulses,Direct,37,161.94,5991.78,33,155.46,5130.18
+2024-02,South England,Grains & Pulses,Online,22,174.39,3836.58,20,172.65,3453.0
+2024-02,South England,Grains & Pulses,Trade Show,25,64.35,1608.75,24,62.42,1498.08
+2024-02,South England,Oils & Vinegars,Direct,41,120.72,4949.52,36,114.68,4128.48
+2024-02,South England,Oils & Vinegars,Online,26,123.41,3208.66,23,118.47,2724.81
+2024-02,South England,Oils & Vinegars,Trade Show,13,98.77,1284.01,12,93.83,1125.96
+2024-02,South England,Nuts & Seeds,Direct,41,131.4,5387.4,39,124.83,4868.37
+2024-02,South England,Nuts & Seeds,Online,55,64.69,3557.95,51,63.4,3233.4
+2024-02,South England,Nuts & Seeds,Trade Show,18,80.6,1450.8,16,77.38,1238.08
+2024-02,South England,Dried Fruit,Direct,26,173.41,4508.66,23,168.21,3868.83
+2024-02,South England,Dried Fruit,Online,21,136.14,2858.94,19,133.42,2534.98
+2024-02,South England,Dried Fruit,Trade Show,9,138.25,1244.25,9,131.34,1182.06
+2024-02,South England,Herbs & Spices,Direct,49,81.34,3985.66,46,77.27,3554.42
+2024-02,South England,Herbs & Spices,Online,28,92.49,2589.72,25,89.72,2243.0
+2024-02,South England,Herbs & Spices,Trade Show,9,115.33,1037.97,8,108.41,867.28
+2024-02,London,Grains & Pulses,Direct,79,64.62,5104.98,77,63.33,4876.41
+2024-02,London,Grains & Pulses,Online,31,108.92,3376.52,28,102.38,2866.64
+2024-02,London,Grains & Pulses,Trade Show,9,144.64,1301.76,9,137.41,1236.69
+2024-02,London,Oils & Vinegars,Direct,52,81.45,4235.4,46,79.01,3634.46
+2024-02,London,Oils & Vinegars,Online,16,176.24,2819.84,14,169.19,2368.66
+2024-02,London,Oils & Vinegars,Trade Show,8,140.93,1127.44,7,136.7,956.9
+2024-02,London,Nuts & Seeds,Direct,58,79.76,4626.08,56,77.37,4332.72
+2024-02,London,Nuts & Seeds,Online,44,69.18,3043.92,41,67.1,2751.1
+2024-02,London,Nuts & Seeds,Trade Show,11,115.31,1268.41,10,109.54,1095.4
+2024-02,London,Dried Fruit,Direct,42,91.27,3833.34,39,87.62,3417.18
+2024-02,London,Dried Fruit,Online,18,141.31,2543.58,17,137.07,2330.19
+2024-02,London,Dried Fruit,Trade Show,7,139.58,977.06,6,134.0,804.0
+2024-02,London,Herbs & Spices,Direct,23,150.21,3454.83,22,139.7,3073.4
+2024-02,London,Herbs & Spices,Online,12,179.31,2151.72,11,168.55,1854.05
+2024-02,London,Herbs & Spices,Trade Show,7,135.51,948.57,7,134.15,939.05
+2024-02,Midlands,Grains & Pulses,Direct,25,169.06,4226.5,23,165.68,3810.64
+2024-02,Midlands,Grains & Pulses,Online,25,109.29,2732.25,24,107.1,2570.4
+2024-02,Midlands,Grains & Pulses,Trade Show,8,147.66,1181.28,7,138.8,971.6
+2024-02,Midlands,Oils & Vinegars,Direct,56,63.37,3548.72,52,62.1,3229.2
+2024-02,Midlands,Oils & Vinegars,Online,17,139.33,2368.61,16,133.76,2140.16
+2024-02,Midlands,Oils & Vinegars,Trade Show,13,72.46,941.98,12,70.29,843.48
+2024-02,Midlands,Nuts & Seeds,Direct,39,100.25,3909.75,37,94.23,3486.51
+2024-02,Midlands,Nuts & Seeds,Online,20,126.3,2526.0,19,122.51,2327.69
+2024-02,Midlands,Nuts & Seeds,Trade Show,8,138.18,1105.44,8,134.03,1072.24
+2024-02,Midlands,Dried Fruit,Direct,20,157.3,3146.0,18,147.86,2661.48
+2024-02,Midlands,Dried Fruit,Online,17,119.3,2028.1,16,113.33,1813.28
+2024-02,Midlands,Dried Fruit,Trade Show,6,146.11,876.66,6,141.73,850.38
+2024-02,Midlands,Herbs & Spices,Direct,33,86.62,2858.46,31,83.16,2577.96
+2024-02,Midlands,Herbs & Spices,Online,13,144.63,1880.19,12,135.95,1631.4
+2024-02,Midlands,Herbs & Spices,Trade Show,8,99.47,795.76,7,97.48,682.36
+2024-02,North England,Grains & Pulses,Direct,24,156.86,3764.64,23,145.88,3355.24
+2024-02,North England,Grains & Pulses,Online,20,126.18,2523.6,18,121.13,2180.34
+2024-02,North England,Grains & Pulses,Trade Show,8,124.44,995.52,7,118.22,827.54
+2024-02,North England,Oils & Vinegars,Direct,42,75.32,3163.44,38,73.06,2776.28
+2024-02,North England,Oils & Vinegars,Online,18,117.77,2119.86,16,115.41,1846.56
+2024-02,North England,Oils & Vinegars,Trade Show,7,118.34,828.38,7,111.24,778.68
+2024-02,North England,Nuts & Seeds,Direct,21,168.53,3539.13,20,165.16,3303.2
+2024-02,North England,Nuts & Seeds,Online,21,111.15,2334.15,20,106.7,2134.0
+2024-02,North England,Nuts & Seeds,Trade Show,10,90.53,905.3,9,86.0,774.0
+2024-02,North England,Dried Fruit,Direct,17,166.28,2826.76,16,162.95,2607.2
+2024-02,North England,Dried Fruit,Online,11,170.07,1870.77,10,163.27,1632.7
+2024-02,North England,Dried Fruit,Trade Show,5,162.48,812.4,4,155.98,623.92
+2024-02,North England,Herbs & Spices,Direct,29,87.35,2533.15,27,82.98,2240.46
+2024-02,North England,Herbs & Spices,Online,14,120.37,1685.18,13,115.56,1502.28
+2024-02,North England,Herbs & Spices,Trade Show,8,90.17,721.36,7,88.37,618.59
+2024-02,Scotland,Grains & Pulses,Direct,34,62.11,2111.74,31,58.38,1809.78
+2024-02,Scotland,Grains & Pulses,Online,8,172.75,1382.0,7,171.02,1197.14
+2024-02,Scotland,Grains & Pulses,Trade Show,4,148.83,595.32,4,144.37,577.48
+2024-02,Scotland,Oils & Vinegars,Direct,14,123.17,1724.38,12,118.24,1418.88
+2024-02,Scotland,Oils & Vinegars,Online,6,189.32,1135.92,6,177.96,1067.76
+2024-02,Scotland,Oils & Vinegars,Trade Show,3,172.78,518.34,3,167.6,502.8
+2024-02,Scotland,Nuts & Seeds,Direct,11,172.81,1900.91,10,162.44,1624.4
+2024-02,Scotland,Nuts & Seeds,Online,8,154.55,1236.4,7,148.37,1038.59
+2024-02,Scotland,Nuts & Seeds,Trade Show,3,174.89,524.67,3,166.15,498.45
+2024-02,Scotland,Dried Fruit,Direct,10,164.37,1643.7,9,159.44,1434.96
+2024-02,Scotland,Dried Fruit,Online,11,90.58,996.38,10,85.15,851.5
+2024-02,Scotland,Dried Fruit,Trade Show,3,128.38,385.14,3,120.68,362.04
+2024-02,Scotland,Herbs & Spices,Direct,13,112.48,1462.24,12,111.36,1336.32
+2024-02,Scotland,Herbs & Spices,Online,10,97.1,971.0,9,91.27,821.43
+2024-02,Scotland,Herbs & Spices,Trade Show,2,152.12,304.24,2,147.56,295.12
+2024-03,South England,Grains & Pulses,Direct,39,161.41,6294.99,35,151.73,5310.55
+2024-03,South England,Grains & Pulses,Online,39,105.93,4131.27,35,102.75,3596.25
+2024-03,South England,Grains & Pulses,Trade Show,10,173.51,1735.1,9,164.83,1483.47
+2024-03,South England,Oils & Vinegars,Direct,36,149.39,5378.04,34,143.41,4875.94
+2024-03,South England,Oils & Vinegars,Online,47,74.56,3504.32,46,73.07,3361.22
+2024-03,South England,Oils & Vinegars,Trade Show,18,81.11,1459.98,17,77.05,1309.85
+2024-03,South England,Nuts & Seeds,Direct,41,142.69,5850.29,39,135.56,5286.84
+2024-03,South England,Nuts & Seeds,Online,62,61.3,3800.6,57,60.07,3423.99
+2024-03,South England,Nuts & Seeds,Trade Show,19,81.63,1550.97,17,80.0,1360.0
+2024-03,South England,Dried Fruit,Direct,71,66.94,4752.74,66,62.92,4152.72
+2024-03,South England,Dried Fruit,Online,19,161.01,3059.19,18,149.74,2695.32
+2024-03,South England,Dried Fruit,Trade Show,16,80.41,1286.56,14,75.59,1058.26
+2024-03,South England,Herbs & Spices,Direct,26,161.13,4189.38,23,156.3,3594.9
+2024-03,South England,Herbs & Spices,Online,29,97.26,2820.54,26,93.37,2427.62
+2024-03,South England,Herbs & Spices,Trade Show,12,92.22,1106.64,12,86.69,1040.28
+2024-03,London,Grains & Pulses,Direct,42,128.66,5403.72,40,126.09,5043.6
+2024-03,London,Grains & Pulses,Online,19,189.91,3608.29,18,180.41,3247.38
+2024-03,London,Grains & Pulses,Trade Show,12,127.64,1531.68,11,122.53,1347.83
+2024-03,London,Oils & Vinegars,Direct,55,82.29,4525.95,53,77.35,4099.55
+2024-03,London,Oils & Vinegars,Online,20,149.4,2988.0,19,147.91,2810.29
+2024-03,London,Oils & Vinegars,Trade Show,7,165.69,1159.83,6,164.03,984.18
+2024-03,London,Nuts & Seeds,Direct,36,138.79,4996.44,35,136.01,4760.35
+2024-03,London,Nuts & Seeds,Online,45,72.98,3284.1,43,68.6,2949.8
+2024-03,London,Nuts & Seeds,Trade Show,9,157.29,1415.61,9,154.14,1387.26
+2024-03,London,Dried Fruit,Direct,48,84.59,4060.32,45,82.9,3730.5
+2024-03,London,Dried Fruit,Online,16,164.54,2632.64,15,159.6,2394.0
+2024-03,London,Dried Fruit,Trade Show,8,132.32,1058.56,8,124.38,995.04
+2024-03,London,Herbs & Spices,Direct,21,170.28,3575.88,19,161.77,3073.63
+2024-03,London,Herbs & Spices,Online,34,70.76,2405.84,32,66.51,2128.32
+2024-03,London,Herbs & Spices,Trade Show,15,65.2,978.0,13,61.29,796.77
+2024-03,Midlands,Grains & Pulses,Direct,29,157.73,4574.17,26,154.58,4019.08
+2024-03,Midlands,Grains & Pulses,Online,45,65.37,2941.65,43,64.06,2754.58
+2024-03,Midlands,Grains & Pulses,Trade Show,7,173.31,1213.17,6,171.58,1029.48
+2024-03,Midlands,Oils & Vinegars,Direct,22,175.63,3863.86,20,165.09,3301.8
+2024-03,Midlands,Oils & Vinegars,Online,33,75.55,2493.15,31,74.79,2318.49
+2024-03,Midlands,Oils & Vinegars,Trade Show,6,183.39,1100.34,6,172.39,1034.34
+2024-03,Midlands,Nuts & Seeds,Direct,27,154.89,4182.03,24,151.79,3642.96
+2024-03,Midlands,Nuts & Seeds,Online,21,129.2,2713.2,20,122.74,2454.8
+2024-03,Midlands,Nuts & Seeds,Trade Show,14,79.8,1117.2,14,79.0,1106.0
+2024-03,Midlands,Dried Fruit,Direct,29,116.7,3384.3,26,115.53,3003.78
+2024-03,Midlands,Dried Fruit,Online,16,142.97,2287.52,14,141.54,1981.56
+2024-03,Midlands,Dried Fruit,Trade Show,7,138.46,969.22,7,130.15,911.05
+2024-03,Midlands,Herbs & Spices,Direct,31,96.56,2993.36,30,90.77,2723.1
+2024-03,Midlands,Herbs & Spices,Online,27,74.74,2017.98,26,72.5,1885.0
+2024-03,Midlands,Herbs & Spices,Trade Show,7,113.64,795.48,6,107.96,647.76
+2024-03,North England,Grains & Pulses,Direct,46,89.17,4101.82,42,82.93,3483.06
+2024-03,North England,Grains & Pulses,Online,17,160.67,2731.39,16,157.46,2519.36
+2024-03,North England,Grains & Pulses,Trade Show,10,109.18,1091.8,9,102.63,923.67
+2024-03,North England,Oils & Vinegars,Direct,20,171.33,3426.6,18,166.19,2991.42
+2024-03,North England,Oils & Vinegars,Online,30,74.01,2220.3,27,70.31,1898.37
+2024-03,North England,Oils & Vinegars,Trade Show,5,169.91,849.55,5,159.72,798.6
+2024-03,North England,Nuts & Seeds,Direct,25,152.89,3822.25,22,149.83,3296.26
+2024-03,North England,Nuts & Seeds,Online,18,136.91,2464.38,16,131.43,2102.88
+2024-03,North England,Nuts & Seeds,Trade Show,6,170.77,1024.62,5,167.35,836.75
+2024-03,North England,Dried Fruit,Direct,43,71.82,3088.26,41,67.51,2767.91
+2024-03,North England,Dried Fruit,Online,13,154.97,2014.61,12,147.22,1766.64
+2024-03,North England,Dried Fruit,Trade Show,10,86.29,862.9,10,82.84,828.4
+2024-03,North England,Herbs & Spices,Direct,34,79.54,2704.36,31,76.36,2367.16
+2024-03,North England,Herbs & Spices,Online,12,145.15,1741.8,11,136.44,1500.84
+2024-03,North England,Herbs & Spices,Trade Show,9,80.94,728.46,9,76.08,684.72
+2024-03,Scotland,Grains & Pulses,Direct,23,98.7,2270.1,22,94.75,2084.5
+2024-03,Scotland,Grains & Pulses,Online,20,73.6,1472.0,19,69.18,1314.42
+2024-03,Scotland,Grains & Pulses,Trade Show,6,106.74,640.44,6,101.4,608.4
+2024-03,Scotland,Oils & Vinegars,Direct,22,87.33,1921.26,21,81.22,1705.62
+2024-03,Scotland,Oils & Vinegars,Online,9,136.93,1232.37,8,130.08,1040.64
+2024-03,Scotland,Oils & Vinegars,Trade Show,3,183.35,550.05,3,176.02,528.06
+2024-03,Scotland,Nuts & Seeds,Direct,13,161.08,2094.04,12,154.64,1855.68
+2024-03,Scotland,Nuts & Seeds,Online,11,125.92,1385.12,10,120.88,1208.8
+2024-03,Scotland,Nuts & Seeds,Trade Show,3,177.49,532.47,3,170.39,511.17
+2024-03,Scotland,Dried Fruit,Direct,10,163.87,1638.7,9,158.95,1430.55
+2024-03,Scotland,Dried Fruit,Online,7,149.04,1043.28,7,147.55,1032.85
+2024-03,Scotland,Dried Fruit,Trade Show,3,154.2,462.6,3,148.03,444.09
+2024-03,Scotland,Herbs & Spices,Direct,12,122.45,1469.4,11,118.78,1306.58
+2024-03,Scotland,Herbs & Spices,Online,10,98.34,983.4,9,96.37,867.33
+2024-03,Scotland,Herbs & Spices,Trade Show,4,108.38,433.52,4,102.96,411.84
+2024-04,South England,Grains & Pulses,Direct,54,123.66,6677.64,51,121.19,6180.69
+2024-04,South England,Grains & Pulses,Online,35,125.06,4377.1,31,120.06,3721.86
+2024-04,South England,Grains & Pulses,Trade Show,13,138.48,1800.24,13,137.1,1782.3
+2024-04,South England,Oils & Vinegars,Direct,45,124.93,5621.85,42,118.68,4984.56
+2024-04,South England,Oils & Vinegars,Online,35,103.18,3611.3,32,98.02,3136.64
+2024-04,South England,Oils & Vinegars,Trade Show,12,129.3,1551.6,11,122.84,1351.24
+2024-04,South England,Nuts & Seeds,Direct,44,140.05,6162.2,42,130.25,5470.5
+2024-04,South England,Nuts & Seeds,Online,40,99.54,3981.6,39,96.55,3765.45
+2024-04,South England,Nuts & Seeds,Trade Show,10,162.41,1624.1,9,159.16,1432.44
+2024-04,South England,Dried Fruit,Direct,52,96.39,5012.28,46,93.5,4301.0
+2024-04,South England,Dried Fruit,Online,20,161.47,3229.4,18,159.86,2877.48
+2024-04,South England,Dried Fruit,Trade Show,9,159.05,1431.45,8,152.69,1221.52
+2024-04,South England,Herbs & Spices,Direct,55,82.17,4519.35,52,80.53,4187.56
+2024-04,South England,Herbs & Spices,Online,18,162.27,2920.86,17,159.02,2703.34
+2024-04,South England,Herbs & Spices,Trade Show,15,79.71,1195.65,13,76.52,994.76
+2024-04,London,Grains & Pulses,Direct,33,174.3,5751.9,30,162.1,4863.0
+2024-04,London,Grains & Pulses,Online,22,171.1,3764.2,20,162.54,3250.8
+2024-04,London,Grains & Pulses,Trade Show,9,179.21,1612.89,9,170.25,1532.25
+2024-04,London,Oils & Vinegars,Direct,38,126.15,4793.7,34,118.58,4031.72
+2024-04,London,Oils & Vinegars,Online,29,109.03,3161.87,28,102.49,2869.72
+2024-04,London,Oils & Vinegars,Trade Show,10,131.77,1317.7,10,123.86,1238.6
+2024-04,London,Nuts & Seeds,Direct,33,157.61,5201.13,30,149.73,4491.9
+2024-04,London,Nuts & Seeds,Online,42,82.75,3475.5,40,81.92,3276.8
+2024-04,London,Nuts & Seeds,Trade Show,10,144.65,1446.5,9,137.42,1236.78
+2024-04,London,Dried Fruit,Direct,65,66.63,4330.95,57,65.3,3722.1
+2024-04,London,Dried Fruit,Online,16,177.2,2835.2,14,171.88,2406.32
+2024-04,London,Dried Fruit,Trade Show,12,96.45,1157.4,12,91.63,1099.56
+2024-04,London,Herbs & Spices,Direct,27,139.77,3773.79,25,132.78,3319.5
+2024-04,London,Herbs & Spices,Online,27,92.62,2500.74,26,89.84,2335.84
+2024-04,London,Herbs & Spices,Trade Show,10,105.56,1055.6,9,101.34,912.06
+2024-04,Midlands,Grains & Pulses,Direct,29,163.22,4733.38,27,158.32,4274.64
+2024-04,Midlands,Grains & Pulses,Online,33,94.07,3104.31,32,87.49,2799.68
+2024-04,Midlands,Grains & Pulses,Trade Show,9,146.9,1322.1,8,139.56,1116.48
+2024-04,Midlands,Oils & Vinegars,Direct,24,167.61,4022.64,23,157.55,3623.65
+2024-04,Midlands,Oils & Vinegars,Online,15,178.99,2684.85,14,175.41,2455.74
+2024-04,Midlands,Oils & Vinegars,Trade Show,7,146.35,1024.45,7,141.96,993.72
+2024-04,Midlands,Nuts & Seeds,Direct,25,179.36,4484.0,23,172.19,3960.37
+2024-04,Midlands,Nuts & Seeds,Online,42,68.0,2856.0,38,65.28,2480.64
+2024-04,Midlands,Nuts & Seeds,Trade Show,8,146.32,1170.56,8,140.47,1123.76
+2024-04,Midlands,Dried Fruit,Direct,20,177.08,3541.6,19,170.0,3230.0
+2024-04,Midlands,Dried Fruit,Online,14,172.87,2420.18,12,162.5,1950.0
+2024-04,Midlands,Dried Fruit,Trade Show,13,75.49,981.37,12,73.98,887.76
+2024-04,Midlands,Herbs & Spices,Direct,37,86.34,3194.58,33,82.02,2706.66
+2024-04,Midlands,Herbs & Spices,Online,19,108.8,2067.2,18,103.36,1860.48
+2024-04,Midlands,Herbs & Spices,Trade Show,9,99.8,898.2,9,94.81,853.29
+2024-04,North England,Grains & Pulses,Direct,35,125.15,4380.25,34,120.14,4084.76
+2024-04,North England,Grains & Pulses,Online,38,74.07,2814.66,36,71.11,2559.96
+2024-04,North England,Grains & Pulses,Trade Show,11,106.31,1169.41,11,98.87,1087.57
+2024-04,North England,Oils & Vinegars,Direct,47,76.06,3574.82,44,72.26,3179.44
+2024-04,North England,Oils & Vinegars,Online,14,172.63,2416.82,13,164.0,2132.0
+2024-04,North England,Oils & Vinegars,Trade Show,6,157.57,945.42,5,152.84,764.2
+2024-04,North England,Nuts & Seeds,Direct,30,131.72,3951.6,28,125.13,3503.64
+2024-04,North England,Nuts & Seeds,Online,30,85.36,2560.8,28,81.95,2294.6
+2024-04,North England,Nuts & Seeds,Trade Show,14,73.83,1033.62,13,71.62,931.06
+2024-04,North England,Dried Fruit,Direct,18,178.2,3207.6,16,165.73,2651.68
+2024-04,North England,Dried Fruit,Online,21,101.6,2133.6,20,96.52,1930.4
+2024-04,North England,Dried Fruit,Trade Show,10,87.25,872.5,9,84.63,761.67
+2024-04,North England,Herbs & Spices,Direct,20,144.55,2891.0,18,135.88,2445.84
+2024-04,North England,Herbs & Spices,Online,15,129.04,1935.6,14,126.46,1770.44
+2024-04,North England,Herbs & Spices,Trade Show,8,100.44,803.52,7,97.43,682.01
+2024-04,Scotland,Grains & Pulses,Direct,13,181.4,2358.2,12,172.33,2067.96
+2024-04,Scotland,Grains & Pulses,Online,15,102.22,1533.3,14,101.2,1416.8
+2024-04,Scotland,Grains & Pulses,Trade Show,6,107.98,647.88,5,104.74,523.7
+2024-04,Scotland,Oils & Vinegars,Direct,13,153.93,2001.09,12,144.69,1736.28
+2024-04,Scotland,Oils & Vinegars,Online,10,134.13,1341.3,9,131.45,1183.05
+2024-04,Scotland,Oils & Vinegars,Trade Show,4,120.85,483.4,4,119.64,478.56
+2024-04,Scotland,Nuts & Seeds,Direct,16,134.18,2146.88,15,130.15,1952.25
+2024-04,Scotland,Nuts & Seeds,Online,13,109.39,1422.07,12,105.01,1260.12
+2024-04,Scotland,Nuts & Seeds,Trade Show,4,149.82,599.28,4,142.33,569.32
+2024-04,Scotland,Dried Fruit,Direct,13,139.52,1813.76,12,135.33,1623.96
+2024-04,Scotland,Dried Fruit,Online,8,156.39,1251.12,7,151.7,1061.9
+2024-04,Scotland,Dried Fruit,Trade Show,7,72.43,507.01,6,68.08,408.48
+2024-04,Scotland,Herbs & Spices,Direct,17,94.61,1608.37,16,88.93,1422.88
+2024-04,Scotland,Herbs & Spices,Online,11,92.89,1021.79,10,89.17,891.7
+2024-04,Scotland,Herbs & Spices,Trade Show,2,173.18,346.36,2,161.06,322.12
+2024-05,South England,Grains & Pulses,Direct,38,180.53,6860.14,34,175.11,5953.74
+2024-05,South England,Grains & Pulses,Online,62,73.18,4537.16,55,70.98,3903.9
+2024-05,South England,Grains & Pulses,Trade Show,21,90.46,1899.66,19,89.56,1701.64
+2024-05,South England,Oils & Vinegars,Direct,51,113.39,5782.89,45,106.59,4796.55
+2024-05,South England,Oils & Vinegars,Online,37,101.28,3747.36,35,96.22,3367.7
+2024-05,South England,Oils & Vinegars,Trade Show,20,75.97,1519.4,19,70.65,1342.35
+2024-05,South England,Nuts & Seeds,Direct,46,137.92,6344.32,42,131.02,5502.84
+2024-05,South England,Nuts & Seeds,Online,29,144.77,4198.33,28,136.08,3810.24
+2024-05,South England,Nuts & Seeds,Trade Show,20,83.49,1669.8,18,82.66,1487.88
+2024-05,South England,Dried Fruit,Direct,45,114.05,5132.25,42,111.77,4694.34
+2024-05,South England,Dried Fruit,Online,22,152.59,3356.98,19,148.01,2812.19
+2024-05,South England,Dried Fruit,Trade Show,8,170.65,1365.2,7,163.82,1146.74
+2024-05,South England,Herbs & Spices,Direct,28,164.12,4595.36,26,154.27,4011.02
+2024-05,South England,Herbs & Spices,Online,30,100.11,3003.3,29,97.11,2816.19
+2024-05,South England,Herbs & Spices,Trade Show,7,173.68,1215.76,6,170.21,1021.26
+2024-05,London,Grains & Pulses,Direct,56,106.45,5961.2,51,101.13,5157.63
+2024-05,London,Grains & Pulses,Online,25,151.84,3796.0,23,148.8,3422.4
+2024-05,London,Grains & Pulses,Trade Show,11,139.04,1529.44,10,134.87,1348.7
+2024-05,London,Oils & Vinegars,Direct,38,129.38,4916.44,36,121.62,4378.32
+2024-05,London,Oils & Vinegars,Online,35,90.86,3180.1,32,88.13,2820.16
+2024-05,London,Oils & Vinegars,Trade Show,8,166.36,1330.88,7,164.7,1152.9
+2024-05,London,Nuts & Seeds,Direct,40,135.33,5413.2,38,132.62,5039.56
+2024-05,London,Nuts & Seeds,Online,22,160.32,3527.04,20,153.91,3078.2
+2024-05,London,Nuts & Seeds,Trade Show,9,171.54,1543.86,8,161.25,1290.0
+2024-05,London,Dried Fruit,Direct,41,108.05,4430.05,39,103.73,4045.47
+2024-05,London,Dried Fruit,Online,24,122.13,2931.12,21,117.24,2462.04
+2024-05,London,Dried Fruit,Trade Show,10,125.44,1254.4,9,117.91,1061.19
+2024-05,London,Herbs & Spices,Direct,32,122.7,3926.4,30,115.34,3460.2
+2024-05,London,Herbs & Spices,Online,19,134.91,2563.29,17,129.51,2201.67
+2024-05,London,Herbs & Spices,Trade Show,7,152.41,1066.87,6,144.79,868.74
+2024-05,Midlands,Grains & Pulses,Direct,55,88.93,4891.15,51,85.37,4353.87
+2024-05,Midlands,Grains & Pulses,Online,26,122.46,3183.96,23,118.79,2732.17
+2024-05,Midlands,Grains & Pulses,Trade Show,9,150.21,1351.89,9,142.7,1284.3
+2024-05,Midlands,Oils & Vinegars,Direct,23,176.12,4050.76,22,169.08,3719.76
+2024-05,Midlands,Oils & Vinegars,Online,41,64.91,2661.31,39,61.02,2379.78
+2024-05,Midlands,Oils & Vinegars,Trade Show,8,143.64,1149.12,7,139.33,975.31
+2024-05,Midlands,Nuts & Seeds,Direct,26,174.15,4527.9,25,167.18,4179.5
+2024-05,Midlands,Nuts & Seeds,Online,21,143.1,3005.1,20,137.38,2747.6
+2024-05,Midlands,Nuts & Seeds,Trade Show,7,166.77,1167.39,6,163.43,980.58
+2024-05,Midlands,Dried Fruit,Direct,24,150.82,3619.68,22,141.77,3118.94
+2024-05,Midlands,Dried Fruit,Online,20,120.34,2406.8,19,119.14,2263.66
+2024-05,Midlands,Dried Fruit,Trade Show,8,121.52,972.16,7,119.09,833.63
+2024-05,Midlands,Herbs & Spices,Direct,24,136.85,3284.4,22,128.64,2830.08
+2024-05,Midlands,Herbs & Spices,Online,15,142.11,2131.65,14,136.43,1910.02
+2024-05,Midlands,Herbs & Spices,Trade Show,5,191.59,957.95,5,187.76,938.8
+2024-05,North England,Grains & Pulses,Direct,23,190.71,4386.33,21,183.08,3844.68
+2024-05,North England,Grains & Pulses,Online,25,115.47,2886.75,23,112.01,2576.23
+2024-05,North England,Grains & Pulses,Trade Show,8,154.7,1237.6,8,150.06,1200.48
+2024-05,North England,Oils & Vinegars,Direct,27,134.79,3639.33,24,130.75,3138.0
+2024-05,North England,Oils & Vinegars,Online,23,106.63,2452.49,22,105.56,2322.32
+2024-05,North England,Oils & Vinegars,Trade Show,6,179.96,1079.76,5,174.56,872.8
+2024-05,North England,Nuts & Seeds,Direct,54,74.84,4041.36,50,71.85,3592.5
+2024-05,North England,Nuts & Seeds,Online,19,142.63,2709.97,18,138.35,2490.3
+2024-05,North England,Nuts & Seeds,Trade Show,11,101.22,1113.42,10,99.2,992.0
+2024-05,North England,Dried Fruit,Direct,53,62.34,3304.02,48,60.47,2902.56
+2024-05,North England,Dried Fruit,Online,15,148.0,2220.0,14,140.6,1968.4
+2024-05,North England,Dried Fruit,Trade Show,5,169.02,845.1,5,160.57,802.85
+2024-05,North England,Herbs & Spices,Direct,43,68.46,2943.78,41,64.35,2638.35
+2024-05,North England,Herbs & Spices,Online,12,159.65,1915.8,11,154.86,1703.46
+2024-05,North England,Herbs & Spices,Trade Show,8,94.34,754.72,7,92.45,647.15
+2024-05,Scotland,Grains & Pulses,Direct,16,151.09,2417.44,15,143.54,2153.1
+2024-05,Scotland,Grains & Pulses,Online,9,177.93,1601.37,8,170.81,1366.48
+2024-05,Scotland,Grains & Pulses,Trade Show,7,94.26,659.82,7,92.37,646.59
+2024-05,Scotland,Oils & Vinegars,Direct,12,172.19,2066.28,11,167.02,1837.22
+2024-05,Scotland,Oils & Vinegars,Online,9,155.74,1401.66,9,151.07,1359.63
+2024-05,Scotland,Oils & Vinegars,Trade Show,3,176.15,528.45,3,165.58,496.74
+2024-05,Scotland,Nuts & Seeds,Direct,28,81.67,2286.76,26,78.4,2038.4
+2024-05,Scotland,Nuts & Seeds,Online,13,115.49,1501.37,12,108.56,1302.72
+2024-05,Scotland,Nuts & Seeds,Trade Show,7,91.47,640.29,6,88.73,532.38
+2024-05,Scotland,Dried Fruit,Direct,23,79.18,1821.14,22,73.64,1620.08
+2024-05,Scotland,Dried Fruit,Online,9,140.4,1263.6,8,134.78,1078.24
+2024-05,Scotland,Dried Fruit,Trade Show,5,109.66,548.3,4,104.18,416.72
+2024-05,Scotland,Herbs & Spices,Direct,20,80.23,1604.6,18,77.02,1386.36
+2024-05,Scotland,Herbs & Spices,Online,9,121.78,1096.02,8,114.47,915.76
+2024-05,Scotland,Herbs & Spices,Trade Show,4,101.1,404.4,4,95.03,380.12
+2024-06,South England,Grains & Pulses,Direct,51,134.84,6876.84,49,132.14,6474.86
+2024-06,South England,Grains & Pulses,Online,70,64.36,4505.2,67,61.79,4139.93
+2024-06,South England,Grains & Pulses,Trade Show,13,139.48,1813.24,12,138.09,1657.08
+2024-06,South England,Oils & Vinegars,Direct,54,106.54,5753.16,49,105.47,5168.03
+2024-06,South England,Oils & Vinegars,Online,30,125.1,3753.0,29,122.6,3555.4
+2024-06,South England,Oils & Vinegars,Trade Show,14,112.05,1568.7,12,107.57,1290.84
+2024-06,South England,Nuts & Seeds,Direct,38,166.12,6312.56,37,159.48,5900.76
+2024-06,South England,Nuts & Seeds,Online,47,87.11,4094.17,41,83.63,3428.83
+2024-06,South England,Nuts & Seeds,Trade Show,24,71.48,1715.52,23,70.05,1611.15
+2024-06,South England,Dried Fruit,Direct,47,108.75,5111.25,44,104.4,4593.6
+2024-06,South England,Dried Fruit,Online,18,188.09,3385.62,17,182.45,3101.65
+2024-06,South England,Dried Fruit,Trade Show,9,147.47,1327.23,8,141.57,1132.56
+2024-06,South England,Herbs & Spices,Direct,66,68.87,4545.42,61,67.49,4116.89
+2024-06,South England,Herbs & Spices,Online,23,128.38,2952.74,21,121.96,2561.16
+2024-06,South England,Herbs & Spices,Trade Show,9,138.4,1245.6,8,128.71,1029.68
+2024-06,London,Grains & Pulses,Direct,45,129.95,5847.75,43,126.05,5420.15
+2024-06,London,Grains & Pulses,Online,28,137.26,3843.28,27,129.02,3483.54
+2024-06,London,Grains & Pulses,Trade Show,20,77.64,1552.8,18,73.76,1327.68
+2024-06,London,Oils & Vinegars,Direct,32,154.96,4958.72,30,147.21,4416.3
+2024-06,London,Oils & Vinegars,Online,26,120.78,3140.28,24,113.53,2724.72
+2024-06,London,Oils & Vinegars,Trade Show,8,160.97,1287.76,7,159.36,1115.52
+2024-06,London,Nuts & Seeds,Direct,35,152.53,5338.55,33,149.48,4932.84
+2024-06,London,Nuts & Seeds,Online,31,113.71,3525.01,29,109.16,3165.64
+2024-06,London,Nuts & Seeds,Trade Show,20,72.58,1451.6,19,70.4,1337.6
+2024-06,London,Dried Fruit,Direct,25,174.3,4357.5,24,169.07,4057.68
+2024-06,London,Dried Fruit,Online,28,103.2,2889.6,26,100.1,2602.6
+2024-06,London,Dried Fruit,Trade Show,15,79.06,1185.9,13,77.48,1007.24
+2024-06,London,Herbs & Spices,Direct,45,87.34,3930.3,43,85.59,3680.37
+2024-06,London,Herbs & Spices,Online,14,187.16,2620.24,13,179.67,2335.71
+2024-06,London,Herbs & Spices,Trade Show,11,92.68,1019.48,10,87.12,871.2
+2024-06,Midlands,Grains & Pulses,Direct,41,119.45,4897.45,38,112.28,4266.64
+2024-06,Midlands,Grains & Pulses,Online,42,75.37,3165.54,38,73.86,2806.68
+2024-06,Midlands,Grains & Pulses,Trade Show,11,119.07,1309.77,10,113.12,1131.2
+2024-06,Midlands,Oils & Vinegars,Direct,31,129.42,4012.02,28,122.95,3442.6
+2024-06,Midlands,Oils & Vinegars,Online,44,60.69,2670.36,42,57.05,2396.1
+2024-06,Midlands,Oils & Vinegars,Trade Show,9,120.36,1083.24,9,113.14,1018.26
+2024-06,Midlands,Nuts & Seeds,Direct,26,169.22,4399.72,24,160.76,3858.24
+2024-06,Midlands,Nuts & Seeds,Online,23,124.8,2870.4,22,121.06,2663.32
+2024-06,Midlands,Nuts & Seeds,Trade Show,8,160.38,1283.04,7,153.96,1077.72
+2024-06,Midlands,Dried Fruit,Direct,23,162.33,3733.59,20,152.59,3051.8
+2024-06,Midlands,Dried Fruit,Online,20,117.39,2347.8,18,112.69,2028.42
+2024-06,Midlands,Dried Fruit,Trade Show,7,141.14,987.98,7,135.49,948.43
+2024-06,Midlands,Herbs & Spices,Direct,18,184.22,3315.96,16,180.54,2888.64
+2024-06,Midlands,Herbs & Spices,Online,23,92.39,2124.97,21,89.62,1882.02
+2024-06,Midlands,Herbs & Spices,Trade Show,7,119.31,835.17,6,113.34,680.04
+2024-06,North England,Grains & Pulses,Direct,29,149.5,4335.5,27,146.51,3955.77
+2024-06,North England,Grains & Pulses,Online,35,82.54,2888.9,31,79.24,2456.44
+2024-06,North England,Grains & Pulses,Trade Show,7,182.11,1274.77,7,180.29,1262.03
+2024-06,North England,Oils & Vinegars,Direct,31,119.41,3701.71,29,112.25,3255.25
+2024-06,North England,Oils & Vinegars,Online,35,68.64,2402.4,31,63.84,1979.04
+2024-06,North England,Oils & Vinegars,Trade Show,6,170.76,1024.56,6,163.93,983.58
+2024-06,North England,Nuts & Seeds,Direct,56,71.62,4010.72,53,68.04,3606.12
+2024-06,North England,Nuts & Seeds,Online,20,131.12,2622.4,18,128.5,2313.0
+2024-06,North England,Nuts & Seeds,Trade Show,9,123.91,1115.19,8,120.19,961.52
+2024-06,North England,Dried Fruit,Direct,22,148.09,3257.98,20,142.17,2843.4
+2024-06,North England,Dried Fruit,Online,12,173.93,2087.16,11,165.23,1817.53
+2024-06,North England,Dried Fruit,Trade Show,7,121.62,851.34,6,117.97,707.82
+2024-06,North England,Herbs & Spices,Direct,39,75.92,2960.88,37,71.36,2640.32
+2024-06,North England,Herbs & Spices,Online,23,84.71,1948.33,22,80.47,1770.34
+2024-06,North England,Herbs & Spices,Trade Show,11,74.08,814.88,10,72.6,726.0
+2024-06,Scotland,Grains & Pulses,Direct,20,120.92,2418.4,18,113.66,2045.88
+2024-06,Scotland,Grains & Pulses,Online,10,155.08,1550.8,9,144.22,1297.98
+2024-06,Scotland,Grains & Pulses,Trade Show,8,83.09,664.72,7,77.27,540.89
+2024-06,Scotland,Oils & Vinegars,Direct,30,66.88,2006.4,29,62.87,1823.23
+2024-06,Scotland,Oils & Vinegars,Online,10,136.76,1367.6,9,127.19,1144.71
+2024-06,Scotland,Oils & Vinegars,Trade Show,4,139.67,558.68,4,131.29,525.16
+2024-06,Scotland,Nuts & Seeds,Direct,12,192.23,2306.76,11,180.7,1987.7
+2024-06,Scotland,Nuts & Seeds,Online,10,140.71,1407.1,9,137.9,1241.1
+2024-06,Scotland,Nuts & Seeds,Trade Show,4,139.09,556.36,4,134.92,539.68
+2024-06,Scotland,Dried Fruit,Direct,15,119.06,1785.9,14,111.92,1566.88
+2024-06,Scotland,Dried Fruit,Online,17,72.66,1235.22,16,71.21,1139.36
+2024-06,Scotland,Dried Fruit,Trade Show,5,108.86,544.3,5,102.33,511.65
+2024-06,Scotland,Herbs & Spices,Direct,13,130.0,1690.0,12,127.4,1528.8
+2024-06,Scotland,Herbs & Spices,Online,14,76.29,1068.06,13,71.71,932.23
+2024-06,Scotland,Herbs & Spices,Trade Show,3,171.59,514.77,3,168.16,504.48
+2024-07,South England,Grains & Pulses,Direct,53,124.25,6585.25,49,115.55,5661.95
+2024-07,South England,Grains & Pulses,Online,46,93.5,4301.0,42,91.63,3848.46
+2024-07,South England,Grains & Pulses,Trade Show,13,138.35,1798.55,12,135.58,1626.96
+2024-07,South England,Oils & Vinegars,Direct,78,70.77,5520.06,70,67.94,4755.8
+2024-07,South England,Oils & Vinegars,Online,22,163.3,3592.6,20,160.03,3200.6
+2024-07,South England,Oils & Vinegars,Trade Show,17,87.39,1485.63,16,85.64,1370.24
+2024-07,South England,Nuts & Seeds,Direct,84,71.97,6045.48,79,69.81,5514.99
+2024-07,South England,Nuts & Seeds,Online,40,99.19,3967.6,38,93.24,3543.12
+2024-07,South England,Nuts & Seeds,Trade Show,17,97.17,1651.89,16,93.28,1492.48
+2024-07,South England,Dried Fruit,Direct,50,97.97,4898.5,46,95.03,4371.38
+2024-07,South England,Dried Fruit,Online,20,158.07,3161.4,19,150.17,2853.23
+2024-07,South England,Dried Fruit,Trade Show,15,91.05,1365.75,14,86.5,1211.0
+2024-07,South England,Herbs & Spices,Direct,28,159.0,4452.0,27,154.23,4164.21
+2024-07,South England,Herbs & Spices,Online,24,119.73,2873.52,22,112.55,2476.1
+2024-07,South England,Herbs & Spices,Trade Show,11,109.11,1200.21,10,104.75,1047.5
+2024-07,London,Grains & Pulses,Direct,40,142.87,5714.8,35,141.44,4950.4
+2024-07,London,Grains & Pulses,Online,53,70.09,3714.77,49,68.69,3365.81
+2024-07,London,Grains & Pulses,Trade Show,23,67.55,1553.65,20,63.5,1270.0
+2024-07,London,Oils & Vinegars,Direct,41,115.62,4740.42,38,112.15,4261.7
+2024-07,London,Oils & Vinegars,Online,20,151.28,3025.6,19,149.77,2845.63
+2024-07,London,Oils & Vinegars,Trade Show,9,139.73,1257.57,8,131.35,1050.8
+2024-07,London,Nuts & Seeds,Direct,33,156.75,5172.75,31,145.78,4519.18
+2024-07,London,Nuts & Seeds,Online,28,121.41,3399.48,25,114.13,2853.25
+2024-07,London,Nuts & Seeds,Trade Show,16,85.95,1375.2,16,80.79,1292.64
+2024-07,London,Dried Fruit,Direct,27,155.12,4188.24,25,147.36,3684.0
+2024-07,London,Dried Fruit,Online,21,129.26,2714.46,19,121.5,2308.5
+2024-07,London,Dried Fruit,Trade Show,11,100.83,1109.13,10,98.81,988.1
+2024-07,London,Herbs & Spices,Direct,21,175.64,3688.44,19,170.37,3237.03
+2024-07,London,Herbs & Spices,Online,14,177.94,2491.16,13,169.04,2197.52
+2024-07,London,Herbs & Spices,Trade Show,14,71.24,997.36,14,67.68,947.52
+2024-07,Midlands,Grains & Pulses,Direct,28,169.57,4747.96,27,166.18,4486.86
+2024-07,Midlands,Grains & Pulses,Online,23,135.8,3123.4,21,134.44,2823.24
+2024-07,Midlands,Grains & Pulses,Trade Show,8,161.55,1292.4,7,159.93,1119.51
+2024-07,Midlands,Oils & Vinegars,Direct,33,119.91,3957.03,29,111.52,3234.08
+2024-07,Midlands,Oils & Vinegars,Online,36,71.44,2571.84,34,70.73,2404.82
+2024-07,Midlands,Oils & Vinegars,Trade Show,12,88.29,1059.48,11,87.41,961.51
+2024-07,Midlands,Nuts & Seeds,Direct,66,65.72,4337.52,59,62.43,3683.37
+2024-07,Midlands,Nuts & Seeds,Online,19,150.45,2858.55,18,141.42,2545.56
+2024-07,Midlands,Nuts & Seeds,Trade Show,10,118.5,1185.0,9,116.13,1045.17
+2024-07,Midlands,Dried Fruit,Direct,19,182.42,3465.98,18,178.77,3217.86
+2024-07,Midlands,Dried Fruit,Online,26,89.0,2314.0,23,87.22,2006.06
+2024-07,Midlands,Dried Fruit,Trade Show,11,84.33,927.63,10,81.8,818.0
+2024-07,Midlands,Herbs & Spices,Direct,40,78.91,3156.4,38,76.54,2908.52
+2024-07,Midlands,Herbs & Spices,Online,14,141.86,1986.04,12,136.19,1634.28
+2024-07,Midlands,Herbs & Spices,Trade Show,7,123.08,861.56,7,118.16,827.12
+2024-07,North England,Grains & Pulses,Direct,24,179.96,4319.04,23,172.76,3973.48
+2024-07,North England,Grains & Pulses,Online,16,170.06,2720.96,15,159.86,2397.9
+2024-07,North England,Grains & Pulses,Trade Show,16,71.13,1138.08,15,68.28,1024.2
+2024-07,North England,Oils & Vinegars,Direct,29,122.23,3544.67,26,118.56,3082.56
+2024-07,North England,Oils & Vinegars,Online,12,186.44,2237.28,11,178.98,1968.78
+2024-07,North England,Oils & Vinegars,Trade Show,16,61.25,980.0,15,58.8,882.0
+2024-07,North England,Nuts & Seeds,Direct,29,133.41,3868.89,26,128.07,3329.82
+2024-07,North England,Nuts & Seeds,Online,21,121.6,2553.6,19,115.52,2194.88
+2024-07,North England,Nuts & Seeds,Trade Show,12,90.01,1080.12,11,85.51,940.61
+2024-07,North England,Dried Fruit,Direct,34,92.69,3151.46,32,87.13,2788.16
+2024-07,North England,Dried Fruit,Online,24,85.79,2058.96,22,81.5,1793.0
+2024-07,North England,Dried Fruit,Trade Show,8,113.52,908.16,8,106.71,853.68
+2024-07,North England,Herbs & Spices,Direct,34,83.34,2833.56,31,78.34,2428.54
+2024-07,North England,Herbs & Spices,Online,10,192.19,1921.9,9,184.5,1660.5
+2024-07,North England,Herbs & Spices,Trade Show,5,154.79,773.95,5,148.6,743.0
+2024-07,Scotland,Grains & Pulses,Direct,21,113.54,2384.34,20,105.59,2111.8
+2024-07,Scotland,Grains & Pulses,Online,13,122.49,1592.37,12,117.59,1411.08
+2024-07,Scotland,Grains & Pulses,Trade Show,6,107.17,643.02,5,105.03,525.15
+2024-07,Scotland,Oils & Vinegars,Direct,32,61.51,1968.32,31,60.28,1868.68
+2024-07,Scotland,Oils & Vinegars,Online,15,87.26,1308.9,13,84.64,1100.32
+2024-07,Scotland,Oils & Vinegars,Trade Show,3,155.23,465.69,3,150.57,451.71
+2024-07,Scotland,Nuts & Seeds,Direct,14,159.73,2236.22,13,151.74,1972.62
+2024-07,Scotland,Nuts & Seeds,Online,11,133.75,1471.25,10,125.72,1257.2
+2024-07,Scotland,Nuts & Seeds,Trade Show,6,105.13,630.78,6,100.92,605.52
+2024-07,Scotland,Dried Fruit,Direct,26,67.9,1765.4,24,63.83,1531.92
+2024-07,Scotland,Dried Fruit,Online,12,95.11,1141.32,11,92.26,1014.86
+2024-07,Scotland,Dried Fruit,Trade Show,4,121.8,487.2,4,115.71,462.84
+2024-07,Scotland,Herbs & Spices,Direct,9,178.89,1610.01,8,168.16,1345.28
+2024-07,Scotland,Herbs & Spices,Online,7,154.46,1081.22,7,152.92,1070.44
+2024-07,Scotland,Herbs & Spices,Trade Show,6,68.98,413.88,5,64.84,324.2
+2024-08,South England,Grains & Pulses,Direct,36,171.07,6158.52,33,159.1,5250.3
+2024-08,South England,Grains & Pulses,Online,27,148.29,4003.83,24,140.88,3381.12
+2024-08,South England,Grains & Pulses,Trade Show,11,149.14,1640.54,10,141.68,1416.8
+2024-08,South England,Oils & Vinegars,Direct,52,98.43,5118.36,50,92.52,4626.0
+2024-08,South England,Oils & Vinegars,Online,50,66.8,3340.0,45,65.46,2945.7
+2024-08,South England,Oils & Vinegars,Trade Show,11,127.44,1401.84,10,122.34,1223.4
+2024-08,South England,Nuts & Seeds,Direct,46,123.29,5671.34,41,119.59,4903.19
+2024-08,South England,Nuts & Seeds,Online,27,137.63,3716.01,25,133.5,3337.5
+2024-08,South England,Nuts & Seeds,Trade Show,12,128.5,1542.0,11,122.07,1342.77
+2024-08,South England,Dried Fruit,Direct,35,133.07,4657.45,32,127.75,4088.0
+2024-08,South England,Dried Fruit,Online,33,91.74,3027.42,31,85.32,2644.92
+2024-08,South England,Dried Fruit,Trade Show,8,163.18,1305.44,7,156.65,1096.55
+2024-08,South England,Herbs & Spices,Direct,22,184.83,4066.26,19,177.44,3371.36
+2024-08,South England,Herbs & Spices,Online,24,112.09,2690.16,21,105.36,2212.56
+2024-08,South England,Herbs & Spices,Trade Show,10,106.81,1068.1,9,102.54,922.86
+2024-08,London,Grains & Pulses,Direct,63,84.42,5318.46,58,80.2,4651.6
+2024-08,London,Grains & Pulses,Online,37,93.47,3458.39,35,87.86,3075.1
+2024-08,London,Grains & Pulses,Trade Show,8,180.34,1442.72,7,174.93,1224.51
+2024-08,London,Oils & Vinegars,Direct,28,159.06,4453.68,27,151.11,4079.97
+2024-08,London,Oils & Vinegars,Online,35,82.3,2880.5,33,79.83,2634.39
+2024-08,London,Oils & Vinegars,Trade Show,12,96.88,1162.56,11,91.07,1001.77
+2024-08,London,Nuts & Seeds,Direct,71,68.39,4855.69,63,64.29,4050.27
+2024-08,London,Nuts & Seeds,Online,33,97.57,3219.81,30,94.64,2839.2
+2024-08,London,Nuts & Seeds,Trade Show,16,80.47,1287.52,15,76.45,1146.75
+2024-08,London,Dried Fruit,Direct,23,169.91,3907.93,22,163.11,3588.42
+2024-08,London,Dried Fruit,Online,24,106.85,2564.4,21,105.78,2221.38
+2024-08,London,Dried Fruit,Trade Show,7,149.31,1045.17,6,143.34,860.04
+2024-08,London,Herbs & Spices,Direct,21,171.81,3608.01,19,168.37,3199.03
+2024-08,London,Herbs & Spices,Online,15,151.77,2276.55,14,148.73,2082.22
+2024-08,London,Herbs & Spices,Trade Show,7,144.18,1009.26,7,138.41,968.87
+2024-08,Midlands,Grains & Pulses,Direct,33,133.4,4402.2,31,128.06,3969.86
+2024-08,Midlands,Grains & Pulses,Online,29,98.26,2849.54,26,95.31,2478.06
+2024-08,Midlands,Grains & Pulses,Trade Show,7,177.75,1244.25,7,168.86,1182.02
+2024-08,Midlands,Oils & Vinegars,Direct,41,90.46,3708.86,37,88.65,3280.05
+2024-08,Midlands,Oils & Vinegars,Online,31,77.1,2390.1,28,73.24,2050.72
+2024-08,Midlands,Oils & Vinegars,Trade Show,11,91.58,1007.38,10,89.75,897.5
+2024-08,Midlands,Nuts & Seeds,Direct,58,69.45,4028.1,54,66.67,3600.18
+2024-08,Midlands,Nuts & Seeds,Online,26,102.38,2661.88,23,96.24,2213.52
+2024-08,Midlands,Nuts & Seeds,Trade Show,8,145.23,1161.84,7,143.78,1006.46
+2024-08,Midlands,Dried Fruit,Direct,47,70.56,3316.32,45,68.44,3079.8
+2024-08,Midlands,Dried Fruit,Online,29,74.99,2174.71,28,74.24,2078.72
+2024-08,Midlands,Dried Fruit,Trade Show,6,160.76,964.56,5,154.33,771.65
+2024-08,Midlands,Herbs & Spices,Direct,20,144.28,2885.6,19,135.62,2576.78
+2024-08,Midlands,Herbs & Spices,Online,16,120.78,1932.48,15,114.74,1721.1
+2024-08,Midlands,Herbs & Spices,Trade Show,10,82.13,821.3,9,78.02,702.18
+2024-08,North England,Grains & Pulses,Direct,40,99.68,3987.2,37,97.69,3614.53
+2024-08,North England,Grains & Pulses,Online,38,67.55,2566.9,34,64.17,2181.78
+2024-08,North England,Grains & Pulses,Trade Show,11,100.73,1108.03,10,97.71,977.1
+2024-08,North England,Oils & Vinegars,Direct,41,79.92,3276.72,39,78.32,3054.48
+2024-08,North England,Oils & Vinegars,Online,23,93.79,2157.17,21,90.98,1910.58
+2024-08,North England,Oils & Vinegars,Trade Show,8,109.98,879.84,7,105.58,739.06
+2024-08,North England,Nuts & Seeds,Direct,27,134.48,3630.96,24,130.45,3130.8
+2024-08,North England,Nuts & Seeds,Online,20,119.78,2395.6,18,117.38,2112.84
+2024-08,North England,Nuts & Seeds,Trade Show,6,163.38,980.28,5,156.84,784.2
+2024-08,North England,Dried Fruit,Direct,22,137.57,3026.54,20,133.44,2668.8
+2024-08,North England,Dried Fruit,Online,14,143.92,2014.88,13,136.72,1777.36
+2024-08,North England,Dried Fruit,Trade Show,11,74.37,818.07,10,69.91,699.1
+2024-08,North England,Herbs & Spices,Direct,16,162.8,2604.8,14,159.54,2233.56
+2024-08,North England,Herbs & Spices,Online,13,137.51,1787.63,12,132.01,1584.12
+2024-08,North England,Herbs & Spices,Trade Show,5,154.93,774.65,4,147.18,588.72
+2024-08,Scotland,Grains & Pulses,Direct,32,69.0,2208.0,31,68.31,2117.61
+2024-08,Scotland,Grains & Pulses,Online,19,75.94,1442.86,17,72.9,1239.3
+2024-08,Scotland,Grains & Pulses,Trade Show,5,122.9,614.5,4,119.21,476.84
+2024-08,Scotland,Oils & Vinegars,Direct,12,152.58,1830.96,11,143.43,1577.73
+2024-08,Scotland,Oils & Vinegars,Online,11,105.5,1160.5,11,102.33,1125.63
+2024-08,Scotland,Oils & Vinegars,Trade Show,6,79.35,476.1,5,75.38,376.9
+2024-08,Scotland,Nuts & Seeds,Direct,23,86.33,1985.59,21,82.88,1740.48
+2024-08,Scotland,Nuts & Seeds,Online,12,106.71,1280.52,11,101.37,1115.07
+2024-08,Scotland,Nuts & Seeds,Trade Show,4,154.7,618.8,4,150.06,600.24
+2024-08,Scotland,Dried Fruit,Direct,13,126.76,1647.88,13,124.22,1614.86
+2024-08,Scotland,Dried Fruit,Online,11,98.42,1082.62,10,94.48,944.8
+2024-08,Scotland,Dried Fruit,Trade Show,3,160.11,480.33,3,155.31,465.93
+2024-08,Scotland,Herbs & Spices,Direct,8,179.81,1438.48,7,170.82,1195.74
+2024-08,Scotland,Herbs & Spices,Online,6,157.65,945.9,6,154.5,927.0
+2024-08,Scotland,Herbs & Spices,Trade Show,4,96.56,386.24,4,92.7,370.8
+2024-09,South England,Grains & Pulses,Direct,75,76.54,5740.5,67,72.71,4871.57
+2024-09,South England,Grains & Pulses,Online,35,108.21,3787.35,33,101.72,3356.76
+2024-09,South England,Grains & Pulses,Trade Show,21,72.42,1520.82,20,70.97,1419.4
+2024-09,South England,Oils & Vinegars,Direct,31,156.31,4845.61,30,146.93,4407.9
+2024-09,South England,Oils & Vinegars,Online,21,148.16,3111.36,20,145.2,2904.0
+2024-09,South England,Oils & Vinegars,Trade Show,13,101.69,1321.97,12,97.62,1171.44
+2024-09,South England,Nuts & Seeds,Direct,74,71.12,5262.88,71,67.56,4796.76
+2024-09,South England,Nuts & Seeds,Online,29,118.23,3428.67,26,115.87,3012.62
+2024-09,South England,Nuts & Seeds,Trade Show,10,144.04,1440.4,9,133.96,1205.64
+2024-09,South England,Dried Fruit,Direct,40,106.49,4259.6,37,99.04,3664.48
+2024-09,South England,Dried Fruit,Online,35,80.42,2814.7,31,75.59,2343.29
+2024-09,South England,Dried Fruit,Trade Show,8,150.03,1200.24,7,144.03,1008.21
+2024-09,South England,Herbs & Spices,Direct,32,119.94,3838.08,29,113.94,3304.26
+2024-09,South England,Herbs & Spices,Online,34,74.34,2527.56,30,71.37,2141.1
+2024-09,South England,Herbs & Spices,Trade Show,10,105.57,1055.7,9,101.35,912.15
+2024-09,London,Grains & Pulses,Direct,66,74.62,4924.92,61,71.64,4370.04
+2024-09,London,Grains & Pulses,Online,24,137.04,3288.96,23,132.93,3057.39
+2024-09,London,Grains & Pulses,Trade Show,15,87.54,1313.1,14,85.79,1201.06
+2024-09,London,Oils & Vinegars,Direct,25,167.02,4175.5,23,162.01,3726.23
+2024-09,London,Oils & Vinegars,Online,26,102.59,2667.34,23,99.51,2288.73
+2024-09,London,Oils & Vinegars,Trade Show,10,105.31,1053.1,10,102.15,1021.5
+2024-09,London,Nuts & Seeds,Direct,41,111.44,4569.04,39,103.64,4041.96
+2024-09,London,Nuts & Seeds,Online,35,85.25,2983.75,33,82.69,2728.77
+2024-09,London,Nuts & Seeds,Trade Show,17,71.77,1220.09,16,71.05,1136.8
+2024-09,London,Dried Fruit,Direct,21,175.34,3682.14,20,163.07,3261.4
+2024-09,London,Dried Fruit,Online,32,75.23,2407.36,29,69.96,2028.84
+2024-09,London,Dried Fruit,Trade Show,8,123.62,988.96,7,118.68,830.76
+2024-09,London,Herbs & Spices,Direct,26,124.76,3243.76,25,117.27,2931.75
+2024-09,London,Herbs & Spices,Online,33,64.9,2141.7,29,62.95,1825.55
+2024-09,London,Herbs & Spices,Trade Show,11,80.8,888.8,10,79.18,791.8
+2024-09,Midlands,Grains & Pulses,Direct,59,69.8,4118.2,54,64.91,3505.14
+2024-09,Midlands,Grains & Pulses,Online,27,99.4,2683.8,26,96.42,2506.92
+2024-09,Midlands,Grains & Pulses,Trade Show,16,67.18,1074.88,14,65.16,912.24
+2024-09,Midlands,Oils & Vinegars,Direct,30,115.05,3451.5,27,108.15,2920.05
+2024-09,Midlands,Oils & Vinegars,Online,13,169.25,2200.25,12,159.09,1909.08
+2024-09,Midlands,Oils & Vinegars,Trade Show,7,124.39,870.73,6,115.68,694.08
+2024-09,Midlands,Nuts & Seeds,Direct,30,124.58,3737.4,27,118.35,3195.45
+2024-09,Midlands,Nuts & Seeds,Online,24,102.79,2466.96,22,99.71,2193.62
+2024-09,Midlands,Nuts & Seeds,Trade Show,6,182.35,1094.1,6,178.7,1072.2
+2024-09,Midlands,Dried Fruit,Direct,17,178.05,3026.85,15,174.49,2617.35
+2024-09,Midlands,Dried Fruit,Online,16,126.82,2029.12,15,119.21,1788.15
+2024-09,Midlands,Dried Fruit,Trade Show,6,135.74,814.44,6,128.95,773.7
+2024-09,Midlands,Herbs & Spices,Direct,20,139.4,2788.0,18,131.04,2358.72
+2024-09,Midlands,Herbs & Spices,Online,21,85.35,1792.35,19,83.64,1589.16
+2024-09,Midlands,Herbs & Spices,Trade Show,6,124.17,745.02,6,116.72,700.32
+2024-09,North England,Grains & Pulses,Direct,22,167.39,3682.58,21,159.02,3339.42
+2024-09,North England,Grains & Pulses,Online,20,120.89,2417.8,19,119.68,2273.92
+2024-09,North England,Grains & Pulses,Trade Show,12,84.0,1008.0,11,82.32,905.52
+2024-09,North England,Oils & Vinegars,Direct,22,137.58,3026.76,20,129.33,2586.6
+2024-09,North England,Oils & Vinegars,Online,12,174.83,2097.96,12,171.33,2055.96
+2024-09,North England,Oils & Vinegars,Trade Show,7,111.72,782.04,7,107.25,750.75
+2024-09,North England,Nuts & Seeds,Direct,19,180.92,3437.48,18,171.87,3093.66
+2024-09,North England,Nuts & Seeds,Online,31,72.29,2240.99,29,70.84,2054.36
+2024-09,North England,Nuts & Seeds,Trade Show,10,95.59,955.9,9,89.85,808.65
+2024-09,North England,Dried Fruit,Direct,19,144.07,2737.33,18,139.75,2515.5
+2024-09,North England,Dried Fruit,Online,14,125.34,1754.76,13,121.58,1580.54
+2024-09,North England,Dried Fruit,Trade Show,4,166.64,666.56,4,156.64,626.56
+2024-09,North England,Herbs & Spices,Direct,36,68.06,2450.16,33,63.3,2088.9
+2024-09,North England,Herbs & Spices,Online,14,116.09,1625.26,13,114.93,1494.09
+2024-09,North England,Herbs & Spices,Trade Show,9,73.73,663.57,9,72.99,656.91
+2024-09,Scotland,Grains & Pulses,Direct,17,119.69,2034.73,15,114.9,1723.5
+2024-09,Scotland,Grains & Pulses,Online,13,105.65,1373.45,12,102.48,1229.76
+2024-09,Scotland,Grains & Pulses,Trade Show,5,101.83,509.15,5,98.78,493.9
+2024-09,Scotland,Oils & Vinegars,Direct,13,132.31,1720.03,12,129.66,1555.92
+2024-09,Scotland,Oils & Vinegars,Online,9,122.16,1099.44,9,113.61,1022.49
+2024-09,Scotland,Oils & Vinegars,Trade Show,4,124.22,496.88,4,120.49,481.96
+2024-09,Scotland,Nuts & Seeds,Direct,15,127.45,1911.75,14,118.53,1659.42
+2024-09,Scotland,Nuts & Seeds,Online,11,108.36,1191.96,10,106.19,1061.9
+2024-09,Scotland,Nuts & Seeds,Trade Show,4,115.51,462.04,4,107.42,429.68
+2024-09,Scotland,Dried Fruit,Direct,19,82.64,1570.16,18,79.33,1427.94
+2024-09,Scotland,Dried Fruit,Online,13,78.46,1019.98,12,77.68,932.16
+2024-09,Scotland,Dried Fruit,Trade Show,5,77.83,389.15,4,74.72,298.88
+2024-09,Scotland,Herbs & Spices,Direct,10,138.04,1380.4,9,129.76,1167.84
+2024-09,Scotland,Herbs & Spices,Online,9,94.89,854.01,9,92.99,836.91
+2024-09,Scotland,Herbs & Spices,Trade Show,3,143.57,430.71,3,134.96,404.88
+2024-10,South England,Grains & Pulses,Direct,50,106.95,5347.5,48,101.6,4876.8
+2024-10,South England,Grains & Pulses,Online,27,131.68,3555.36,25,125.1,3127.5
+2024-10,South England,Grains & Pulses,Trade Show,9,164.24,1478.16,8,157.67,1261.36
+2024-10,South England,Oils & Vinegars,Direct,54,84.02,4537.08,51,78.98,4027.98
+2024-10,South England,Oils & Vinegars,Online,26,111.01,2886.26,24,108.79,2610.96
+2024-10,South England,Oils & Vinegars,Trade Show,9,132.67,1194.03,8,124.71,997.68
+2024-10,South England,Nuts & Seeds,Direct,37,134.47,4975.39,35,129.09,4518.15
+2024-10,South England,Nuts & Seeds,Online,27,121.21,3272.67,24,118.79,2850.96
+2024-10,South England,Nuts & Seeds,Trade Show,10,134.04,1340.4,9,127.34,1146.06
+2024-10,South England,Dried Fruit,Direct,31,131.65,4081.15,29,126.38,3665.02
+2024-10,South England,Dried Fruit,Online,20,135.68,2713.6,18,126.18,2271.24
+2024-10,South England,Dried Fruit,Trade Show,8,134.44,1075.52,8,131.75,1054.0
+2024-10,South England,Herbs & Spices,Direct,22,161.08,3543.76,19,157.86,2999.34
+2024-10,South England,Herbs & Spices,Online,22,108.91,2396.02,21,105.64,2218.44
+2024-10,South England,Herbs & Spices,Trade Show,7,148.73,1041.11,6,145.76,874.56
+2024-10,London,Grains & Pulses,Direct,39,119.12,4645.68,35,116.74,4085.9
+2024-10,London,Grains & Pulses,Online,31,97.25,3014.75,27,92.39,2494.53
+2024-10,London,Grains & Pulses,Trade Show,11,115.25,1267.75,10,109.49,1094.9
+2024-10,London,Oils & Vinegars,Direct,27,143.45,3873.15,25,137.71,3442.75
+2024-10,London,Oils & Vinegars,Online,17,149.57,2542.69,16,140.6,2249.6
+2024-10,London,Oils & Vinegars,Trade Show,7,147.51,1032.57,7,141.61,991.27
+2024-10,London,Nuts & Seeds,Direct,23,187.19,4305.37,22,177.83,3912.26
+2024-10,London,Nuts & Seeds,Online,27,101.24,2733.48,25,100.23,2505.75
+2024-10,London,Nuts & Seeds,Trade Show,15,78.54,1178.1,14,75.4,1055.6
+2024-10,London,Dried Fruit,Direct,29,117.87,3418.23,27,114.33,3086.91
+2024-10,London,Dried Fruit,Online,13,171.54,2230.02,12,159.53,1914.36
+2024-10,London,Dried Fruit,Trade Show,12,79.7,956.4,12,78.11,937.32
+2024-10,London,Herbs & Spices,Direct,28,110.67,3098.76,26,106.24,2762.24
+2024-10,London,Herbs & Spices,Online,33,61.12,2016.96,31,58.06,1799.86
+2024-10,London,Herbs & Spices,Trade Show,8,99.94,799.52,7,94.94,664.58
+2024-10,Midlands,Grains & Pulses,Direct,27,143.57,3876.39,25,139.26,3481.5
+2024-10,Midlands,Grains & Pulses,Online,40,63.03,2521.2,36,59.88,2155.68
+2024-10,Midlands,Grains & Pulses,Trade Show,7,151.94,1063.58,7,148.9,1042.3
+2024-10,Midlands,Oils & Vinegars,Direct,26,123.07,3199.82,24,120.61,2894.64
+2024-10,Midlands,Oils & Vinegars,Online,20,106.74,2134.8,19,102.47,1946.93
+2024-10,Midlands,Oils & Vinegars,Trade Show,5,160.75,803.75,5,155.93,779.65
+2024-10,Midlands,Nuts & Seeds,Direct,29,123.44,3579.76,28,119.74,3352.72
+2024-10,Midlands,Nuts & Seeds,Online,14,168.22,2355.08,13,166.54,2165.02
+2024-10,Midlands,Nuts & Seeds,Trade Show,14,69.65,975.1,13,67.56,878.28
+2024-10,Midlands,Dried Fruit,Direct,22,130.48,2870.56,21,126.57,2657.97
+2024-10,Midlands,Dried Fruit,Online,12,158.24,1898.88,11,150.33,1653.63
+2024-10,Midlands,Dried Fruit,Trade Show,7,112.87,790.09,6,106.1,636.6
+2024-10,Midlands,Herbs & Spices,Direct,15,172.84,2592.6,13,164.2,2134.6
+2024-10,Midlands,Herbs & Spices,Online,10,163.83,1638.3,9,160.55,1444.95
+2024-10,Midlands,Herbs & Spices,Trade Show,11,64.93,714.23,10,62.33,623.3
+2024-10,North England,Grains & Pulses,Direct,19,180.51,3429.69,18,173.29,3119.22
+2024-10,North England,Grains & Pulses,Online,27,83.18,2245.86,26,81.52,2119.52
+2024-10,North England,Grains & Pulses,Trade Show,7,138.84,971.88,6,134.67,808.02
+2024-10,North England,Oils & Vinegars,Direct,19,150.18,2853.42,18,139.67,2514.06
+2024-10,North England,Oils & Vinegars,Online,13,148.17,1926.21,12,139.28,1671.36
+2024-10,North England,Oils & Vinegars,Trade Show,11,67.84,746.24,10,65.8,658.0
+2024-10,North England,Nuts & Seeds,Direct,24,130.04,3120.96,22,127.44,2803.68
+2024-10,North England,Nuts & Seeds,Online,25,83.39,2084.75,23,79.22,1822.06
+2024-10,North England,Nuts & Seeds,Trade Show,12,73.25,879.0,11,69.59,765.49
+2024-10,North England,Dried Fruit,Direct,19,138.86,2638.34,17,130.53,2219.01
+2024-10,North England,Dried Fruit,Online,18,96.82,1742.76,16,93.92,1502.72
+2024-10,North England,Dried Fruit,Trade Show,8,87.37,698.96,7,84.75,593.25
+2024-10,North England,Herbs & Spices,Direct,21,111.39,2339.19,20,106.93,2138.6
+2024-10,North England,Herbs & Spices,Online,21,71.01,1491.21,19,68.17,1295.23
+2024-10,North England,Herbs & Spices,Trade Show,5,136.83,684.15,5,134.09,670.45
+2024-10,Scotland,Grains & Pulses,Direct,14,134.71,1885.94,13,132.02,1716.26
+2024-10,Scotland,Grains & Pulses,Online,9,145.1,1305.9,9,143.65,1292.85
+2024-10,Scotland,Grains & Pulses,Trade Show,5,114.01,570.05,5,111.73,558.65
+2024-10,Scotland,Oils & Vinegars,Direct,13,118.96,1546.48,12,115.39,1384.68
+2024-10,Scotland,Oils & Vinegars,Online,9,115.4,1038.6,9,108.48,976.32
+2024-10,Scotland,Oils & Vinegars,Trade Show,3,144.72,434.16,3,137.48,412.44
+2024-10,Scotland,Nuts & Seeds,Direct,12,148.8,1785.6,11,145.82,1604.02
+2024-10,Scotland,Nuts & Seeds,Online,18,65.53,1179.54,17,62.25,1058.25
+2024-10,Scotland,Nuts & Seeds,Trade Show,6,85.68,514.08,5,83.11,415.55
+2024-10,Scotland,Dried Fruit,Direct,19,77.51,1472.69,17,75.96,1291.32
+2024-10,Scotland,Dried Fruit,Online,6,146.86,881.16,5,140.99,704.95
+2024-10,Scotland,Dried Fruit,Trade Show,3,114.49,343.47,3,109.91,329.73
+2024-10,Scotland,Herbs & Spices,Direct,12,107.12,1285.44,11,104.98,1154.78
+2024-10,Scotland,Herbs & Spices,Online,5,157.24,786.2,5,154.1,770.5
+2024-10,Scotland,Herbs & Spices,Trade Show,4,92.82,371.28,4,87.25,349.0
+2024-11,South England,Grains & Pulses,Direct,39,132.41,5163.99,36,128.44,4623.84
+2024-11,South England,Grains & Pulses,Online,25,135.31,3382.75,24,127.19,3052.56
+2024-11,South England,Grains & Pulses,Trade Show,21,67.25,1412.25,20,65.91,1318.2
+2024-11,South England,Oils & Vinegars,Direct,40,108.53,4341.2,36,105.27,3789.72
+2024-11,South England,Oils & Vinegars,Online,17,170.05,2890.85,16,166.65,2666.4
+2024-11,South England,Oils & Vinegars,Trade Show,20,59.39,1187.8,19,55.83,1060.77
+2024-11,South England,Nuts & Seeds,Direct,43,111.0,4773.0,40,104.34,4173.6
+2024-11,South England,Nuts & Seeds,Online,31,101.79,3155.49,28,99.75,2793.0
+2024-11,South England,Nuts & Seeds,Trade Show,7,176.64,1236.48,6,174.87,1049.22
+2024-11,South England,Dried Fruit,Direct,57,68.67,3914.19,52,67.98,3534.96
+2024-11,South England,Dried Fruit,Online,34,75.77,2576.18,32,71.98,2303.36
+2024-11,South England,Dried Fruit,Trade Show,15,70.21,1053.15,14,68.81,963.34
+2024-11,South England,Herbs & Spices,Direct,20,175.3,3506.0,19,164.78,3130.82
+2024-11,South England,Herbs & Spices,Online,21,108.08,2269.68,19,102.68,1950.92
+2024-11,South England,Herbs & Spices,Trade Show,7,131.57,920.99,6,126.31,757.86
+2024-11,London,Grains & Pulses,Direct,39,114.87,4479.93,35,112.57,3939.95
+2024-11,London,Grains & Pulses,Online,16,188.46,3015.36,14,177.15,2480.1
+2024-11,London,Grains & Pulses,Trade Show,18,65.63,1181.34,17,63.0,1071.0
+2024-11,London,Oils & Vinegars,Direct,21,174.64,3667.44,19,169.4,3218.6
+2024-11,London,Oils & Vinegars,Online,20,122.19,2443.8,18,118.52,2133.36
+2024-11,London,Oils & Vinegars,Trade Show,12,84.21,1010.52,11,80.84,889.24
+2024-11,London,Nuts & Seeds,Direct,40,101.72,4068.8,37,98.67,3650.79
+2024-11,London,Nuts & Seeds,Online,17,160.91,2735.47,16,154.47,2471.52
+2024-11,London,Nuts & Seeds,Trade Show,9,127.12,1144.08,8,125.85,1006.8
+2024-11,London,Dried Fruit,Direct,24,141.8,3403.2,23,136.13,3130.99
+2024-11,London,Dried Fruit,Online,27,81.68,2205.36,26,80.86,2102.36
+2024-11,London,Dried Fruit,Trade Show,6,157.14,942.84,6,147.71,886.26
+2024-11,London,Herbs & Spices,Direct,41,72.64,2978.24,40,70.46,2818.4
+2024-11,London,Herbs & Spices,Online,27,72.75,1964.25,25,71.3,1782.5
+2024-11,London,Herbs & Spices,Trade Show,12,67.21,806.52,11,65.87,724.57
+2024-11,Midlands,Grains & Pulses,Direct,30,124.6,3738.0,28,120.86,3384.08
+2024-11,Midlands,Grains & Pulses,Online,13,186.6,2425.8,11,177.27,1949.97
+2024-11,Midlands,Grains & Pulses,Trade Show,6,180.77,1084.62,6,175.35,1052.1
+2024-11,Midlands,Oils & Vinegars,Direct,45,69.33,3119.85,40,65.17,2606.8
+2024-11,Midlands,Oils & Vinegars,Online,11,190.63,2096.93,10,184.91,1849.1
+2024-11,Midlands,Oils & Vinegars,Trade Show,12,72.2,866.4,11,70.76,778.36
+2024-11,Midlands,Nuts & Seeds,Direct,45,76.24,3430.8,40,74.72,2988.8
+2024-11,Midlands,Nuts & Seeds,Online,31,72.76,2255.56,28,70.58,1976.24
+2024-11,Midlands,Nuts & Seeds,Trade Show,8,121.26,970.08,8,115.2,921.6
+2024-11,Midlands,Dried Fruit,Direct,22,126.02,2772.44,20,123.5,2470.0
+2024-11,Midlands,Dried Fruit,Online,26,69.3,1801.8,23,67.91,1561.93
+2024-11,Midlands,Dried Fruit,Trade Show,6,130.29,781.74,5,127.68,638.4
+2024-11,Midlands,Herbs & Spices,Direct,21,118.06,2479.26,20,110.98,2219.6
+2024-11,Midlands,Herbs & Spices,Online,15,106.23,1593.45,13,103.04,1339.52
+2024-11,Midlands,Herbs & Spices,Trade Show,8,81.61,652.88,8,77.53,620.24
+2024-11,North England,Grains & Pulses,Direct,22,155.15,3413.3,21,147.39,3095.19
+2024-11,North England,Grains & Pulses,Online,19,115.25,2189.75,17,112.94,1919.98
+2024-11,North England,Grains & Pulses,Trade Show,5,174.97,874.85,5,169.72,848.6
+2024-11,North England,Oils & Vinegars,Direct,20,137.95,2759.0,19,135.19,2568.61
+2024-11,North England,Oils & Vinegars,Online,10,178.14,1781.4,10,174.58,1745.8
+2024-11,North England,Oils & Vinegars,Trade Show,8,100.32,802.56,8,94.3,754.4
+2024-11,North England,Nuts & Seeds,Direct,27,113.72,3070.44,26,110.31,2868.06
+2024-11,North England,Nuts & Seeds,Online,16,129.49,2071.84,15,123.02,1845.3
+2024-11,North England,Nuts & Seeds,Trade Show,10,84.61,846.1,10,82.07,820.7
+2024-11,North England,Dried Fruit,Direct,42,60.41,2537.22,39,56.79,2214.81
+2024-11,North England,Dried Fruit,Online,19,86.67,1646.73,17,81.47,1384.99
+2024-11,North England,Dried Fruit,Trade Show,9,77.17,694.53,9,74.85,673.65
+2024-11,North England,Herbs & Spices,Direct,12,181.87,2182.44,11,176.41,1940.51
+2024-11,North England,Herbs & Spices,Online,9,159.91,1439.19,9,155.11,1395.99
+2024-11,North England,Herbs & Spices,Trade Show,4,139.01,556.04,4,136.23,544.92
+2024-11,Scotland,Grains & Pulses,Direct,20,92.79,1855.8,19,91.86,1745.34
+2024-11,Scotland,Grains & Pulses,Online,7,170.78,1195.46,7,163.95,1147.65
+2024-11,Scotland,Grains & Pulses,Trade Show,3,153.37,460.11,3,144.17,432.51
+2024-11,Scotland,Oils & Vinegars,Direct,10,155.37,1553.7,9,147.6,1328.4
+2024-11,Scotland,Oils & Vinegars,Online,6,174.47,1046.82,6,167.49,1004.94
+2024-11,Scotland,Oils & Vinegars,Trade Show,2,178.55,357.1,2,167.84,335.68
+2024-11,Scotland,Nuts & Seeds,Direct,21,82.27,1727.67,20,77.33,1546.6
+2024-11,Scotland,Nuts & Seeds,Online,6,178.75,1072.5,5,168.02,840.1
+2024-11,Scotland,Nuts & Seeds,Trade Show,4,128.32,513.28,4,123.19,492.76
+2024-11,Scotland,Dried Fruit,Direct,17,81.66,1388.22,16,80.03,1280.48
+2024-11,Scotland,Dried Fruit,Online,9,97.05,873.45,8,95.11,760.88
+2024-11,Scotland,Dried Fruit,Trade Show,3,132.01,396.03,3,126.73,380.19
+2024-11,Scotland,Herbs & Spices,Direct,7,171.41,1199.87,7,167.98,1175.86
+2024-11,Scotland,Herbs & Spices,Online,12,65.81,789.72,11,64.49,709.39
+2024-11,Scotland,Herbs & Spices,Trade Show,2,138.65,277.3,2,131.72,263.44
+2024-12,South England,Grains & Pulses,Direct,47,113.04,5312.88,42,111.91,4700.22
+2024-12,South England,Grains & Pulses,Online,26,134.83,3505.58,24,126.74,3041.76
+2024-12,South England,Grains & Pulses,Trade Show,9,159.05,1431.45,8,149.51,1196.08
+2024-12,South England,Oils & Vinegars,Direct,42,105.2,4418.4,40,102.04,4081.6
+2024-12,South England,Oils & Vinegars,Online,21,137.21,2881.41,20,128.98,2579.6
+2024-12,South England,Oils & Vinegars,Trade Show,8,145.86,1166.88,8,137.11,1096.88
+2024-12,South England,Nuts & Seeds,Direct,36,134.76,4851.36,33,125.33,4135.89
+2024-12,South England,Nuts & Seeds,Online,31,100.26,3108.06,29,98.25,2849.25
+2024-12,South England,Nuts & Seeds,Trade Show,7,174.24,1219.68,7,162.04,1134.28
+2024-12,South England,Dried Fruit,Direct,62,64.18,3979.16,58,62.9,3648.2
+2024-12,South England,Dried Fruit,Online,21,120.91,2539.11,19,118.49,2251.31
+2024-12,South England,Dried Fruit,Trade Show,8,140.05,1120.4,7,130.25,911.75
+2024-12,South England,Herbs & Spices,Direct,25,141.93,3548.25,22,139.09,3059.98
+2024-12,South England,Herbs & Spices,Online,16,141.69,2267.04,14,133.19,1864.66
+2024-12,South England,Herbs & Spices,Trade Show,9,103.32,929.88,8,99.19,793.52
+2024-12,London,Grains & Pulses,Direct,32,139.84,4474.88,30,131.45,3943.5
+2024-12,London,Grains & Pulses,Online,19,154.92,2943.48,17,151.82,2580.94
+2024-12,London,Grains & Pulses,Trade Show,7,171.18,1198.26,6,166.04,996.24
+2024-12,London,Oils & Vinegars,Direct,20,183.69,3673.8,19,172.67,3280.73
+2024-12,London,Oils & Vinegars,Online,15,164.61,2469.15,14,159.67,2235.38
+2024-12,London,Oils & Vinegars,Trade Show,14,73.54,1029.56,13,70.6,917.8
+2024-12,London,Nuts & Seeds,Direct,32,129.11,4131.52,28,126.53,3542.84
+2024-12,London,Nuts & Seeds,Online,35,77.39,2708.65,33,75.07,2477.31
+2024-12,London,Nuts & Seeds,Trade Show,17,63.82,1084.94,15,59.35,890.25
+2024-12,London,Dried Fruit,Direct,46,74.29,3417.34,42,72.8,3057.6
+2024-12,London,Dried Fruit,Online,13,166.59,2165.67,12,161.59,1939.08
+2024-12,London,Dried Fruit,Trade Show,6,141.09,846.54,6,134.04,804.24
+2024-12,London,Herbs & Spices,Direct,23,129.49,2978.27,21,121.72,2556.12
+2024-12,London,Herbs & Spices,Online,11,181.62,1997.82,10,177.99,1779.9
+2024-12,London,Herbs & Spices,Trade Show,13,60.58,787.54,12,56.95,683.4
+2024-12,Midlands,Grains & Pulses,Direct,52,72.55,3772.6,48,71.1,3412.8
+2024-12,Midlands,Grains & Pulses,Online,27,91.86,2480.22,24,89.1,2138.4
+2024-12,Midlands,Grains & Pulses,Trade Show,11,88.88,977.68,11,86.21,948.31
+2024-12,Midlands,Oils & Vinegars,Direct,27,115.68,3123.36,24,112.21,2693.04
+2024-12,Midlands,Oils & Vinegars,Online,15,137.67,2065.05,14,132.16,1850.24
+2024-12,Midlands,Oils & Vinegars,Trade Show,5,166.03,830.15,5,154.41,772.05
+2024-12,Midlands,Nuts & Seeds,Direct,20,168.92,3378.4,18,165.54,2979.72
+2024-12,Midlands,Nuts & Seeds,Online,28,79.89,2236.92,26,77.49,2014.74
+2024-12,Midlands,Nuts & Seeds,Trade Show,9,98.4,885.6,8,95.45,763.6
+2024-12,Midlands,Dried Fruit,Direct,18,154.52,2781.36,17,145.25,2469.25
+2024-12,Midlands,Dried Fruit,Online,11,166.47,1831.17,10,156.48,1564.8
+2024-12,Midlands,Dried Fruit,Trade Show,6,127.28,763.68,6,119.64,717.84
+2024-12,Midlands,Herbs & Spices,Direct,22,116.37,2560.14,21,109.39,2297.19
+2024-12,Midlands,Herbs & Spices,Online,11,147.71,1624.81,10,138.85,1388.5
+2024-12,Midlands,Herbs & Spices,Trade Show,5,139.37,696.85,5,131.01,655.05
+2024-12,North England,Grains & Pulses,Direct,30,113.73,3411.9,29,108.04,3133.16
+2024-12,North England,Grains & Pulses,Online,16,140.98,2255.68,15,136.75,2051.25
+2024-12,North England,Grains & Pulses,Trade Show,10,87.58,875.8,9,85.83,772.47
+2024-12,North England,Oils & Vinegars,Direct,17,167.19,2842.23,16,165.52,2648.32
+2024-12,North England,Oils & Vinegars,Online,11,160.58,1766.38,10,155.76,1557.6
+2024-12,North England,Oils & Vinegars,Trade Show,8,90.42,723.36,8,86.8,694.4
+2024-12,North England,Nuts & Seeds,Direct,24,129.11,3098.64,21,123.95,2602.95
+2024-12,North England,Nuts & Seeds,Online,12,172.49,2069.88,11,165.59,1821.49
+2024-12,North England,Nuts & Seeds,Trade Show,13,66.38,862.94,12,63.72,764.64
+2024-12,North England,Dried Fruit,Direct,16,162.09,2593.44,15,153.99,2309.85
+2024-12,North England,Dried Fruit,Online,25,65.3,1632.5,22,64.65,1422.3
+2024-12,North England,Dried Fruit,Trade Show,7,100.13,700.91,6,94.12,564.72
+2024-12,North England,Herbs & Spices,Direct,22,101.92,2242.24,21,99.88,2097.48
+2024-12,North England,Herbs & Spices,Online,23,64.65,1486.95,22,63.36,1393.92
+2024-12,North England,Herbs & Spices,Trade Show,5,115.75,578.75,5,109.96,549.8
+2024-12,Scotland,Grains & Pulses,Direct,13,145.96,1897.48,12,137.2,1646.4
+2024-12,Scotland,Grains & Pulses,Online,13,97.17,1263.21,12,93.28,1119.36
+2024-12,Scotland,Grains & Pulses,Trade Show,3,179.28,537.84,3,175.69,527.07
+2024-12,Scotland,Oils & Vinegars,Direct,21,75.25,1580.25,19,72.99,1386.81
+2024-12,Scotland,Oils & Vinegars,Online,6,182.01,1092.06,5,178.37,891.85
+2024-12,Scotland,Oils & Vinegars,Trade Show,4,108.5,434.0,4,103.07,412.28
+2024-12,Scotland,Nuts & Seeds,Direct,14,123.94,1735.16,13,120.22,1562.86
+2024-12,Scotland,Nuts & Seeds,Online,6,176.96,1061.76,6,166.34,998.04
+2024-12,Scotland,Nuts & Seeds,Trade Show,3,179.22,537.66,3,177.43,532.29
+2024-12,Scotland,Dried Fruit,Direct,9,148.58,1337.22,8,141.15,1129.2
+2024-12,Scotland,Dried Fruit,Online,7,141.77,992.39,6,131.85,791.1
+2024-12,Scotland,Dried Fruit,Trade Show,3,122.2,366.6,3,114.87,344.61
+2024-12,Scotland,Herbs & Spices,Direct,9,146.01,1314.09,8,138.71,1109.68
+2024-12,Scotland,Herbs & Spices,Online,5,168.96,844.8,5,165.58,827.9
+2024-12,Scotland,Herbs & Spices,Trade Show,5,73.37,366.85,4,70.44,281.76

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Infinity Foods — Dashboard Hub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg:          #070e07;
+      --bg2:         #0c150c;
+      --panel:       #0d1a0d;
+      --border:      #1e4020;
+      --border2:     #2a5c2e;
+      --green:       #4caf50;
+      --green-dark:  #2e7d32;
+      --green-light: #81c784;
+      --amber:       #e8a838;
+      --text:        #d6ecd7;
+      --text-dim:    #5a7a5c;
+      --text-mid:    #8aaa8c;
+    }
+    html, body { height: 100%; font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); }
+    ::-webkit-scrollbar { width: 6px; } ::-webkit-scrollbar-track { background: var(--bg); } ::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
+
+    /* HEADER */
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 32px; background: var(--bg2);
+      border-bottom: 1px solid var(--border);
+      position: sticky; top: 0; z-index: 100;
+    }
+    .logo { display: flex; align-items: center; gap: 12px; }
+    .logo img { height: 48px; width: 48px; object-fit: contain; background: white; border-radius: 8px; padding: 4px; }
+    .logo-name { font-size: 16px; font-weight: 700; letter-spacing: 3px; color: var(--green-light); text-shadow: 0 0 14px rgba(76,175,80,.4); }
+    .logo-sub  { font-size: 10px; letter-spacing: 2px; color: var(--text-dim); text-transform: uppercase; }
+    .header-right { display: flex; align-items: center; gap: 10px; }
+    .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 8px var(--green); animation: pulse 2s infinite; }
+    .status-label { font-size: 10px; letter-spacing: 2px; color: var(--green); }
+    @keyframes pulse { 0%,100%{opacity:1}50%{opacity:.3} }
+    #clock { font-size: 12px; color: var(--text-dim); letter-spacing: 2px; font-variant-numeric: tabular-nums; }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 60px 24px 40px;
+      background: radial-gradient(ellipse 70% 50% at 50% 0%, rgba(46,125,50,.1) 0%, transparent 70%);
+    }
+    .hero-title { font-size: 36px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 10px; }
+    .hero-title span { color: var(--green-light); }
+    .hero-sub { font-size: 15px; color: var(--text-dim); max-width: 480px; margin: 0 auto 32px; line-height: 1.6; }
+
+    /* UPLOAD STRIP */
+    .upload-strip {
+      display: flex; align-items: center; justify-content: center; gap: 12px;
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 10px; padding: 14px 24px; max-width: 560px; margin: 0 auto;
+      cursor: pointer; transition: border-color .2s, box-shadow .2s;
+    }
+    .upload-strip:hover { border-color: var(--green); box-shadow: 0 0 16px rgba(76,175,80,.15); }
+    .upload-icon { font-size: 22px; color: var(--green); }
+    .upload-text { font-size: 14px; color: var(--text-mid); }
+    .upload-text strong { color: var(--green-light); }
+    .upload-hint { font-size: 11px; color: var(--text-dim); margin-top: 3px; }
+
+    /* SECTION */
+    .section { padding: 10px 32px 48px; }
+    .section-title { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-dim); margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+
+    /* GRID */
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+
+    /* DASHBOARD CARD */
+    .dash-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color .2s, transform .2s, box-shadow .2s;
+      display: flex; flex-direction: column;
+    }
+    .dash-card:hover { border-color: var(--green-dark); transform: translateY(-3px); box-shadow: 0 8px 32px rgba(0,0,0,.4), 0 0 20px rgba(46,125,50,.15); }
+    .dash-card-top { height: 5px; }
+    .dash-card-body { padding: 22px 22px 16px; flex: 1; }
+    .dash-icon { font-size: 28px; margin-bottom: 12px; }
+    .dash-title { font-size: 17px; font-weight: 700; margin-bottom: 6px; color: var(--text); }
+    .dash-desc  { font-size: 13px; color: var(--text-dim); line-height: 1.6; }
+    .dash-tags  { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 22px 18px; }
+    .tag { font-size: 10px; padding: 3px 9px; border-radius: 20px; border: 1px solid var(--border); color: var(--text-dim); letter-spacing: .5px; }
+    .dash-footer { padding: 12px 22px; border-top: 1px solid var(--border); font-size: 12px; color: var(--green); display: flex; align-items: center; gap: 6px; }
+    .dash-footer::after { content: '→'; margin-left: auto; }
+
+    /* Accent colours per card */
+    .c1 .dash-card-top { background: linear-gradient(90deg, #2e7d32, #4caf50); }
+    .c2 .dash-card-top { background: linear-gradient(90deg, #e8a838, #ffd54f); }
+    .c3 .dash-card-top { background: linear-gradient(90deg, #81c784, #a5d6a7); }
+    .c4 .dash-card-top { background: linear-gradient(90deg, #4caf50, #81c784); }
+    .c5 .dash-card-top { background: linear-gradient(90deg, #e8a838, #81c784); }
+    .c6 .dash-card-top { background: linear-gradient(90deg, #2e7d32, #e8a838); }
+
+    /* DRAG UPLOAD onto hub */
+    #drag-overlay {
+      display: none; position: fixed; inset: 0;
+      background: rgba(7,14,7,.85);
+      border: 3px dashed var(--green);
+      z-index: 200; align-items: center; justify-content: center;
+      flex-direction: column; gap: 12px;
+    }
+    #drag-overlay.show { display: flex; }
+    #drag-overlay p { font-size: 22px; color: var(--green-light); font-weight: 600; }
+    #drag-overlay small { color: var(--text-dim); font-size: 13px; }
+
+    /* RESPONSIVE */
+    @media(max-width:600px){ header { padding: 12px 16px; } .section { padding: 10px 16px 40px; } .hero { padding: 40px 16px 28px; } }
+
+    /* scanline */
+    body::after { content:''; position:fixed; inset:0; background:repeating-linear-gradient(0deg,rgba(0,0,0,.025) 0px,rgba(0,0,0,.025) 1px,transparent 1px,transparent 3px); pointer-events:none; z-index:9999; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="logo.png" alt="Infinity Foods"/>
+    <div>
+      <div class="logo-name">INFINITY FOODS</div>
+      <div class="logo-sub">Dashboard Hub</div>
+    </div>
+  </div>
+  <div class="header-right">
+    <span id="clock"></span>
+    <span class="status-dot"></span>
+    <span class="status-label">LIVE</span>
+  </div>
+</header>
+
+<div class="hero">
+  <h1 class="hero-title">Your Data, <span>All in One Place</span></h1>
+  <p class="hero-sub">Choose a dashboard below to explore your financial and sales data, or drop a spreadsheet straight onto this page.</p>
+  <label class="upload-strip" for="hub-file">
+    <span class="upload-icon">&#8659;</span>
+    <div>
+      <div class="upload-text"><strong>Drop a spreadsheet here</strong> or click to browse</div>
+      <div class="upload-hint">Opens your data in the main overview dashboard</div>
+    </div>
+    <input type="file" id="hub-file" accept=".xlsx,.xls,.csv" hidden/>
+  </label>
+</div>
+
+<section class="section">
+  <div class="section-title">All Dashboards</div>
+  <div class="cards">
+
+    <a href="index.html" class="dash-card c1">
+      <div class="dash-card-top"></div>
+      <div class="dash-card-body">
+        <div class="dash-icon">&#9783;</div>
+        <div class="dash-title">Data Overview</div>
+        <div class="dash-desc">Drag in any spreadsheet and instantly see charts, totals, and your full data in a clean table.</div>
+      </div>
+      <div class="dash-tags">
+        <span class="tag">Any File</span>
+        <span class="tag">Auto Charts</span>
+        <span class="tag">Search & Sort</span>
+      </div>
+      <div class="dash-footer">Open Dashboard</div>
+    </a>
+
+    <a href="pnl.html" class="dash-card c2">
+      <div class="dash-card-top"></div>
+      <div class="dash-card-body">
+        <div class="dash-icon">&#128200;</div>
+        <div class="dash-title">Profit &amp; Loss</div>
+        <div class="dash-desc">Revenue, costs, gross profit, and EBITDA margins across products and regions.</div>
+      </div>
+      <div class="dash-tags">
+        <span class="tag">Revenue</span>
+        <span class="tag">COGS</span>
+        <span class="tag">Gross Profit</span>
+        <span class="tag">EBITDA</span>
+      </div>
+      <div class="dash-footer">Open Dashboard</div>
+    </a>
+
+    <a href="cashflow.html" class="dash-card c3">
+      <div class="dash-card-top"></div>
+      <div class="dash-card-body">
+        <div class="dash-icon">&#128178;</div>
+        <div class="dash-title">Cash Flow</div>
+        <div class="dash-desc">Cash balance, operating flows, accounts receivable &amp; payable, and runway tracking.</div>
+      </div>
+      <div class="dash-tags">
+        <span class="tag">Cash Balance</span>
+        <span class="tag">AR / AP</span>
+        <span class="tag">Runway</span>
+        <span class="tag">Inventory</span>
+      </div>
+      <div class="dash-footer">Open Dashboard</div>
+    </a>
+
+    <a href="revenue.html" class="dash-card c4">
+      <div class="dash-card-top"></div>
+      <div class="dash-card-body">
+        <div class="dash-icon">&#128176;</div>
+        <div class="dash-title">Revenue Performance</div>
+        <div class="dash-desc">Year-on-year revenue comparison by product, region, and sales channel.</div>
+      </div>
+      <div class="dash-tags">
+        <span class="tag">2024 vs 2025</span>
+        <span class="tag">By Region</span>
+        <span class="tag">By Product</span>
+      </div>
+      <div class="dash-footer">Open Dashboard</div>
+    </a>
+
+    <a href="costs.html" class="dash-card c5">
+      <div class="dash-card-top"></div>
+      <div class="dash-card-body">
+        <div class="dash-icon">&#128203;</div>
+        <div class="dash-title">Cost Centres</div>
+        <div class="dash-desc">Department spending, budget vs actual, and variance waterfall across all cost centres.</div>
+      </div>
+      <div class="dash-tags">
+        <span class="tag">Departments</span>
+        <span class="tag">Budget vs Actual</span>
+        <span class="tag">Variance</span>
+      </div>
+      <div class="dash-footer">Open Dashboard</div>
+    </a>
+
+    <a href="sales.html" class="dash-card c6">
+      <div class="dash-card-top"></div>
+      <div class="dash-card-body">
+        <div class="dash-icon">&#127919;</div>
+        <div class="dash-title">Sales Pipeline</div>
+        <div class="dash-desc">Pipeline stages, forecast revenue, win rate, and deal breakdown by sales rep and region.</div>
+      </div>
+      <div class="dash-tags">
+        <span class="tag">Pipeline Value</span>
+        <span class="tag">Win Rate</span>
+        <span class="tag">By Rep</span>
+        <span class="tag">Forecast</span>
+      </div>
+      <div class="dash-footer">Open Dashboard</div>
+    </a>
+
+  </div>
+</section>
+
+<!-- Drag overlay -->
+<div id="drag-overlay">
+  <p>&#8659; Drop your file</p>
+  <small>You'll be taken to the Overview dashboard</small>
+</div>
+
+<script>
+  // Clock
+  function tick() {
+    document.getElementById('clock').textContent =
+      new Date().toLocaleTimeString('en-GB',{hour12:false}) + '  ' +
+      new Date().toLocaleDateString('en-GB');
+  }
+  setInterval(tick, 1000); tick();
+
+  // Hub file → redirect to index.html with file
+  document.getElementById('hub-file').addEventListener('change', function(e) {
+    if (e.target.files[0]) window.location.href = 'index.html';
+  });
+
+  // Drag onto hub page
+  document.addEventListener('dragover', e => { e.preventDefault(); document.getElementById('drag-overlay').classList.add('show'); });
+  document.addEventListener('dragleave', e => { if (e.relatedTarget === null) document.getElementById('drag-overlay').classList.remove('show'); });
+  document.addEventListener('drop', e => { e.preventDefault(); document.getElementById('drag-overlay').classList.remove('show'); window.location.href = 'index.html'; });
+</script>
+</body>
+</html>

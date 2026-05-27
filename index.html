@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Infinity Foods — Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="Infinity Foods" class="logo-img" />
+      <div class="logo-text-wrap">
+        <span class="logo-name">INFINITY FOODS</span>
+        <span class="logo-sub">Wholesale Dashboard</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <span id="clock" class="clock"></span>
+      <span class="status-dot"></span>
+      <span class="status-label">LIVE</span>
+    </div>
+  </header>
+
+  <!-- DROP ZONE -->
+  <section id="drop-section">
+    <div id="drop-zone">
+      <div class="drop-icon">&#8659;</div>
+      <p class="drop-title">Drop your spreadsheet here to get started</p>
+      <p class="drop-sub">or <label for="file-input" class="file-label">click to choose a file</label></p>
+      <p class="drop-hint">Works with Excel files (.xlsx, .xls) and CSV files</p>
+      <input type="file" id="file-input" accept=".xlsx,.xls,.csv" hidden />
+    </div>
+  </section>
+
+  <!-- DASHBOARD (hidden until file loaded) -->
+  <main id="dashboard" class="hidden">
+
+    <!-- SHEET TABS -->
+    <div id="sheet-tabs-label">Viewing sheet:</div>
+    <div id="sheet-tabs"></div>
+
+    <!-- STATS ROW -->
+    <section id="stats-row"></section>
+
+    <!-- CHARTS -->
+    <section id="content-grid">
+      <div class="panel chart-main" id="chart-bar-panel">
+        <div class="panel-header"><span id="chart-bar-title">Comparing values</span></div>
+        <div class="chart-wrap chart-wrap-main"><canvas id="chart-bar"></canvas></div>
+      </div>
+      <div class="charts-secondary">
+        <div class="panel" id="chart-line-panel">
+          <div class="panel-header"><span id="chart-line-title">How values change</span></div>
+          <div class="chart-wrap"><canvas id="chart-line"></canvas></div>
+        </div>
+        <div class="panel" id="chart-pie-panel">
+          <div class="panel-header"><span id="chart-pie-title">Biggest categories</span></div>
+          <div class="chart-wrap"><canvas id="chart-pie"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TABLE -->
+    <section id="table-section">
+      <div class="panel">
+        <div class="panel-header">
+          <span>All your data &nbsp;<span id="row-count" class="row-count"></span></span>
+          <input type="text" id="search-box" placeholder="&#128269; Search anything..." />
+        </div>
+        <div id="table-wrap"></div>
+        <div id="pagination"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

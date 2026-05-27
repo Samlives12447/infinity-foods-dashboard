@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Revenue Performance Dashboard</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ── Reset & Variables ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #0b0f1a;
+  --surface: #111827;
+  --surface2: #1a2236;
+  --border: #1e293b;
+  --border-active: #334155;
+  --text: #e2e8f0;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+  --accent: #38bdf8;
+  --accent2: #818cf8;
+  --green: #34d399;
+  --green-dim: rgba(52,211,153,.12);
+  --red: #f87171;
+  --red-dim: rgba(248,113,113,.12);
+  --orange: #fb923c;
+  --cyan: #22d3ee;
+  --font: 'DM Sans', sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+  --radius: 10px;
+  --shadow: 0 1px 3px rgba(0,0,0,.4);
+}
+html { font-size: 14px; }
+body { font-family: var(--font); background: var(--bg); color: var(--text); min-height: 100vh; }
+a { color: var(--accent); }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border-active); border-radius: 3px; }
+
+/* ── Layout ── */
+.dashboard { max-width: 1600px; margin: 0 auto; padding: 20px; }
+.header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 16px; margin-bottom: 20px; }
+.header-left h1 { font-size: 1.7rem; font-weight: 700; letter-spacing: -.02em; background: linear-gradient(135deg, var(--accent), var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.header-left p { color: var(--text-muted); font-size: .85rem; margin-top: 4px; }
+
+/* ── Controls Bar ── */
+.controls-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 18px; margin-bottom: 18px; }
+.control-group { display: flex; flex-direction: column; gap: 4px; }
+.control-group label { font-size: .7rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--text-dim); }
+.control-group select, .control-group input[type="file"] {
+  background: var(--surface2); border: 1px solid var(--border); color: var(--text);
+  border-radius: 6px; padding: 6px 10px; font-family: var(--font); font-size: .8rem; min-width: 140px;
+}
+.control-group select:focus { border-color: var(--accent); outline: none; }
+.control-group select[multiple] { min-height: 60px; }
+.btn { padding: 7px 16px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface2); color: var(--text); font-family: var(--font); font-size: .78rem; font-weight: 600; cursor: pointer; transition: all .15s; }
+.btn:hover { border-color: var(--accent); color: var(--accent); }
+.btn-accent { background: var(--accent); color: #0b0f1a; border-color: var(--accent); }
+.btn-accent:hover { background: #7dd3fc; }
+.btn-sm { padding: 4px 10px; font-size: .72rem; }
+
+/* ── KPI Cards ── */
+.kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 18px; }
+.kpi-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; position: relative; overflow: hidden; }
+.kpi-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--accent), var(--accent2)); opacity: .6; }
+.kpi-label { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--text-dim); font-weight: 600; margin-bottom: 6px; }
+.kpi-value { font-size: 1.45rem; font-weight: 700; font-family: var(--mono); letter-spacing: -.01em; }
+.kpi-sub { font-size: .72rem; color: var(--text-muted); margin-top: 4px; }
+.kpi-positive { color: var(--green); }
+.kpi-negative { color: var(--red); }
+
+/* ── Charts Grid ── */
+.charts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+.chart-panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; }
+.chart-panel h3 { font-size: .82rem; font-weight: 600; margin-bottom: 12px; color: var(--text-muted); }
+.chart-panel canvas { width: 100% !important; max-height: 280px; }
+.chart-panel.full-width { grid-column: 1 / -1; }
+
+/* ── Toggle ── */
+.toggle-row { display: flex; gap: 6px; margin-bottom: 10px; }
+.toggle-btn { padding: 3px 12px; border-radius: 20px; border: 1px solid var(--border); background: transparent; color: var(--text-muted); font-size: .72rem; font-family: var(--font); cursor: pointer; font-weight: 500; }
+.toggle-btn.active { background: var(--accent); color: #0b0f1a; border-color: var(--accent); }
+
+/* ── Scenario Panel ── */
+.scenario-panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; margin-bottom: 18px; }
+.scenario-panel h3 { font-size: .9rem; font-weight: 600; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
+.scenario-panel h3 .badge { font-size: .62rem; background: var(--orange); color: #0b0f1a; padding: 2px 8px; border-radius: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.scenario-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 14px; }
+.scenario-item label { display: block; font-size: .72rem; color: var(--text-dim); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px; }
+.scenario-item input[type="range"] { width: 100%; accent-color: var(--accent); }
+.scenario-item .val { font-family: var(--mono); font-size: .85rem; color: var(--accent); font-weight: 600; }
+.scenario-result { display: flex; flex-wrap: wrap; gap: 20px; padding: 12px 16px; background: var(--surface2); border-radius: 8px; margin-bottom: 12px; }
+.scenario-result .sr-item { }
+.scenario-result .sr-label { font-size: .68rem; color: var(--text-dim); text-transform: uppercase; font-weight: 600; letter-spacing: .04em; }
+.scenario-result .sr-value { font-family: var(--mono); font-size: 1.1rem; font-weight: 700; }
+
+/* ── Table ── */
+.table-panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; margin-bottom: 18px; overflow-x: auto; }
+.table-panel h3 { font-size: .82rem; font-weight: 600; margin-bottom: 10px; color: var(--text-muted); }
+table { width: 100%; border-collapse: collapse; font-size: .76rem; }
+th { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border-active); color: var(--text-dim); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; font-size: .68rem; white-space: nowrap; }
+td { padding: 7px 10px; border-bottom: 1px solid var(--border); font-family: var(--mono); font-size: .74rem; white-space: nowrap; }
+tr:hover td { background: rgba(56,189,248,.04); }
+
+/* ── Schema & Footer ── */
+.schema-panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; margin-bottom: 18px; }
+.schema-panel h3 { font-size: .82rem; font-weight: 600; margin-bottom: 8px; color: var(--text-muted); }
+.schema-panel code { font-family: var(--mono); font-size: .72rem; background: var(--surface2); padding: 2px 6px; border-radius: 4px; color: var(--cyan); }
+.schema-table { font-size: .72rem; color: var(--text-muted); margin-top: 8px; }
+.schema-table td { padding: 3px 12px 3px 0; border: none; font-family: var(--mono); }
+.footer { text-align: center; padding: 20px; color: var(--text-dim); font-size: .72rem; }
+.error-box { background: var(--red-dim); border: 1px solid var(--red); border-radius: var(--radius); padding: 14px 18px; color: var(--red); font-size: .82rem; margin-bottom: 14px; display: none; }
+.error-box.show { display: block; }
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .charts-grid { grid-template-columns: 1fr; }
+  .kpi-row { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
+}
+</style>
+<style id="if-brand-override">
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+/* ── Infinity Foods Colour Override ── */
+:root {
+  --bg:            #070e07 !important;
+  --bg2:           #0c150c !important;
+  --surface:       #0c150c !important;
+  --surface2:      #101a10 !important;
+  --surface3:      #0d1a0d !important;
+  --border:        #1e4020 !important;
+  --border-light:  #2a5c2e !important;
+  --border-active: #2a5c2e !important;
+  --text:          #d6ecd7 !important;
+  --text-muted:    #8aaa8c !important;
+  --text2:         #8aaa8c !important;
+  --text-dim:      #5a7a5c !important;
+  --text3:         #5a7a5c !important;
+  --accent:        #4caf50 !important;
+  --accent2:       #81c784 !important;
+  --accent-glow:   rgba(76,175,80,.15) !important;
+  --green:         #81c784 !important;
+  --green-bg:      rgba(129,199,132,.12) !important;
+  --green-dim:     rgba(129,199,132,.12) !important;
+  --blue:          #4caf50 !important;
+  --blue-light:    rgba(76,175,80,.12) !important;
+  --cyan:          #e8a838 !important;
+  --orange:        #e8a838 !important;
+  --yellow:        #ffd54f !important;
+  --warn:          #e8a838 !important;
+  --purple:        #81c784 !important;
+  --red:           #ef5350 !important;
+  --red-bg:        rgba(239,83,80,.12) !important;
+  --shadow:        0 2px 12px rgba(0,0,0,.5) !important;
+  --font:          'Inter', 'DM Sans', sans-serif !important;
+  /* light-theme overrides (PnL uses white bg) */
+  --card:          #0d1a0d !important;
+  --border-pnl:    #1e4020 !important;
+}
+
+/* Force dark bg on light-theme dashboards */
+body { background: #070e07 !important; color: #d6ecd7 !important; font-family: 'Inter', sans-serif !important; }
+.container, .content, .main, .app, .dashboard { background: transparent !important; }
+
+/* Header gradient → Infinity Foods green */
+.header {
+  background: linear-gradient(135deg, #050a05 0%, #0c1f0c 100%) !important;
+  border-bottom: 1px solid #1e4020 !important;
+}
+.header-left h1 {
+  background: linear-gradient(135deg, #4caf50, #81c784) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+.header h1 span { color: #81c784 !important; -webkit-text-fill-color: #81c784 !important; }
+
+/* Cards */
+.kpi-card, .chart-panel, .chart-card, .panel, .card {
+  background: #0d1a0d !important;
+  border-color: #1e4020 !important;
+}
+.kpi-card::before { background: linear-gradient(90deg, #2e7d32, #4caf50) !important; }
+.kpi-card:nth-child(1)::before { background: #4caf50 !important; }
+.kpi-card:nth-child(2)::before { background: #e8a838 !important; }
+.kpi-card:nth-child(3)::before { background: #81c784 !important; }
+.kpi-card:nth-child(4)::before { background: #2e7d32 !important; }
+.kpi-card:nth-child(5)::before { background: #a5d6a7 !important; }
+.kpi-card:nth-child(6)::before { background: #e8a838 !important; }
+.kpi-card.blue::before  { background: #4caf50 !important; }
+.kpi-card.green::before { background: #81c784 !important; }
+.kpi-card.orange::before{ background: #e8a838 !important; }
+.kpi-card.cyan::before  { background: #a5d6a7 !important; }
+.kpi-card.red::before   { background: #ef5350 !important; }
+.kpi-card.purple::before{ background: #81c784 !important; }
+.kpi-value.accent { color: #4caf50 !important; }
+.kpi-value.positive { color: #81c784 !important; }
+.kpi-positive { color: #81c784 !important; }
+.kpi-negative { color: #ef5350 !important; }
+
+/* Buttons */
+.btn-primary, .btn-accent, .btn-accent { background: #2e7d32 !important; border-color: #2e7d32 !important; color: #d6ecd7 !important; }
+.btn-accent:hover, .btn-primary:hover  { background: #4caf50 !important; border-color: #4caf50 !important; }
+.toggle-btn.active { background: #4caf50 !important; color: #070e07 !important; border-color: #4caf50 !important; }
+.tab-btn.active    { background: #4caf50 !important; color: #070e07 !important; }
+
+/* Table */
+thead th { color: #81c784 !important; border-bottom-color: #1e4020 !important; }
+tbody tr:hover { background: rgba(76,175,80,.05) !important; }
+tbody tr { border-bottom-color: rgba(30,64,32,.6) !important; }
+
+/* select/input focus */
+select:focus, input:focus { border-color: #4caf50 !important; }
+
+/* filter bar / toolbar */
+.filter-bar, .controls-bar, .toolbar { background: #0c150c !important; border-color: #1e4020 !important; }
+.filter-group select, .filter-group input, select, input {
+  background: #0d1a0d !important;
+  border-color: #1e4020 !important;
+  color: #d6ecd7 !important;
+}
+
+/* sidebar */
+.sidebar { background: #0c150c !important; border-color: #1e4020 !important; }
+.sidebar-toggle { background: #101a10 !important; border-color: #1e4020 !important; }
+
+/* scrollbar */
+::-webkit-scrollbar-track { background: #070e07 !important; }
+::-webkit-scrollbar-thumb { background: #1e4020 !important; }
+
+/* PnL-specific overrides */
+.scenario-panel, .table-wrap { background: #0d1a0d !important; border-color: #1e4020 !important; }
+.chart-title .dot { background: #4caf50 !important; }
+.scenario-panel h3 .dot { background: #e8a838 !important; }
+.upload-btn { background: rgba(76,175,80,.15) !important; border-color: rgba(76,175,80,.3) !important; color: #81c784 !important; }
+.kpi-value { color: #d6ecd7 !important; }
+
+/* ── Nav Bar ── */
+#if-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 24px;
+  background: #050a05;
+  border-bottom: 1px solid #1e4020;
+  flex-wrap: wrap;
+  gap: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  box-shadow: 0 2px 16px rgba(0,0,0,.6);
+}
+.if-nav-left { display: flex; align-items: center; gap: 10px; }
+.if-logo { height: 40px; width: 40px; object-fit: contain; border-radius: 6px; background: white; padding: 3px; }
+.if-brand { font-size: 14px; font-weight: 700; letter-spacing: 3px; color: #81c784; text-shadow: 0 0 12px rgba(76,175,80,.4); }
+.if-subbrand { font-size: 9px; letter-spacing: 2px; color: #5a7a5c; text-transform: uppercase; }
+.if-links { display: flex; gap: 4px; flex-wrap: wrap; }
+.if-links a {
+  padding: 5px 12px;
+  border-radius: 6px;
+  border: 1px solid #1e4020;
+  color: #8aaa8c;
+  font-size: 12px;
+  text-decoration: none;
+  transition: all .15s;
+  font-family: 'Inter', sans-serif;
+}
+.if-links a:hover { border-color: #4caf50; color: #81c784; }
+.if-links a.active { background: rgba(76,175,80,.15); border-color: #2e7d32; color: #81c784; }
+
+/* push original header below our nav */
+.header { margin-top: 0 !important; }
+</style>
+</head>
+<body>
+<div id="if-nav">
+  <div class="if-nav-left">
+    <img src="logo.png" alt="Infinity Foods" class="if-logo" />
+    <div>
+      <div class="if-brand">INFINITY FOODS</div>
+      <div class="if-subbrand">Wholesale Dashboard</div>
+    </div>
+  </div>
+  <nav class="if-links">
+    <a href="index.html">Overview</a>
+    <a href="pnl.html">P&amp;L</a>
+    <a href="cashflow.html">Cash Flow</a>
+    <a href="revenue.html" class="active">Revenue</a>
+    <a href="costs.html">Costs</a>
+    <a href="sales.html">Sales Pipeline</a>
+  </nav>
+</div>
+
+<div class="dashboard">
+<div id="if-empty-state" style="
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  min-height:60vh; gap:20px; padding:40px; text-align:center;">
+  <div style="font-size:56px; color:#4caf50; opacity:.7; animation:ifFloat 3s ease-in-out infinite;">&#8659;</div>
+  <div style="font-size:20px; font-weight:600; color:#d6ecd7; letter-spacing:.5px;">Upload your data to get started</div>
+  <div style="font-size:13px; color:#5a7a5c; max-width:380px; line-height:1.7;">
+    Use the upload button above to load your CSV file.<br>
+    The dashboard will populate automatically.
+  </div>
+  <label style="display:inline-flex; align-items:center; gap:10px; padding:12px 28px;
+    background:rgba(76,175,80,.15); border:1px solid #2e7d32; border-radius:8px;
+    color:#81c784; font-size:14px; font-weight:600; cursor:pointer; transition:all .2s;"
+    onmouseover="this.style.background='rgba(76,175,80,.25)'"
+    onmouseout="this.style.background='rgba(76,175,80,.15)'"
+    for="if-empty-upload">&#128196; Choose CSV file</label>
+  <input type="file" id="if-empty-upload" accept=".csv" style="display:none"
+    onchange="document.querySelector('[type=file]:not(#if-empty-upload)').files=this.files;
+              document.querySelector('[type=file]:not(#if-empty-upload)').dispatchEvent(new Event('change'))"/>
+  <style>
+    @keyframes ifFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+  </style>
+</div>
+  <!-- Header -->
+  <div class="header">
+    <div class="header-left">
+      <h1>Revenue Performance Dashboard</h1>
+      <p>Finance-grade analytics — price vs volume, product, region &amp; channel decomposition</p>
+    </div>
+  </div>
+
+  <!-- Error -->
+  <div class="error-box" id="errorBox"></div>
+
+  <!-- Controls -->
+  <div class="controls-bar">
+    <div class="control-group">
+      <label>Upload CSV</label>
+      <input type="file" id="csvUpload" accept=".csv">
+    </div>
+    <div class="control-group">
+      <label>Month</label>
+      <select id="filterMonth" multiple></select>
+    </div>
+    <div class="control-group">
+      <label>Region</label>
+      <select id="filterRegion" multiple></select>
+    </div>
+    <div class="control-group">
+      <label>Product</label>
+      <select id="filterProduct" multiple></select>
+    </div>
+    <div class="control-group">
+      <label>Channel</label>
+      <select id="filterChannel" multiple></select>
+    </div>
+    <button class="btn" onclick="resetFilters()">Reset Filters</button>
+  </div>
+
+  <!-- KPI Cards -->
+  <div class="kpi-row" id="kpiRow"></div>
+
+  <!-- Charts -->
+  <div class="charts-grid">
+    <div class="chart-panel">
+      <h3>Revenue Trend (2025 Monthly)</h3>
+      <canvas id="chartTrend"></canvas>
+    </div>
+    <div class="chart-panel">
+      <h3>Revenue by Region <span style="font-size:.68rem;color:var(--text-dim);font-weight:400">(click bar to filter)</span></h3>
+      <canvas id="chartRegion"></canvas>
+    </div>
+    <div class="chart-panel">
+      <div class="toggle-row">
+        <button class="toggle-btn active" onclick="setMixMode('product',this)">By Product</button>
+        <button class="toggle-btn" onclick="setMixMode('channel',this)">By Channel</button>
+      </div>
+      <h3 id="mixChartTitle">Revenue by Product (Monthly Stacked)</h3>
+      <canvas id="chartMix"></canvas>
+    </div>
+    <div class="chart-panel">
+      <h3>YoY Growth Decomposition (Waterfall)</h3>
+      <canvas id="chartWaterfall"></canvas>
+    </div>
+  </div>
+
+  <!-- Channel & Product Mix -->
+  <div class="chart-panel full-width" style="margin-bottom:18px;">
+    <h3>Channel &amp; Product Mix</h3>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;" id="mixTables"></div>
+  </div>
+
+  <!-- Scenario Panel -->
+  <div class="scenario-panel">
+    <h3>Scenario Modelling <span class="badge">Preview</span></h3>
+    <div class="scenario-grid">
+      <div class="scenario-item">
+        <label>Volume Lift (%) — <span class="val" id="volVal">0%</span></label>
+        <input type="range" id="sliderVol" min="-30" max="50" value="0" step="1" oninput="updateScenario()">
+      </div>
+      <div class="scenario-item">
+        <label>Price Change (%) — <span class="val" id="priceVal">0%</span></label>
+        <input type="range" id="sliderPrice" min="-20" max="30" value="0" step="1" oninput="updateScenario()">
+      </div>
+      <div class="scenario-item">
+        <label>Channel Shift: Online→Direct (%) — <span class="val" id="channelVal">0%</span></label>
+        <input type="range" id="sliderChannel" min="0" max="50" value="0" step="1" oninput="updateScenario()">
+      </div>
+    </div>
+    <div class="scenario-result" id="scenarioResult"></div>
+    <button class="btn btn-accent" onclick="applyScenario()">Apply to Baseline</button>
+    <button class="btn btn-sm" style="margin-left:8px;" onclick="resetScenario()">Reset Sliders</button>
+  </div>
+
+  <!-- Drilldown Table -->
+  <div class="table-panel">
+    <h3 style="display:flex;justify-content:space-between;align-items:center;">
+      Drilldown Table
+      <button class="btn btn-sm" onclick="exportCSV()">Export Filtered CSV</button>
+    </h3>
+    <div id="drillTable" style="max-height:350px;overflow:auto;margin-top:10px;"></div>
+  </div>
+
+  <!-- Data Schema -->
+  <div class="schema-panel">
+    <h3>Data Schema (required columns)</h3>
+    <p style="font-size:.74rem;color:var(--text-muted);margin-bottom:8px;">Upload a CSV with exactly these column names (case-sensitive):</p>
+    <table class="schema-table">
+      <tr><td><code>month</code></td><td>YYYY-MM</td></tr>
+      <tr><td><code>region</code></td><td>e.g. North America, Europe, Asia, LATAM</td></tr>
+      <tr><td><code>product</code></td><td>e.g. Product A, Product B, Product C</td></tr>
+      <tr><td><code>channel</code></td><td>e.g. Direct, Online, Partner</td></tr>
+      <tr><td><code>units_2025</code></td><td>integer</td></tr>
+      <tr><td><code>aov_2025</code></td><td>decimal (avg order value)</td></tr>
+      <tr><td><code>revenue_2025</code></td><td>decimal (units × aov)</td></tr>
+      <tr><td><code>units_2024</code></td><td>integer</td></tr>
+      <tr><td><code>aov_2024</code></td><td>decimal</td></tr>
+      <tr><td><code>revenue_2024</code></td><td>decimal</td></tr>
+    </table>
+    <p style="font-size:.7rem;color:var(--text-dim);margin-top:8px;">e.g. month, region, product, channel, units, revenue</p>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    Revenue Performance Dashboard &mdash; fully client-side, no server dependencies. Save this HTML file to use offline.
+  </div>
+</div>
+
+<script>
+/* ══════════════════════════════════════════════
+   GLOBAL STATE
+   ══════════════════════════════════════════════ */
+let RAW_DATA = [];       // parsed CSV rows
+let FILTERED = [];       // after filters
+let CHARTS = {};         // Chart.js instances
+let MIX_MODE = 'product'; // 'product' or 'channel'
+let SCENARIO_APPLIED = false;
+
+const REQUIRED_COLS = ['month','region','product','channel','units_2025','aov_2025','revenue_2025','units_2024','aov_2024','revenue_2024'];
+const NUMERIC_COLS = ['units_2025','aov_2025','revenue_2025','units_2024','aov_2024','revenue_2024'];
+
+// Color palettes
+const PALETTE = {
+  regions: { 'North America':'#38bdf8', 'Europe':'#818cf8', 'Asia':'#34d399', 'LATAM':'#fb923c' },
+  products: { 'Product A':'#38bdf8', 'Product B':'#818cf8', 'Product C':'#34d399', 'Product D':'#fb923c', 'Product E':'#f472b6' },
+  channels: { 'Direct':'#38bdf8', 'Online':'#818cf8', 'Partner':'#34d399' },
+  waterfall: { base:'#64748b', up:'#34d399', down:'#f87171', total:'#38bdf8' }
+};
+function getColor(map, key) { return map[key] || '#94a3b8'; }
+
+/* ══════════════════════════════════════════════
+   CSV LOADING
+   ══════════════════════════════════════════════ */
+document.getElementById('csvUpload').addEventListener('change', function(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  Papa.parse(file, { header: true, skipEmptyLines: true, complete: r => loadData(r.data) });
+});
+
+function loadData(rows) {
+  const errBox = document.getElementById('errorBox');
+  errBox.className = 'error-box'; errBox.textContent = '';
+
+  // Validate columns
+  if (!rows.length) { showError('CSV is empty.'); return; }
+  const cols = Object.keys(rows[0]);
+  const missing = REQUIRED_COLS.filter(c => !cols.includes(c));
+  if (missing.length) { showError('Missing required columns: ' + missing.join(', ')); return; }
+
+  // Parse numerics
+  let warnings = [];
+  rows.forEach((r, i) => {
+    NUMERIC_COLS.forEach(c => {
+      r[c] = parseFloat(r[c]);
+      if (isNaN(r[c])) { warnings.push(`Row ${i+2}: non-numeric "${c}"`); r[c] = 0; }
+    });
+    // Validate month
+    if (!/^\d{4}-\d{2}$/.test(r.month)) warnings.push(`Row ${i+2}: month "${r.month}" not YYYY-MM`);
+  });
+  if (warnings.length) {
+    showError('Parsed with warnings (' + warnings.length + '): ' + warnings.slice(0,5).join('; ') + (warnings.length > 5 ? '…' : ''), true);
+  }
+
+  RAW_DATA = rows;
+  populateFilters();
+  applyFilters();
+}
+
+function showError(msg, warn) {
+  const errBox = document.getElementById('errorBox');
+  errBox.textContent = msg;
+  errBox.className = 'error-box show';
+  if (warn) errBox.style.borderColor = 'var(--orange)';
+  else errBox.style.borderColor = '';
+}
+
+/* ══════════════════════════════════════════════
+   FILTERS
+   ══════════════════════════════════════════════ */
+function populateFilters() {
+  const uniq = (col) => [...new Set(RAW_DATA.map(r => r[col]))].sort();
+  fillSelect('filterMonth', uniq('month'));
+  fillSelect('filterRegion', uniq('region'));
+  fillSelect('filterProduct', uniq('product'));
+  fillSelect('filterChannel', uniq('channel'));
+}
+
+function fillSelect(id, vals) {
+  const sel = document.getElementById(id);
+  sel.innerHTML = vals.map(v => `<option value="${v}">${v}</option>`).join('');
+}
+
+function getSelected(id) {
+  const sel = document.getElementById(id);
+  return [...sel.selectedOptions].map(o => o.value);
+}
+
+function resetFilters() {
+  ['filterMonth','filterRegion','filterProduct','filterChannel'].forEach(id => {
+    const sel = document.getElementById(id);
+    [...sel.options].forEach(o => o.selected = false);
+  });
+  applyFilters();
+}
+
+// Apply global filter from chart clicks
+function applyFilterValue(dimension, value) {
+  const idMap = { region:'filterRegion', product:'filterProduct', channel:'filterChannel', month:'filterMonth' };
+  const sel = document.getElementById(idMap[dimension]);
+  if (!sel) return;
+  [...sel.options].forEach(o => o.selected = (o.value === value));
+  applyFilters();
+}
+
+['filterMonth','filterRegion','filterProduct','filterChannel'].forEach(id => {
+  document.getElementById(id).addEventListener('change', () => applyFilters());
+});
+
+function applyFilters() {
+  const months = getSelected('filterMonth');
+  const regions = getSelected('filterRegion');
+  const products = getSelected('filterProduct');
+  const channels = getSelected('filterChannel');
+
+  FILTERED = RAW_DATA.filter(r => {
+    if (months.length && !months.includes(r.month)) return false;
+    if (regions.length && !regions.includes(r.region)) return false;
+    if (products.length && !products.includes(r.product)) return false;
+    if (channels.length && !channels.includes(r.channel)) return false;
+    return true;
+  });
+
+  renderAll();
+}
+
+/* ══════════════════════════════════════════════
+   COMPUTATIONS
+   ══════════════════════════════════════════════ */
+function sum(arr, col) { return arr.reduce((s, r) => s + (r[col] || 0), 0); }
+function fmt(n) { return n >= 1e6 ? (n/1e6).toFixed(2)+'M' : n >= 1e3 ? (n/1e3).toFixed(1)+'K' : n.toFixed(2); }
+function fmtCur(n) { return '$' + fmt(n); }
+function pct(n) { return (n >= 0 ? '+' : '') + n.toFixed(1) + '%'; }
+
+function computeKPIs(data) {
+  const rev25 = sum(data, 'revenue_2025');
+  const rev24 = sum(data, 'revenue_2024');
+  const units25 = sum(data, 'units_2025');
+  const yoy = rev24 ? ((rev25 - rev24) / rev24 * 100) : 0;
+  const wAOV = units25 ? rev25 / units25 : 0;
+
+  // Top region
+  const byRegion = {};
+  data.forEach(r => { byRegion[r.region] = (byRegion[r.region]||0) + r.revenue_2025; });
+  let topRegion = '', topRegionVal = 0;
+  Object.entries(byRegion).forEach(([k,v]) => { if (v > topRegionVal) { topRegion = k; topRegionVal = v; }});
+
+  return { rev25, rev24, yoy, units25, wAOV, topRegion, topRegionVal };
+}
+
+function computeDecomposition(data) {
+  const rev25 = sum(data, 'revenue_2025');
+  const rev24 = sum(data, 'revenue_2024');
+  const totalChange = rev25 - rev24;
+  const volumeEffect = data.reduce((s,r) => s + (r.units_2025 - r.units_2024) * r.aov_2024, 0);
+  const priceEffect = data.reduce((s,r) => s + r.units_2025 * (r.aov_2025 - r.aov_2024), 0);
+  const residual = totalChange - (volumeEffect + priceEffect);
+  return { rev24, rev25, totalChange, volumeEffect, priceEffect, residual };
+}
+
+/* ══════════════════════════════════════════════
+   RENDER ALL
+   ══════════════════════════════════════════════ */
+function renderAll() {
+  renderKPIs();
+  renderTrendChart();
+  renderRegionChart();
+  renderMixChart();
+  renderWaterfallChart();
+  renderMixTables();
+  renderDrillTable();
+  updateScenario();
+}
+
+/* ── KPI Cards ── */
+function renderKPIs() {
+  const k = computeKPIs(FILTERED);
+  const yoyClass = k.yoy >= 0 ? 'kpi-positive' : 'kpi-negative';
+  document.getElementById('kpiRow').innerHTML = `
+    <div class="kpi-card"><div class="kpi-label">Revenue 2025</div><div class="kpi-value">${fmtCur(k.rev25)}</div></div>
+    <div class="kpi-card"><div class="kpi-label">Revenue 2024</div><div class="kpi-value">${fmtCur(k.rev24)}</div></div>
+    <div class="kpi-card"><div class="kpi-label">YoY Growth</div><div class="kpi-value ${yoyClass}">${pct(k.yoy)}</div></div>
+    <div class="kpi-card"><div class="kpi-label">Weighted AOV</div><div class="kpi-value">${fmtCur(k.wAOV)}</div></div>
+    <div class="kpi-card"><div class="kpi-label">Units Sold 2025</div><div class="kpi-value">${fmt(k.units25)}</div></div>
+    <div class="kpi-card"><div class="kpi-label">Top Region</div><div class="kpi-value" style="font-size:1.1rem;">${k.topRegion}</div><div class="kpi-sub">${fmtCur(k.topRegionVal)}</div></div>
+  `;
+}
+
+/* ── Revenue Trend ── */
+function renderTrendChart() {
+  const months = [...new Set(FILTERED.map(r=>r.month))].sort();
+  const monthlyRev = months.map(m => sum(FILTERED.filter(r=>r.month===m), 'revenue_2025'));
+  // 3-month moving average
+  const ma = monthlyRev.map((v,i) => {
+    if (i < 2) return null;
+    return (monthlyRev[i] + monthlyRev[i-1] + monthlyRev[i-2]) / 3;
+  });
+
+  if (CHARTS.trend) CHARTS.trend.destroy();
+  CHARTS.trend = new Chart(document.getElementById('chartTrend'), {
+    type: 'line',
+    data: {
+      labels: months,
+      datasets: [
+        { label: 'Revenue 2025', data: monthlyRev, fill: true, backgroundColor: 'rgba(56,189,248,.12)', borderColor: '#38bdf8', borderWidth: 2, pointRadius: 4, pointBackgroundColor: '#38bdf8', tension: .3 },
+        { label: '3M Moving Avg', data: ma, borderColor: '#818cf8', borderWidth: 2, borderDash: [6,3], pointRadius: 0, tension: .3 }
+      ]
+    },
+    options: chartOpts('$')
+  });
+}
+
+/* ── Region Bar ── */
+function renderRegionChart() {
+  const regions = [...new Set(FILTERED.map(r=>r.region))].sort();
+  const vals = regions.map(reg => sum(FILTERED.filter(r=>r.region===reg), 'revenue_2025'));
+  const colors = regions.map(r => getColor(PALETTE.regions, r));
+
+  if (CHARTS.region) CHARTS.region.destroy();
+  CHARTS.region = new Chart(document.getElementById('chartRegion'), {
+    type: 'bar',
+    data: { labels: regions, datasets: [{ label: 'Revenue 2025', data: vals, backgroundColor: colors, borderRadius: 4 }] },
+    options: {
+      ...chartOpts('$'),
+      onClick: (evt, items) => {
+        if (items.length) applyFilterValue('region', regions[items[0].index]);
+      }
+    }
+  });
+}
+
+/* ── Mix Chart (Product or Channel stacked) ── */
+function setMixMode(mode, btn) {
+  MIX_MODE = mode;
+  document.querySelectorAll('.toggle-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('mixChartTitle').textContent = mode === 'product' ? 'Revenue by Product (Monthly Stacked)' : 'Revenue by Channel (Monthly Stacked)';
+  renderMixChart();
+}
+
+function renderMixChart() {
+  const dim = MIX_MODE; // 'product' or 'channel'
+  const months = [...new Set(FILTERED.map(r=>r.month))].sort();
+  const cats = [...new Set(FILTERED.map(r=>r[dim]))].sort();
+  const colorMap = dim === 'product' ? PALETTE.products : PALETTE.channels;
+
+  const datasets = cats.map(cat => ({
+    label: cat,
+    data: months.map(m => sum(FILTERED.filter(r => r.month===m && r[dim]===cat), 'revenue_2025')),
+    backgroundColor: getColor(colorMap, cat),
+    borderRadius: 3
+  }));
+
+  if (CHARTS.mix) CHARTS.mix.destroy();
+  CHARTS.mix = new Chart(document.getElementById('chartMix'), {
+    type: 'bar',
+    data: { labels: months, datasets },
+    options: { ...chartOpts('$'), scales: { x: { stacked: true, ...axisStyle() }, y: { stacked: true, ...axisStyle(), ticks: { callback: v => '$'+fmt(v) } } } }
+  });
+}
+
+/* ── Waterfall Chart ── */
+function renderWaterfallChart() {
+  const d = computeDecomposition(FILTERED);
+  // Floating bars: [bottom, top]
+  const labels = ['2024 Rev', 'Volume Effect', 'Price Effect', 'Residual', '2025 Rev'];
+  const colors = [];
+  const data = [];
+  let running = d.rev24;
+  // 2024 base
+  data.push([0, d.rev24]); colors.push(PALETTE.waterfall.base);
+  // Volume
+  const vBot = running; running += d.volumeEffect;
+  data.push(d.volumeEffect >= 0 ? [vBot, running] : [running, vBot]);
+  colors.push(d.volumeEffect >= 0 ? PALETTE.waterfall.up : PALETTE.waterfall.down);
+  // Price
+  const pBot = running; running += d.priceEffect;
+  data.push(d.priceEffect >= 0 ? [pBot, running] : [running, pBot]);
+  colors.push(d.priceEffect >= 0 ? PALETTE.waterfall.up : PALETTE.waterfall.down);
+  // Residual
+  const rBot = running; running += d.residual;
+  data.push(d.residual >= 0 ? [rBot, running] : [running, rBot]);
+  colors.push('#94a3b8');
+  // 2025 total
+  data.push([0, d.rev25]); colors.push(PALETTE.waterfall.total);
+
+  if (CHARTS.waterfall) CHARTS.waterfall.destroy();
+  CHARTS.waterfall = new Chart(document.getElementById('chartWaterfall'), {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [{
+        data, backgroundColor: colors, borderRadius: 3,
+        barPercentage: .6
+      }]
+    },
+    options: {
+      ...chartOpts('$'),
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          callbacks: {
+            label: ctx => {
+              const v = ctx.raw;
+              const diff = Array.isArray(v) ? v[1] - v[0] : v;
+              return '$' + fmt(Math.abs(diff)) + (ctx.dataIndex > 0 && ctx.dataIndex < 4 ? ' (' + pct(d.totalChange ? diff/Math.abs(d.totalChange)*100 : 0) + ' of change)' : '');
+            }
+          }
+        },
+        // datalabels-like via plugin
+      },
+      scales: { y: { ...axisStyle(), ticks: { callback: v => '$'+fmt(v) } }, x: axisStyle() }
+    },
+    plugins: [{
+      id: 'waterfallLabels',
+      afterDatasetsDraw(chart) {
+        const ctx = chart.ctx;
+        const meta = chart.getDatasetMeta(0);
+        ctx.font = '600 10px "DM Sans"';
+        ctx.textAlign = 'center';
+        const vals = [d.rev24, d.volumeEffect, d.priceEffect, d.residual, d.rev25];
+        meta.data.forEach((bar, i) => {
+          const v = vals[i];
+          ctx.fillStyle = v >= 0 ? '#34d399' : '#f87171';
+          if (i === 0 || i === 4) ctx.fillStyle = '#e2e8f0';
+          ctx.fillText((i > 0 && i < 4 ? (v>=0?'+':'') : '') + '$' + fmt(Math.abs(v)), bar.x, bar.y - 6);
+        });
+      }
+    }]
+  });
+}
+
+/* ── Mix Tables ── */
+function renderMixTables() {
+  const container = document.getElementById('mixTables');
+  // By Channel
+  const channels = [...new Set(FILTERED.map(r=>r.channel))].sort();
+  const totalRev = sum(FILTERED, 'revenue_2025');
+  let html1 = '<div><h4 style="font-size:.76rem;color:var(--text-dim);margin-bottom:6px;">By Channel</h4><table><tr><th>Channel</th><th>Revenue</th><th>Units</th><th>Share</th></tr>';
+  channels.forEach(c => {
+    const sub = FILTERED.filter(r=>r.channel===c);
+    const rv = sum(sub,'revenue_2025'), un = sum(sub,'units_2025');
+    html1 += `<tr><td>${c}</td><td>${fmtCur(rv)}</td><td>${fmt(un)}</td><td>${(totalRev?rv/totalRev*100:0).toFixed(1)}%</td></tr>`;
+  });
+  html1 += '</table></div>';
+
+  // By Product
+  const products = [...new Set(FILTERED.map(r=>r.product))].sort();
+  let html2 = '<div><h4 style="font-size:.76rem;color:var(--text-dim);margin-bottom:6px;">By Product</h4><table><tr><th>Product</th><th>Revenue</th><th>Units</th><th>Share</th></tr>';
+  products.forEach(p => {
+    const sub = FILTERED.filter(r=>r.product===p);
+    const rv = sum(sub,'revenue_2025'), un = sum(sub,'units_2025');
+    html2 += `<tr><td>${p}</td><td>${fmtCur(rv)}</td><td>${fmt(un)}</td><td>${(totalRev?rv/totalRev*100:0).toFixed(1)}%</td></tr>`;
+  });
+  html2 += '</table></div>';
+  container.innerHTML = html1 + html2;
+}
+
+/* ── Drilldown Table ── */
+function renderDrillTable() {
+  const container = document.getElementById('drillTable');
+  if (!FILTERED.length) { container.innerHTML = '<p style="color:var(--text-dim)">No data.</p>'; return; }
+  let html = '<table><tr>' + REQUIRED_COLS.map(c => `<th>${c}</th>`).join('') + '<th>YoY %</th></tr>';
+  FILTERED.forEach(r => {
+    const yoy = r.revenue_2024 ? ((r.revenue_2025 - r.revenue_2024)/r.revenue_2024*100) : 0;
+    const cls = yoy >= 0 ? 'kpi-positive' : 'kpi-negative';
+    html += '<tr>' + REQUIRED_COLS.map(c => `<td>${typeof r[c]==='number'? (c.startsWith('revenue')||c.startsWith('aov')? fmtCur(r[c]):fmt(r[c])) : r[c]}</td>`).join('') + `<td class="${cls}">${pct(yoy)}</td></tr>`;
+  });
+  html += '</table>';
+  container.innerHTML = html;
+}
+
+/* ── Export CSV ── */
+function exportCSV() {
+  if (!FILTERED.length) return;
+  const header = REQUIRED_COLS.join(',');
+  const rows = FILTERED.map(r => REQUIRED_COLS.map(c => r[c]).join(','));
+  const blob = new Blob([header + '\n' + rows.join('\n')], { type: 'text/csv' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'revenue_export.csv'; a.click();
+}
+
+/* ══════════════════════════════════════════════
+   SCENARIO MODELLING
+   ══════════════════════════════════════════════ */
+function updateScenario() {
+  const volPct = +document.getElementById('sliderVol').value;
+  const pricePct = +document.getElementById('sliderPrice').value;
+  const channelPct = +document.getElementById('sliderChannel').value;
+  document.getElementById('volVal').textContent = volPct + '%';
+  document.getElementById('priceVal').textContent = pricePct + '%';
+  document.getElementById('channelVal').textContent = channelPct + '%';
+
+  const baseline = sum(FILTERED, 'revenue_2025');
+  const baselineRev24 = sum(FILTERED, 'revenue_2024');
+
+  // Compute projected revenue per row
+  let projected = 0;
+  FILTERED.forEach(r => {
+    let units = r.units_2025 * (1 + volPct / 100);
+    let aov = r.aov_2025 * (1 + pricePct / 100);
+    // Channel shift: move % of Online units to Direct (keep total units same)
+    // This is simplified: for Online rows reduce units, for Direct rows increase
+    if (channelPct > 0) {
+      if (r.channel === 'Online') units *= (1 - channelPct / 100);
+      if (r.channel === 'Direct') {
+        // Find corresponding Online units for same month/region/product
+        const onlineRows = FILTERED.filter(x => x.channel === 'Online' && x.month === r.month && x.region === r.region && x.product === r.product);
+        const onlineUnits = onlineRows.reduce((s,x) => s + x.units_2025, 0);
+        units += onlineUnits * (channelPct / 100) * (1 + volPct / 100);
+      }
+    }
+    projected += units * aov;
+  });
+
+  const delta = projected - baseline;
+  const deltaPct = baseline ? (delta / baseline * 100) : 0;
+  const newYoY = baselineRev24 ? ((projected - baselineRev24) / baselineRev24 * 100) : 0;
+
+  document.getElementById('scenarioResult').innerHTML = `
+    <div class="sr-item"><div class="sr-label">Baseline Revenue</div><div class="sr-value">${fmtCur(baseline)}</div></div>
+    <div class="sr-item"><div class="sr-label">Projected Revenue</div><div class="sr-value" style="color:var(--accent)">${fmtCur(projected)}</div></div>
+    <div class="sr-item"><div class="sr-label">Delta</div><div class="sr-value ${delta>=0?'kpi-positive':'kpi-negative'}">${fmtCur(delta)} (${pct(deltaPct)})</div></div>
+    <div class="sr-item"><div class="sr-label">Projected YoY Growth</div><div class="sr-value ${newYoY>=0?'kpi-positive':'kpi-negative'}">${pct(newYoY)}</div></div>
+  `;
+}
+
+function applyScenario() {
+  // Modify FILTERED data with scenario parameters
+  const volPct = +document.getElementById('sliderVol').value;
+  const pricePct = +document.getElementById('sliderPrice').value;
+  const channelPct = +document.getElementById('sliderChannel').value;
+
+  // Apply to RAW_DATA
+  RAW_DATA.forEach(r => {
+    let extraUnits = 0;
+    if (channelPct > 0 && r.channel === 'Direct') {
+      const onlineRows = RAW_DATA.filter(x => x.channel==='Online' && x.month===r.month && x.region===r.region && x.product===r.product);
+      extraUnits = onlineRows.reduce((s,x) => s + x.units_2025,0) * (channelPct/100);
+    }
+    if (channelPct > 0 && r.channel === 'Online') {
+      r.units_2025 = r.units_2025 * (1 - channelPct/100);
+    }
+    r.units_2025 = r.units_2025 * (1 + volPct/100) + extraUnits;
+    r.aov_2025 = r.aov_2025 * (1 + pricePct/100);
+    r.revenue_2025 = r.units_2025 * r.aov_2025;
+  });
+
+  resetScenario();
+  applyFilters();
+}
+
+function resetScenario() {
+  document.getElementById('sliderVol').value = 0;
+  document.getElementById('sliderPrice').value = 0;
+  document.getElementById('sliderChannel').value = 0;
+  updateScenario();
+}
+
+/* ══════════════════════════════════════════════
+   CHART HELPERS
+   ══════════════════════════════════════════════ */
+function axisStyle() {
+  return { grid: { color: 'rgba(148,163,184,.1)' }, ticks: { color: '#94a3b8', font: { family: 'DM Sans', size: 10 } } };
+}
+function chartOpts(prefix) {
+  return {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { labels: { color: '#94a3b8', font: { family: 'DM Sans', size: 11 } } }, tooltip: { backgroundColor: '#1e293b', titleColor: '#e2e8f0', bodyColor: '#e2e8f0', borderColor: '#334155', borderWidth: 1, padding: 10, bodyFont: { family: 'JetBrains Mono', size: 11 }, callbacks: { label: ctx => { const v = Array.isArray(ctx.raw) ? ctx.raw[1]-ctx.raw[0] : ctx.raw; return (ctx.dataset.label||'') + ': $' + fmt(v); } } } },
+    scales: { x: axisStyle(), y: { ...axisStyle(), ticks: { callback: v => prefix + fmt(v) } } }
+  };
+}
+
+/* ══════════════════════════════════════════════
+   EMBEDDED SAMPLE DATA — auto-load
+   ══════════════════════════════════════════════ */
+
+
+
+</script>
+</body>
+</html>
